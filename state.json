@@ -2340,7 +2340,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-11-29T17:13:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17030_20261129_NORMAL": {
