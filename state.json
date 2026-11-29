@@ -536,7 +536,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-11-29T07:28:16+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93552_20261129_EXECUTIVE": {
@@ -2131,6 +2131,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T07:48:16+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16870_20261129_NORMAL": {
+      "movie": "ENE Repeat - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "08:50 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-29T07:58:16+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
