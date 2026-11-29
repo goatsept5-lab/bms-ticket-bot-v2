@@ -414,9 +414,9 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-11-29T10:18:26+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T18:13:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_46860_20261129_CLASSIC": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -425,9 +425,9 @@
       "time": "07:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T18:13:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_46880_20261129_CLASSIC": {
       "movie": "Delivery Boy - Tamil",
@@ -437,7 +437,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-11-29T18:03:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_46874_20261129_CLASSIC": {
