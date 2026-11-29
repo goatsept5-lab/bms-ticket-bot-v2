@@ -2075,9 +2075,9 @@
       "time": "09:35 AM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-11-29T00:39:11+05:30",
+      "alerted_at": "2026-11-29T07:38:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MCSK_17384_20261129_SPECIAL": {
       "movie": "Scene - Tamil",
