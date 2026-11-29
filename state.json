@@ -415,7 +415,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-11-29T18:13:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_46860_20261129_CLASSIC": {
@@ -689,8 +689,8 @@
       "time": "07:05 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T19:48:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93582_20261129_EXECUTIVE": {
@@ -711,9 +711,9 @@
       "time": "08:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-26T22:32:22+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T19:48:13+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93598_20261129_EXECUTIVE": {
       "movie": "Gunmaaster G9 - Hindi",
@@ -2373,7 +2373,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T18:23:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_16899_20261129_NORMAL": {
