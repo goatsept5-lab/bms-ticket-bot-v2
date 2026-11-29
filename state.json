@@ -403,9 +403,9 @@
       "time": "06:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T18:03:13+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_46828_20261129_CLASSIC": {
       "movie": "O.M Operation Mole - Tamil",
@@ -436,9 +436,9 @@
       "time": "08:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
+      "alerted_at": "2026-11-29T18:03:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_46874_20261129_CLASSIC": {
       "movie": "Appakutty - Tamil",
@@ -722,9 +722,9 @@
       "time": "08:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
+      "alerted_at": "2026-11-29T18:03:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93615_20261129_EXECUTIVE": {
       "movie": "ENE Repeat - Telugu",
