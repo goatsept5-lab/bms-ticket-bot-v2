@@ -458,8 +458,8 @@
       "time": "09:45 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T22:28:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_46889_20261129_CLASSIC": {
@@ -469,8 +469,8 @@
       "time": "09:55 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T22:28:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_46837_20261129_CLASSIC": {
@@ -524,9 +524,9 @@
       "time": "11:00 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T22:28:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93579_20261129_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara - Telugu",
@@ -734,7 +734,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-11-29T22:18:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93607_20261129_EXECUTIVE": {
@@ -1240,7 +1240,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T22:18:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_16895_20261129_NORMAL": {
@@ -1250,9 +1250,9 @@
       "time": "11:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:24:11+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T22:28:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93623_20261130_EXECUTIVE": {
       "movie": "O.M Operation Mole - Tamil",
@@ -2439,7 +2439,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T21:53:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17029_20261129_NORMAL": {
