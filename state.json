@@ -624,7 +624,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-29T13:58:27+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93581_20261129_EXECUTIVE": {
@@ -657,7 +657,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-11-29T13:03:27+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93554_20261129_EXECUTIVE": {
@@ -667,9 +667,9 @@
       "time": "06:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-26T13:37:58+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T17:13:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93590_20261129_EXECUTIVE": {
       "movie": "Appakutty - Tamil",
@@ -678,9 +678,9 @@
       "time": "06:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T17:13:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93606_20261129_EXECUTIVE": {
       "movie": "You Can See Everything - English",
@@ -811,7 +811,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-29T14:08:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_46898_20261129_CLASSIC": {
@@ -821,9 +821,9 @@
       "time": "07:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-11-25T15:12:25+05:30",
+      "alerted_at": "2026-11-29T17:13:12+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_46897_20261129_CLASSIC": {
       "movie": "Focker-In-Law - English",
@@ -1427,7 +1427,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93649_20261130_EXECUTIVE": {
@@ -2318,7 +2318,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T13:48:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_48945_20261129_PEARL": {
@@ -2331,6 +2331,17 @@
       "alerted_at": "2026-11-29T14:08:26+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_17017_20261219_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "07:00 AM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-11-29T17:13:12+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
