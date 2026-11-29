@@ -316,7 +316,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_46841_20261129_CLASSIC": {
@@ -2208,7 +2208,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T10:48:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_16888_20261129_NORMAL": {
@@ -2265,6 +2265,17 @@
       "alerted_at": "2026-11-29T10:48:26+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17372_20261129_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261129",
+      "time": "12:35 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-29T11:08:26+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
