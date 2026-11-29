@@ -612,8 +612,8 @@
       "time": "03:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-11-28T15:08:36+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T13:03:27+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93561_20261129_EXECUTIVE": {
@@ -623,8 +623,8 @@
       "time": "03:55 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-26T10:47:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T13:03:27+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93581_20261129_EXECUTIVE": {
@@ -656,8 +656,8 @@
       "time": "04:25 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T13:03:27+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93554_20261129_EXECUTIVE": {
@@ -810,8 +810,8 @@
       "time": "04:05 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-25T15:12:25+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T13:03:27+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_46898_20261129_CLASSIC": {
