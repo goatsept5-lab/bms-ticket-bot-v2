@@ -645,9 +645,9 @@
       "time": "04:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-29T14:08:26+05:30",
+      "alerted_at": "2026-11-29T14:18:26+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93597_20261129_EXECUTIVE": {
       "movie": "Yeh Prem Mol Liya - Hindi",
