@@ -623,9 +623,9 @@
       "time": "03:55 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-29T13:03:27+05:30",
+      "alerted_at": "2026-11-29T13:58:27+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93581_20261129_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara - Telugu",
