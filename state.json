@@ -381,9 +381,9 @@
       "time": "06:20 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T17:28:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_46842_20261129_CLASSIC": {
       "movie": "Yeh Prem Mol Liya - Hindi",
@@ -2307,7 +2307,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-11-29T13:48:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_16894_20261129_NORMAL": {
