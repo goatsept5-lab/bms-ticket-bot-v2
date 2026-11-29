@@ -2053,9 +2053,9 @@
       "time": "07:50 AM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-11-29T00:34:11+05:30",
+      "alerted_at": "2026-11-29T05:53:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16866_20261129_NORMAL": {
       "movie": "Ramayana (Tamil) - Tamil",
