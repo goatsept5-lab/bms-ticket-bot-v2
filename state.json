@@ -557,9 +557,9 @@
       "time": "12:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T11:48:26+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93604_20261129_EXECUTIVE": {
       "movie": "Delivery Boy - Tamil",
@@ -646,7 +646,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-29T10:48:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93597_20261129_EXECUTIVE": {
@@ -2174,9 +2174,9 @@
       "time": "11:55 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-11-29T08:58:26+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-11-29T11:48:26+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_16871_20261129_NORMAL": {
       "movie": "Ramayana (Tamil) - Tamil",
