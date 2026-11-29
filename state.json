@@ -645,8 +645,8 @@
       "time": "04:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-29T10:48:26+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T14:08:26+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93597_20261129_EXECUTIVE": {
@@ -810,9 +810,9 @@
       "time": "04:05 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-29T13:03:27+05:30",
+      "alerted_at": "2026-11-29T14:08:26+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_46898_20261129_CLASSIC": {
       "movie": "Signal at 11:30 - Tamil",
@@ -2296,7 +2296,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T12:58:27+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_16868_20261129_NORMAL": {
@@ -2320,6 +2320,17 @@
       "alerted_at": "2026-11-29T13:48:26+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "ACON_48945_20261129_PEARL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261129",
+      "time": "02:55 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-11-29T14:08:26+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
