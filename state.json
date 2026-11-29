@@ -525,7 +525,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93579_20261129_EXECUTIVE": {
@@ -2373,6 +2373,17 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T18:23:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16899_20261129_NORMAL": {
+      "movie": "Gunmaaster G9 - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-29T18:38:13+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
