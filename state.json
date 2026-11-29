@@ -382,7 +382,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-11-29T17:28:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_46842_20261129_CLASSIC": {
@@ -2395,6 +2395,17 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T18:58:13+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17028_20261129_NORMAL": {
+      "movie": "Godzilla Minus Zero - Japanese",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "08:05 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-11-29T19:08:13+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
