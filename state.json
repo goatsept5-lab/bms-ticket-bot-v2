@@ -678,8 +678,8 @@
       "time": "06:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-29T17:13:12+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T18:58:13+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93606_20261129_EXECUTIVE": {
@@ -2384,6 +2384,17 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-11-29T18:38:13+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17374_20261129_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261129",
+      "time": "07:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-29T18:58:13+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
