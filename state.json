@@ -580,7 +580,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-29T11:18:27+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93570_20261129_EXECUTIVE": {
@@ -591,7 +591,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-29T11:18:27+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93596_20261129_EXECUTIVE": {
@@ -854,8 +854,8 @@
       "time": "01:15 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-11-26T12:27:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T13:48:26+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_46911_20261129_CLASSIC": {
@@ -2087,7 +2087,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T00:39:11+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_16909_20261129_NORMAL": {
@@ -2298,6 +2298,28 @@
       "alerted_at": "2026-11-29T12:58:27+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_16868_20261129_NORMAL": {
+      "movie": "ENE Repeat - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "07:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-29T13:48:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16894_20261129_NORMAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "08:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-29T13:48:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
