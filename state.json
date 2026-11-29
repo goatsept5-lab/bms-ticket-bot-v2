@@ -2342,6 +2342,17 @@
       "alerted_at": "2026-11-29T17:13:12+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17030_20261129_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "06:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-29T17:58:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
