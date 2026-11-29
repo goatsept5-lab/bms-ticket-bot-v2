@@ -414,8 +414,8 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-11-28T20:49:09+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-29T10:18:26+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_46860_20261129_CLASSIC": {
