@@ -283,7 +283,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-11-25T06:00:09+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_46834_20261129_CLASSIC": {
@@ -415,7 +415,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-11-28T20:49:09+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_46860_20261129_CLASSIC": {
@@ -2185,9 +2185,9 @@
       "time": "12:05 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-11-29T08:58:26+05:30",
+      "alerted_at": "2026-11-29T10:08:27+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
