@@ -2163,9 +2163,9 @@
       "time": "11:10 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-11-29T08:58:26+05:30",
+      "alerted_at": "2026-11-29T09:13:26+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16887_20261129_NORMAL": {
       "movie": "O.M Operation Mole - Tamil",
