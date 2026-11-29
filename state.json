@@ -2120,7 +2120,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-11-29T07:48:16+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_16861_20261129_NORMAL": {
@@ -2144,6 +2144,50 @@
       "alerted_at": "2026-11-29T07:58:16+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_16892_20261129_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "10:40 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-29T08:58:26+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16882_20261129_NORMAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "11:10 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-29T08:58:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16887_20261129_NORMAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "11:55 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-29T08:58:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16871_20261129_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261129",
+      "time": "12:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-29T08:58:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
