@@ -2218,9 +2218,9 @@
       "time": "02:15 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-11-29T10:48:26+05:30",
+      "alerted_at": "2026-11-29T12:18:26+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16902_20261129_NORMAL": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
