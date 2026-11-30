@@ -778,7 +778,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-11-30T20:10:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93674_20261130_EXECUTIVE": {
@@ -833,7 +833,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-30T21:20:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93627_20261201_EXECUTIVE": {
@@ -1768,7 +1768,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-11-30T22:30:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_46922_20261130_CLASSIC": {
