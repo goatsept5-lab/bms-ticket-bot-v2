@@ -1594,6 +1594,149 @@
       "alerted_at": "2026-11-30T21:20:54+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "MCSK_17437_20261203_SPECIAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "10:55 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17433_20261203_SPECIAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "11:40 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17441_20261203_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "12:35 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17445_20261203_SPECIAL": {
+      "movie": "Delivery Boy - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "01:15 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17434_20261203_SPECIAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "03:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17442_20261203_SPECIAL": {
+      "movie": "Yeh Prem Mol Liya - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "03:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17446_20261203_SPECIAL": {
+      "movie": "Cosmic Samson - Malayalam",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "04:00 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17447_20261203_SPECIAL": {
+      "movie": "Yeh Prem Mol Liya - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "06:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17435_20261203_SPECIAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "07:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17443_20261203_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "07:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17448_20261203_SPECIAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17444_20261203_SPECIAL": {
+      "movie": "Yeh Prem Mol Liya - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17436_20261203_SPECIAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261203",
+      "time": "10:40 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T21:50:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
