@@ -1572,6 +1572,17 @@
       "alerted_at": "2026-11-30T20:40:55+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_16925_20261130_NORMAL": {
+      "movie": "You Can See Everything - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261130",
+      "time": "10:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-11-30T21:10:54+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
