@@ -613,7 +613,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-30T11:03:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93647_20261130_EXECUTIVE": {
@@ -624,7 +624,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-30T11:03:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93695_20261130_EXECUTIVE": {
@@ -646,7 +646,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93636_20261130_EXECUTIVE": {
@@ -657,7 +657,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93660_20261130_EXECUTIVE": {
@@ -679,7 +679,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93648_20261130_EXECUTIVE": {
@@ -701,7 +701,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93625_20261130_EXECUTIVE": {
@@ -712,7 +712,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93709_20261130_EXECUTIVE": {
@@ -723,7 +723,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-11-28T21:29:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93685_20261130_EXECUTIVE": {
@@ -733,9 +733,9 @@
       "time": "07:05 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-11-28T21:29:10+05:30",
+      "alerted_at": "2026-11-30T18:45:52+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93661_20261130_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -755,9 +755,9 @@
       "time": "08:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:29:10+05:30",
+      "alerted_at": "2026-11-30T18:45:52+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93697_20261130_EXECUTIVE": {
       "movie": "Gunmaaster G9 - Hindi",
@@ -766,9 +766,9 @@
       "time": "08:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-11-28T21:29:10+05:30",
+      "alerted_at": "2026-11-30T18:45:52+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93710_20261130_EXECUTIVE": {
       "movie": "Focker-In-Law - English",
@@ -1494,6 +1494,39 @@
       "price": 54.35,
       "alerted_at": "2026-11-30T12:08:59+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_16921_20261130_NORMAL": {
+      "movie": "Appakutty - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261130",
+      "time": "07:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T18:45:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16942_20261130_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261130",
+      "time": "07:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T18:45:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16923_20261130_NORMAL": {
+      "movie": "Sathyavan Savithiri - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261130",
+      "time": "07:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T18:45:52+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
