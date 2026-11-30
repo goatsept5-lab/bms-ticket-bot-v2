@@ -612,9 +612,9 @@
       "time": "01:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:29:10+05:30",
+      "alerted_at": "2026-11-30T11:03:57+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93647_20261130_EXECUTIVE": {
       "movie": "Scene - Tamil",
@@ -623,9 +623,9 @@
       "time": "01:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:29:10+05:30",
+      "alerted_at": "2026-11-30T11:03:57+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93695_20261130_EXECUTIVE": {
       "movie": "Bhogi - Telugu",
