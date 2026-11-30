@@ -1451,6 +1451,50 @@
       "alerted_at": "2026-11-30T10:38:57+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "PVHR_46981_20261130_CLASSIC": {
+      "movie": "Thiruvilaiyadal - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261130",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 54.12,
+      "alerted_at": "2026-11-30T12:08:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_46931_20261130_CLASSIC": {
+      "movie": "Yeh Prem Mol Liya - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261130",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T12:08:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_46915_20261130_CLASSIC": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261130",
+      "time": "11:40 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T12:08:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_46956_20261130_CLASSIC": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261130",
+      "time": "12:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T12:08:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
