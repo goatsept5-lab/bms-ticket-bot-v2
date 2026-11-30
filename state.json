@@ -1272,8 +1272,8 @@
       "time": "07:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-11-30T22:40:55+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93657_20261202_EXECUTIVE": {
@@ -1757,7 +1757,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-11-30T22:20:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_46976_20261130_CLASSIC": {
@@ -1768,6 +1768,39 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-11-30T22:30:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_46922_20261130_CLASSIC": {
+      "movie": "Scene - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261130",
+      "time": "10:05 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-11-30T22:40:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17400_20261130_SPECIAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261130",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T22:40:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17396_20261130_SPECIAL": {
+      "movie": "Yeh Prem Mol Liya - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261130",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-11-30T22:40:55+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
