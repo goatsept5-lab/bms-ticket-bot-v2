@@ -667,9 +667,9 @@
       "time": "03:55 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
+      "alerted_at": "2026-12-01T13:59:06+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93664_20261201_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara - Telugu",
@@ -1352,6 +1352,72 @@
       "alerted_at": "2026-12-01T12:39:06+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_16976_20261201_NORMAL": {
+      "movie": "Gunmaaster G9 - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "03:30 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16972_20261201_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "03:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17024_20261201_NORMAL": {
+      "movie": "ENE Repeat - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "03:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16959_20261201_NORMAL": {
+      "movie": "Godzilla Minus Zero - Japanese",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "04:20 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17034_20261201_NORMAL": {
+      "movie": "Sathyavan Savithiri - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "04:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16955_20261201_NORMAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "04:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
