@@ -1393,9 +1393,9 @@
       "time": "04:20 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-01T13:59:06+05:30",
+      "alerted_at": "2026-12-01T14:24:05+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17034_20261201_NORMAL": {
       "movie": "Sathyavan Savithiri - Tamil",
