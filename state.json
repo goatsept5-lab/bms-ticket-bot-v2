@@ -1317,7 +1317,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-01T11:29:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_16971_20261201_NORMAL": {
@@ -1329,6 +1329,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-01T10:34:05+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_16967_20261201_NORMAL": {
+      "movie": "Bhogi - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261201",
+      "time": "01:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-01T12:19:06+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
