@@ -711,9 +711,9 @@
       "time": "04:25 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
+      "alerted_at": "2026-12-01T14:29:06+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93713_20261201_EXECUTIVE": {
       "movie": "Appakutty - Tamil",
@@ -1371,8 +1371,8 @@
       "time": "03:45 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-01T13:59:06+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-01T14:29:06+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_17024_20261201_NORMAL": {
@@ -1394,7 +1394,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-01T14:24:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17034_20261201_NORMAL": {
@@ -1404,9 +1404,9 @@
       "time": "04:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-01T13:59:06+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-01T14:29:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_16955_20261201_NORMAL": {
       "movie": "Scene - Tamil",
@@ -1438,7 +1438,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-01T14:19:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
