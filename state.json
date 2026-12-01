@@ -612,9 +612,9 @@
       "time": "12:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
+      "alerted_at": "2026-12-01T10:54:05+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93711_20261201_EXECUTIVE": {
       "movie": "Sathyavan Savithiri - Tamil",
