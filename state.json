@@ -2307,7 +2307,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93822_20261206_EXECUTIVE": {
@@ -2353,6 +2353,28 @@
       "alerted_at": "2026-12-02T09:47:55+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_16987_20261202_NORMAL": {
+      "movie": "Delivery Boy - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261202",
+      "time": "11:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_16996_20261202_NORMAL": {
+      "movie": "Signal at 11:30 - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261202",
+      "time": "11:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
