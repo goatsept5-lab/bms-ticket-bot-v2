@@ -1559,7 +1559,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47082_20261204_CLASSIC": {
@@ -2318,6 +2318,39 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-02T09:37:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47117_20261204_CLASSIC": {
+      "movie": "Dune - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261204",
+      "time": "07:05 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-02T09:47:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47187_20261205_CLASSIC": {
+      "movie": "Dune - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261205",
+      "time": "07:05 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-02T09:47:55+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47191_20261206_CLASSIC": {
+      "movie": "Dune - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261206",
+      "time": "07:05 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-02T09:47:55+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
