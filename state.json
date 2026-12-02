@@ -220,622 +220,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "PVHR_47012_20261202_CLASSIC": {
-      "movie": "Chitukurinji - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "10:30 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47003_20261202_CLASSIC": {
-      "movie": "Niram - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "11:10 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46989_20261202_CLASSIC": {
-      "movie": "Thiruvilaiyadal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "11:30 AM",
-      "category": "CLASSIC",
-      "price": 54.12,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46939_20261202_CLASSIC": {
-      "movie": "Yeh Prem Mol Liya - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "11:30 AM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47034_20261202_CLASSIC": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "11:40 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47008_20261202_CLASSIC": {
-      "movie": "Dad's Little Friend - Telugu",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "12:00 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47038_20261202_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "12:35 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46927_20261202_CLASSIC": {
-      "movie": "Scene - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "12:35 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47013_20261202_CLASSIC": {
-      "movie": "Minnum Oar Iravu - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "01:40 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47004_20261202_CLASSIC": {
-      "movie": "Jedusi - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "02:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46990_20261202_CLASSIC": {
-      "movie": "ENE Repeat - Telugu",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "02:55 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46940_20261202_CLASSIC": {
-      "movie": "Yeh Prem Mol Liya - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "03:05 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47035_20261202_CLASSIC": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "03:20 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46928_20261202_CLASSIC": {
-      "movie": "Scene - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "03:45 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47039_20261202_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "03:55 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47014_20261202_CLASSIC": {
-      "movie": "Sathyavan Savithiri - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "04:15 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47005_20261202_CLASSIC": {
-      "movie": "Focker-In-Law - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "04:35 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46991_20261202_CLASSIC": {
-      "movie": "Hail Mary - Malayalam",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "06:20 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46941_20261202_CLASSIC": {
-      "movie": "Yeh Prem Mol Liya - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "06:40 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46929_20261202_CLASSIC": {
-      "movie": "Scene - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "06:55 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47036_20261202_CLASSIC": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "07:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47010_20261202_CLASSIC": {
-      "movie": "Delivery Boy - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "07:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47006_20261202_CLASSIC": {
-      "movie": "Signal at 11:30 - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "07:05 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47040_20261202_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "07:15 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47015_20261202_CLASSIC": {
-      "movie": "Appakutty - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "07:15 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47007_20261202_CLASSIC": {
-      "movie": "You Can See Everything - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "09:45 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46992_20261202_CLASSIC": {
-      "movie": "Cosmic Samson - Malayalam",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "09:55 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46930_20261202_CLASSIC": {
-      "movie": "Scene - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "10:05 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47016_20261202_CLASSIC": {
-      "movie": "Gunmaaster G9 - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "10:10 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_46942_20261202_CLASSIC": {
-      "movie": "Yeh Prem Mol Liya - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "10:15 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47041_20261202_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "10:35 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47037_20261202_CLASSIC": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261202",
-      "time": "10:40 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T19:39:08+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93631_20261202_EXECUTIVE": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "10:00 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T08:02:54+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "INTO_93667_20261202_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "12:40 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93691_20261202_EXECUTIVE": {
-      "movie": "Delivery Boy - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "12:50 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93715_20261202_EXECUTIVE": {
-      "movie": "Sathyavan Savithiri - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "01:00 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93655_20261202_EXECUTIVE": {
-      "movie": "Scene - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "01:00 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93703_20261202_EXECUTIVE": {
-      "movie": "Bhogi - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "01:05 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93692_20261202_EXECUTIVE": {
-      "movie": "Hail Mary - Malayalam",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "03:40 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93644_20261202_EXECUTIVE": {
-      "movie": "Scene - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "03:55 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93668_20261202_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "04:05 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93716_20261202_EXECUTIVE": {
-      "movie": "Signal at 11:30 - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "04:05 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93656_20261202_EXECUTIVE": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "04:15 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93704_20261202_EXECUTIVE": {
-      "movie": "Yeh Prem Mol Liya - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "04:25 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93633_20261202_EXECUTIVE": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "06:30 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93717_20261202_EXECUTIVE": {
-      "movie": "Appakutty - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "06:50 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93693_20261202_EXECUTIVE": {
-      "movie": "You Can See Everything - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "07:05 PM",
-      "category": "EXECUTIVE",
-      "price": 61.74,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93669_20261202_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "07:35 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-30T22:40:55+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93657_20261202_EXECUTIVE": {
-      "movie": "Scene - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "08:00 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93705_20261202_EXECUTIVE": {
-      "movie": "Gunmaaster G9 - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "08:00 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93718_20261202_EXECUTIVE": {
-      "movie": "Focker-In-Law - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "10:10 PM",
-      "category": "EXECUTIVE",
-      "price": 61.74,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93682_20261202_EXECUTIVE": {
-      "movie": "ENE Repeat - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "10:40 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93694_20261202_EXECUTIVE": {
-      "movie": "Cosmic Samson - Malayalam",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "10:50 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93670_20261202_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "11:00 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93706_20261202_EXECUTIVE": {
-      "movie": "Yeh Prem Mol Liya - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "11:05 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93646_20261202_EXECUTIVE": {
-      "movie": "Scene - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261202",
-      "time": "11:20 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-11-28T21:44:10+05:30",
-      "sold_out": false,
-      "soon_alerted": false
-    },
     "CBMC_17017_20261219_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
       "theatre": "Cinepolis: BSR Mall, OMR",
@@ -1174,7 +558,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93750_20261203_EXECUTIVE": {
@@ -1185,7 +569,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93726_20261203_EXECUTIVE": {
@@ -1262,7 +646,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47104_20261204_CLASSIC": {
@@ -1284,7 +668,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47093_20261204_CLASSIC": {
@@ -1295,7 +679,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47091_20261204_CLASSIC": {
@@ -1306,7 +690,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47092_20261204_CLASSIC": {
@@ -1328,7 +712,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47121_20261204_CLASSIC": {
@@ -1339,7 +723,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47105_20261204_CLASSIC": {
@@ -1361,7 +745,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47100_20261204_CLASSIC": {
@@ -1372,7 +756,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47118_20261204_CLASSIC": {
@@ -1383,7 +767,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47097_20261204_CLASSIC": {
@@ -1394,7 +778,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47115_20261204_CLASSIC": {
@@ -1416,7 +800,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47111_20261204_CLASSIC": {
@@ -1427,7 +811,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47106_20261204_CLASSIC": {
@@ -1449,7 +833,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47116_20261204_CLASSIC": {
@@ -1471,7 +855,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47098_20261204_CLASSIC": {
@@ -1482,7 +866,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47112_20261204_CLASSIC": {
@@ -1493,7 +877,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47107_20261204_CLASSIC": {
@@ -1515,7 +899,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47099_20261204_CLASSIC": {
@@ -1526,7 +910,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47102_20261204_CLASSIC": {
@@ -1537,7 +921,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47113_20261204_CLASSIC": {
@@ -1548,7 +932,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47119_20261204_CLASSIC": {
@@ -1570,7 +954,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47108_20261204_CLASSIC": {
@@ -1735,7 +1119,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47151_20261205_CLASSIC": {
@@ -1922,7 +1306,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47132_20261205_CLASSIC": {
@@ -2295,8 +1679,8 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-03T02:32:43+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93820_20261206_EXECUTIVE": {
@@ -2307,7 +1691,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-02T10:17:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93822_20261206_EXECUTIVE": {
@@ -2318,7 +1702,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-02T09:37:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47117_20261204_CLASSIC": {
@@ -2329,7 +1713,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-02T09:47:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47187_20261205_CLASSIC": {
@@ -2353,39 +1737,6 @@
       "alerted_at": "2026-12-02T09:47:55+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "CBMC_16987_20261202_NORMAL": {
-      "movie": "Delivery Boy - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261202",
-      "time": "11:00 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T10:07:56+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "CBMC_16996_20261202_NORMAL": {
-      "movie": "Signal at 11:30 - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261202",
-      "time": "11:00 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T10:07:56+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "CBMC_17013_20261202_NORMAL": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261202",
-      "time": "11:10 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T10:17:55+05:30",
-      "sold_out": false,
-      "soon_alerted": true
     },
     "INTO_93762_20261204_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -2417,6 +1768,50 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-02T10:37:55+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "INTO_93856_20261205_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-03T02:32:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93858_20261205_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "07:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-03T02:32:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93860_20261206_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-03T02:32:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93862_20261206_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "07:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-03T02:32:43+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
