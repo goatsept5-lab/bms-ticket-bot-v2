@@ -1943,8 +1943,8 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-02T08:27:54+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47133_20261206_CLASSIC": {
@@ -2317,8 +2317,8 @@
       "time": "07:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-02T08:27:54+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
