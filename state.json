@@ -1328,7 +1328,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47191_20261206_CLASSIC": {
@@ -1889,7 +1889,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-04T19:04:23+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17237_20261204_NORMAL": {
@@ -1922,6 +1922,28 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-04T18:54:24+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93774_20261204_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "07:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T19:14:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17192_20261204_NORMAL": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261204",
+      "time": "08:05 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T19:14:23+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
