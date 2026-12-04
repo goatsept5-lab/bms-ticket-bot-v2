@@ -833,7 +833,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47131_20261205_CLASSIC": {
@@ -1185,7 +1185,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47137_20261206_CLASSIC": {
@@ -1956,6 +1956,50 @@
       "price": 54.35,
       "alerted_at": "2026-12-04T19:49:23+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "PVHR_47218_20261205_CLASSIC": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261205",
+      "time": "08:10 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T20:59:24+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47217_20261205_CLASSIC": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261205",
+      "time": "09:00 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T20:59:24+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47219_20261206_CLASSIC": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261206",
+      "time": "08:10 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T20:59:24+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47220_20261206_CLASSIC": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261206",
+      "time": "09:00 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T20:59:24+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
