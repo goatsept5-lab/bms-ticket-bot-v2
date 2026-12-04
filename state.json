@@ -436,9 +436,9 @@
       "time": "06:35 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "alerted_at": "2026-12-04T16:39:23+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47116_20261204_CLASSIC": {
       "movie": "Mayan - Beyond The Shadows - Malayalam",
@@ -1702,7 +1702,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-04T16:04:23+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93779_20261204_EXECUTIVE": {
