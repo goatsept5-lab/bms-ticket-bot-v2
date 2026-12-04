@@ -1075,7 +1075,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47156_20261206_CLASSIC": {
@@ -1361,7 +1361,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-04T18:29:24+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93756_20261204_EXECUTIVE": {
@@ -1878,7 +1878,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-04T18:39:23+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17218_20261204_NORMAL": {
@@ -1889,7 +1889,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-04T18:39:23+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17237_20261204_NORMAL": {
@@ -1902,6 +1902,28 @@
       "alerted_at": "2026-12-04T18:39:23+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "INTO_93768_20261204_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T18:54:24+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93766_20261204_EXECUTIVE": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T18:54:24+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
