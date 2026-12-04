@@ -2034,6 +2034,28 @@
       "alerted_at": "2026-12-04T21:19:23+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "PVHR_47221_20261205_CLASSIC": {
+      "movie": "Appakutty - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261205",
+      "time": "07:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T21:24:24+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47222_20261206_CLASSIC": {
+      "movie": "Appakutty - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261206",
+      "time": "07:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T21:24:24+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
