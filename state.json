@@ -921,7 +921,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93824_20261205_EXECUTIVE": {
@@ -1295,7 +1295,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-04T20:29:23+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93822_20261206_EXECUTIVE": {
@@ -2001,6 +2001,39 @@
       "alerted_at": "2026-12-04T20:59:24+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17493_20261204_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261204",
+      "time": "10:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T21:19:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17203_20261204_NORMAL": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261204",
+      "time": "10:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T21:19:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49098_20261204_PEARL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261204",
+      "time": "10:50 PM",
+      "category": "PEARL",
+      "price": 59.0,
+      "alerted_at": "2026-12-04T21:19:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
