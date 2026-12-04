@@ -1781,6 +1781,17 @@
       "alerted_at": "2026-12-04T16:24:22+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_17202_20261204_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261204",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T17:54:24+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
