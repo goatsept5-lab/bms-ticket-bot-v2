@@ -261,7 +261,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47109_20261204_CLASSIC": {
@@ -272,7 +272,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47093_20261204_CLASSIC": {
@@ -305,7 +305,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47096_20261204_CLASSIC": {
@@ -338,7 +338,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47110_20261204_CLASSIC": {
@@ -381,8 +381,8 @@
       "time": "03:45 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47115_20261204_CLASSIC": {
@@ -403,8 +403,8 @@
       "time": "03:45 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47111_20261204_CLASSIC": {
@@ -414,9 +414,9 @@
       "time": "04:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47106_20261204_CLASSIC": {
       "movie": "Train - Tamil",
@@ -426,7 +426,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47101_20261204_CLASSIC": {
@@ -436,8 +436,8 @@
       "time": "06:35 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47116_20261204_CLASSIC": {
@@ -492,7 +492,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47114_20261204_CLASSIC": {
@@ -800,7 +800,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47203_20261205_CLASSIC": {
@@ -1361,7 +1361,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-02T10:37:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93756_20261204_EXECUTIVE": {
@@ -1427,7 +1427,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47123_20261204_CLASSIC": {
@@ -1438,7 +1438,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47124_20261204_CLASSIC": {
@@ -1449,7 +1449,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47125_20261204_CLASSIC": {
@@ -1460,7 +1460,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47126_20261204_CLASSIC": {
@@ -1471,7 +1471,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93791_20261204_EXECUTIVE": {
@@ -1515,7 +1515,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93840_20261205_EXECUTIVE": {
@@ -1603,7 +1603,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93845_20261206_EXECUTIVE": {
@@ -1614,7 +1614,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:57:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93847_20261206_EXECUTIVE": {
@@ -1625,7 +1625,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47172_20261206_CLASSIC": {
@@ -1682,6 +1682,94 @@
       "alerted_at": "2026-12-04T02:27:41+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_93788_20261204_EXECUTIVE": {
+      "movie": "Many Many Happy Returns - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93782_20261204_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93779_20261204_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "04:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93784_20261204_EXECUTIVE": {
+      "movie": "Dune - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "04:05 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93773_20261204_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261204",
+      "time": "04:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17193_20261204_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261204",
+      "time": "04:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17216_20261204_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261204",
+      "time": "04:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17191_20261204_NORMAL": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261204",
+      "time": "04:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-04T16:04:23+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
