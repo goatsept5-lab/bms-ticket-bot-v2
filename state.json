@@ -557,9 +557,9 @@
       "time": "10:30 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
+      "alerted_at": "2026-12-04T20:34:23+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47108_20261204_CLASSIC": {
       "movie": "Train - Tamil",
