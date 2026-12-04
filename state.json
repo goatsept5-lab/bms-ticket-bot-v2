@@ -249,9 +249,9 @@
       "time": "07:15 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T05:19:20+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47149_20261205_CLASSIC": {
       "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
