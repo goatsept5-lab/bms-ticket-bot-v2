@@ -524,9 +524,9 @@
       "time": "10:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T20:16:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47162_20261205_CLASSIC": {
       "movie": "Eetha - Hindi",
@@ -535,9 +535,9 @@
       "time": "10:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T20:16:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47143_20261205_CLASSIC": {
       "movie": "Hello Kadhal - Tamil",
@@ -4111,6 +4111,17 @@
       "category": "PEARL",
       "price": 59.0,
       "alerted_at": "2026-12-05T20:06:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17468_20261205_SPECIAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261205",
+      "time": "10:40 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T20:16:45+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
