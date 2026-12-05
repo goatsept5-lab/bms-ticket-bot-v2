@@ -789,7 +789,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47165_20261206_CLASSIC": {
@@ -4110,8 +4110,8 @@
       "time": "10:50 PM",
       "category": "PEARL",
       "price": 59.0,
-      "alerted_at": "2026-12-05T20:51:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T21:26:45+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_17468_20261205_SPECIAL": {
@@ -4143,8 +4143,8 @@
       "time": "10:30 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-05T20:56:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T21:26:45+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93992_20261207_EXECUTIVE": {
@@ -4245,6 +4245,50 @@
       "alerted_at": "2026-12-05T21:16:46+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "PVHR_47373_20261208_CLASSIC": {
+      "movie": "Scene - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261208",
+      "time": "10:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:26:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47374_20261208_CLASSIC": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261208",
+      "time": "11:35 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:26:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47365_20261208_CLASSIC": {
+      "movie": "Appakutty - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261208",
+      "time": "03:45 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:26:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93999_20261208_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261208",
+      "time": "07:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:26:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
