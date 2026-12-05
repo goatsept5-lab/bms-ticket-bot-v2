@@ -3121,7 +3121,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47348_20261207_CLASSIC": {
@@ -4100,7 +4100,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-05T20:41:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49117_20261205_PEARL": {
