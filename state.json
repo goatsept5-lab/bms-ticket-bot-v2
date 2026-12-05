@@ -4047,6 +4047,17 @@
       "alerted_at": "2026-12-05T18:56:45+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_93830_20261205_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "07:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T19:11:45+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
