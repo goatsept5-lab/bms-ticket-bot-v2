@@ -337,9 +337,9 @@
       "time": "12:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T10:56:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47129_20261205_CLASSIC": {
       "movie": "Train - Tamil",
@@ -1594,6 +1594,17 @@
       "alerted_at": "2026-12-05T10:26:47+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17119_20261205_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "11:50 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T10:56:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
