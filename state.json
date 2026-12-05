@@ -4110,8 +4110,8 @@
       "time": "10:50 PM",
       "category": "PEARL",
       "price": 59.0,
-      "alerted_at": "2026-12-05T21:26:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T22:31:46+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_17468_20261205_SPECIAL": {
@@ -4298,7 +4298,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T21:36:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93831_20261205_EXECUTIVE": {
@@ -4308,8 +4308,8 @@
       "time": "10:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T21:46:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T22:31:46+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93811_20261205_EXECUTIVE": {
@@ -4319,8 +4319,8 @@
       "time": "10:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-05T22:01:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T22:31:46+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93803_20261205_EXECUTIVE": {
@@ -4342,7 +4342,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-05T22:26:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93859_20261205_EXECUTIVE": {
