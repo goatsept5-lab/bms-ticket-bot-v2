@@ -271,9 +271,9 @@
       "time": "10:20 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T08:21:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47139_20261205_CLASSIC": {
       "movie": "Hello Kadhal - Tamil",
