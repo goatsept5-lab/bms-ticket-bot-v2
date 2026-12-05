@@ -536,7 +536,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-05T20:16:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47143_20261205_CLASSIC": {
@@ -4077,8 +4077,8 @@
       "time": "10:40 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-05T19:26:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T21:16:46+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49116_20261205_PEARL": {
@@ -4234,6 +4234,17 @@
       "alerted_at": "2026-12-05T21:06:46+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17145_20261205_NORMAL": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T21:16:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
