@@ -283,7 +283,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T08:56:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47201_20261205_CLASSIC": {
@@ -359,9 +359,9 @@
       "time": "01:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T11:41:47+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47160_20261205_CLASSIC": {
       "movie": "Eetha - Hindi",
@@ -1459,9 +1459,9 @@
       "time": "01:40 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "alerted_at": "2026-12-05T11:41:47+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17211_20261205_NORMAL": {
       "movie": "Train - Tamil",
@@ -1625,6 +1625,17 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T11:36:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93792_20261205_EXECUTIVE": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "11:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T11:41:47+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
