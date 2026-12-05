@@ -1636,7 +1636,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T11:41:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93839_20261205_EXECUTIVE": {
@@ -2879,6 +2879,28 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17210_20261205_NORMAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:36:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93793_20261205_EXECUTIVE": {
+      "movie": "Violent Night 2 - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "03:25 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-05T12:36:46+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
