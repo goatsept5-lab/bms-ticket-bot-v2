@@ -261,7 +261,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47128_20261205_CLASSIC": {
@@ -1341,6 +1341,28 @@
       "alerted_at": "2026-12-05T01:09:20+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17246_20261205_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "08:30 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T07:51:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17222_20261205_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "08:45 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T07:51:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
