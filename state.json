@@ -3926,6 +3926,17 @@
       "alerted_at": "2026-12-05T17:11:45+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_93868_20261206_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "08:30 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T17:51:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
