@@ -1063,8 +1063,8 @@
       "time": "12:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T08:16:47+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93840_20261205_EXECUTIVE": {
@@ -1085,9 +1085,9 @@
       "time": "10:15 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
+      "alerted_at": "2026-12-05T08:16:47+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47168_20261205_CLASSIC": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -1372,6 +1372,17 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-05T07:56:47+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93867_20261205_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "08:30 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T08:16:47+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
