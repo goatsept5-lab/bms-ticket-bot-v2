@@ -4077,8 +4077,8 @@
       "time": "10:40 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-05T21:16:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T21:56:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49116_20261205_PEARL": {
@@ -4176,8 +4176,8 @@
       "time": "10:00 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-05T21:06:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T21:56:45+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93993_20261208_EXECUTIVE": {
