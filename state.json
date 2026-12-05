@@ -348,9 +348,9 @@
       "time": "01:25 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-05T11:56:47+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47140_20261205_CLASSIC": {
       "movie": "Hello Kadhal - Tamil",
@@ -1305,8 +1305,8 @@
       "time": "03:45 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-05T01:09:20+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T11:56:47+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47225_20261205_CLASSIC": {
@@ -1481,8 +1481,8 @@
       "time": "02:55 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T11:56:47+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_17251_20261205_NORMAL": {
@@ -1625,7 +1625,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T11:36:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93792_20261205_EXECUTIVE": {
@@ -1638,6 +1638,39 @@
       "alerted_at": "2026-12-05T11:41:47+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_93839_20261205_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "12:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T11:56:47+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17497_20261205_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261205",
+      "time": "03:55 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T11:56:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17467_20261205_SPECIAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261205",
+      "time": "07:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T11:56:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
