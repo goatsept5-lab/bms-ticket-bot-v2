@@ -997,8 +997,8 @@
       "time": "12:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-04T18:39:23+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T09:16:46+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93858_20261205_EXECUTIVE": {
@@ -1383,7 +1383,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T08:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17238_20261205_NORMAL": {
@@ -1416,6 +1416,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T09:06:47+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93866_20261205_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "09:25 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:16:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17117_20261205_NORMAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:10 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:16:46+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
