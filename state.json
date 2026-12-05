@@ -349,7 +349,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47140_20261205_CLASSIC": {
@@ -953,8 +953,8 @@
       "time": "12:45 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-04T20:29:23+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T10:26:47+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93822_20261206_EXECUTIVE": {
@@ -1064,7 +1064,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93840_20261205_EXECUTIVE": {
@@ -1438,7 +1438,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T09:16:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17254_20261205_NORMAL": {
@@ -1526,7 +1526,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17122_20261205_NORMAL": {
@@ -1548,7 +1548,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17123_20261205_NORMAL": {
@@ -1583,6 +1583,17 @@
       "alerted_at": "2026-12-05T09:56:47+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MCSK_17511_20261205_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261205",
+      "time": "04:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T10:26:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
