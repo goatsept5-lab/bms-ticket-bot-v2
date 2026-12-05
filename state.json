@@ -3186,8 +3186,8 @@
       "time": "04:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T18:56:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93875_20261207_EXECUTIVE": {
@@ -4034,6 +4034,17 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T18:51:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49152_20261205_PEARL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261205",
+      "time": "07:10 PM",
+      "category": "PEARL",
+      "price": 59.0,
+      "alerted_at": "2026-12-05T18:56:45+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
