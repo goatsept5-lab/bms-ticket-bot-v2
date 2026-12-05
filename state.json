@@ -242,358 +242,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "PVHR_47127_20261205_CLASSIC": {
-      "movie": "Train - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:15 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T05:19:20+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47149_20261205_CLASSIC": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "09:20 AM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47128_20261205_CLASSIC": {
-      "movie": "Train - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:20 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T08:21:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47139_20261205_CLASSIC": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:55 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T08:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47201_20261205_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "11:35 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47193_20261205_CLASSIC": {
-      "movie": "Scene - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "11:45 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:46:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47209_20261205_CLASSIC": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "12:05 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47150_20261205_CLASSIC": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "12:30 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T10:31:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47185_20261205_CLASSIC": {
-      "movie": "Pizza Boys - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "12:55 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T10:56:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47129_20261205_CLASSIC": {
-      "movie": "Train - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "01:25 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47140_20261205_CLASSIC": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "01:40 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:41:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47160_20261205_CLASSIC": {
-      "movie": "Eetha - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "02:50 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T12:51:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47202_20261205_CLASSIC": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "02:55 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47151_20261205_CLASSIC": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "03:45 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47210_20261205_CLASSIC": {
-      "movie": "Alias Rukmini - Telugu",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "03:45 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47186_20261205_CLASSIC": {
-      "movie": "Many Many Happy Returns - Malayalam",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "03:45 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47141_20261205_CLASSIC": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "04:30 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47130_20261205_CLASSIC": {
-      "movie": "Train - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "04:35 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47161_20261205_CLASSIC": {
-      "movie": "Eetha - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "06:35 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47211_20261205_CLASSIC": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "06:45 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47203_20261205_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "06:50 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47152_20261205_CLASSIC": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:00 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47142_20261205_CLASSIC": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:25 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47131_20261205_CLASSIC": {
-      "movie": "Train - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:45 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47212_20261205_CLASSIC": {
-      "movie": "Violent Night 2 - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "09:55 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-05T19:56:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47153_20261205_CLASSIC": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:15 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T20:16:45+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "PVHR_47162_20261205_CLASSIC": {
-      "movie": "Eetha - Hindi",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:15 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T20:16:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47143_20261205_CLASSIC": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:20 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47204_20261205_CLASSIC": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:20 PM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T06:44:19+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47188_20261205_CLASSIC": {
-      "movie": "Dune: Part Two - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:30 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-05T22:16:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47132_20261205_CLASSIC": {
-      "movie": "Train - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:55 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93824_20261205_EXECUTIVE": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "09:00 AM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-02T08:27:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "PVHR_47133_20261206_CLASSIC": {
       "movie": "Train - Tamil",
       "theatre": "PVR: Heritage RSL ECR",
@@ -968,17 +616,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "PVHR_47187_20261205_CLASSIC": {
-      "movie": "Dune - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:05 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "PVHR_47191_20261206_CLASSIC": {
       "movie": "Dune - English",
       "theatre": "PVR: Heritage RSL ECR",
@@ -988,28 +625,6 @@
       "price": 61.74,
       "alerted_at": "2026-12-02T09:47:55+05:30",
       "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_93856_20261205_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "12:50 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:16:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93858_20261205_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "07:25 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-04T20:44:24+05:30",
-      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93860_20261206_EXECUTIVE": {
@@ -1031,105 +646,6 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-03T02:32:43+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93865_20261205_EXECUTIVE": {
-      "movie": "Eetha - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "08:45 AM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93864_20261205_EXECUTIVE": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "09:40 AM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-04T16:29:23+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93808_20261205_EXECUTIVE": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "12:40 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93840_20261205_EXECUTIVE": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "03:10 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47167_20261205_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:15 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T08:16:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47168_20261205_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "01:20 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T10:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47169_20261205_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "04:30 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47170_20261205_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:40 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47171_20261205_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "10:50 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-04T02:27:41+05:30",
       "sold_out": true,
       "soon_alerted": false
     },
@@ -1207,7 +723,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47175_20261206_CLASSIC": {
@@ -1218,7 +734,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47176_20261206_CLASSIC": {
@@ -1230,28 +746,6 @@
       "price": 54.35,
       "alerted_at": "2026-12-04T02:27:41+05:30",
       "sold_out": false,
-      "soon_alerted": false
-    },
-    "PVHR_47218_20261205_CLASSIC": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "08:10 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T06:14:20+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47217_20261205_CLASSIC": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "09:00 AM",
-      "category": "CLASSIC",
-      "price": 59.43,
-      "alerted_at": "2026-12-04T20:59:24+05:30",
-      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47219_20261206_CLASSIC": {
@@ -1276,17 +770,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "PVHR_47221_20261205_CLASSIC": {
-      "movie": "Appakutty - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:25 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-04T21:24:24+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "PVHR_47222_20261206_CLASSIC": {
       "movie": "Appakutty - Tamil",
       "theatre": "PVR: Heritage RSL ECR",
@@ -1297,28 +780,6 @@
       "alerted_at": "2026-12-04T21:24:24+05:30",
       "sold_out": true,
       "soon_alerted": false
-    },
-    "PVHR_47224_20261205_CLASSIC": {
-      "movie": "Appakutty - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "03:45 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47225_20261205_CLASSIC": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261205",
-      "time": "07:25 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T17:26:44+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "PVHR_47223_20261206_CLASSIC": {
       "movie": "Appakutty - Tamil",
@@ -1341,347 +802,6 @@
       "alerted_at": "2026-12-05T01:09:20+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "CBMC_17246_20261205_NORMAL": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "08:30 AM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T08:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17222_20261205_NORMAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "08:45 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T08:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17248_20261205_NORMAL": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "08:55 AM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T07:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93867_20261205_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "08:30 AM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T08:16:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17238_20261205_NORMAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "09:25 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T08:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93838_20261205_EXECUTIVE": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "09:05 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T08:51:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17135_20261205_NORMAL": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:00 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:06:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93866_20261205_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "09:25 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:16:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17117_20261205_NORMAL": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:10 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:16:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17254_20261205_NORMAL": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "11:55 AM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17132_20261205_NORMAL": {
-      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "01:40 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T11:41:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17211_20261205_NORMAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "01:45 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17120_20261205_NORMAL": {
-      "movie": "Ramayana (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "02:55 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17251_20261205_NORMAL": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "04:10 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17136_20261205_NORMAL": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "04:15 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17240_20261205_NORMAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "07:30 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17213_20261205_NORMAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "07:55 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17122_20261205_NORMAL": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:20 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T09:21:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17141_20261205_NORMAL": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:30 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T10:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17123_20261205_NORMAL": {
-      "movie": "Hail Mary - Malayalam",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:25 AM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T09:31:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93827_20261205_EXECUTIVE": {
-      "movie": "Train - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "10:05 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T09:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17131_20261205_NORMAL": {
-      "movie": "Alias Rukmini - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:45 AM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T09:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17511_20261205_SPECIAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "04:10 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T10:26:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17119_20261205_NORMAL": {
-      "movie": "Hail Mary - Malayalam",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "11:50 AM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T10:56:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17138_20261205_NORMAL": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "12:25 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:26:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17470_20261205_SPECIAL": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "01:00 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93792_20261205_EXECUTIVE": {
-      "movie": "O.M Operation Mole - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "11:50 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:41:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93839_20261205_EXECUTIVE": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "12:10 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17497_20261205_SPECIAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "03:55 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "MCSK_17467_20261205_SPECIAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "07:30 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T11:56:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_93800_20261205_EXECUTIVE": {
-      "movie": "Eetha - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "12:20 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T12:06:47+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "PVHR_47247_20261207_CLASSIC": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -2805,61 +1925,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "MCSK_17507_20261205_SPECIAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "12:10 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T12:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "MCSK_17498_20261205_SPECIAL": {
-      "movie": "Scene - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "12:45 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T12:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93816_20261205_EXECUTIVE": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "12:45 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T12:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93828_20261205_EXECUTIVE": {
-      "movie": "Train - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "01:10 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T12:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17239_20261205_NORMAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "01:15 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T12:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "PVHR_47352_20261208_CLASSIC": {
       "movie": "Scene - Tamil",
       "theatre": "PVR: Heritage RSL ECR",
@@ -2879,72 +1944,6 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17210_20261205_NORMAL": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "01:30 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T12:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93793_20261205_EXECUTIVE": {
-      "movie": "Violent Night 2 - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "03:25 PM",
-      "category": "EXECUTIVE",
-      "price": 61.74,
-      "alerted_at": "2026-12-05T13:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17212_20261205_NORMAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "04:50 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T13:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17137_20261205_NORMAL": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:50 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T13:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17214_20261205_NORMAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "11:00 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T13:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17241_20261205_NORMAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "11:05 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T13:26:46+05:30",
       "sold_out": true,
       "soon_alerted": false
     },
@@ -3102,17 +2101,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "INTO_93817_20261205_EXECUTIVE": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "04:30 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "CBMC_17154_20261206_NORMAL": {
       "movie": "Ramayana (Tamil) - Tamil",
       "theatre": "Cinepolis: BSR Mall, OMR",
@@ -3121,7 +2109,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T21:06:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47348_20261207_CLASSIC": {
@@ -3253,7 +2241,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93894_20261207_EXECUTIVE": {
@@ -3748,7 +2736,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93929_20261209_EXECUTIVE": {
@@ -3814,7 +2802,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93975_20261209_EXECUTIVE": {
@@ -3880,7 +2868,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93961_20261209_EXECUTIVE": {
@@ -3938,138 +2926,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "CBMC_17144_20261205_NORMAL": {
-      "movie": "Eetha - Hindi",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "06:45 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T17:56:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17121_20261205_NORMAL": {
-      "movie": "Many Many Happy Returns - Malayalam",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "06:45 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T17:56:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17134_20261205_NORMAL": {
-      "movie": "Alias Rukmini - Telugu",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "08:05 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T18:31:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17140_20261205_NORMAL": {
-      "movie": "Dune: Part Two - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "07:10 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-05T18:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93841_20261205_EXECUTIVE": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "06:30 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T18:16:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93794_20261205_EXECUTIVE": {
-      "movie": "Scene - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "06:30 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T18:16:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17209_20261205_NORMAL": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "07:35 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T18:41:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93802_20261205_EXECUTIVE": {
-      "movie": "Eetha - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "07:00 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T18:51:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93810_20261205_EXECUTIVE": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "07:00 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T18:51:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "ACON_49152_20261205_PEARL": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261205",
-      "time": "07:10 PM",
-      "category": "PEARL",
-      "price": 59.0,
-      "alerted_at": "2026-12-05T18:56:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93830_20261205_EXECUTIVE": {
-      "movie": "Train - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "07:20 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T19:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93818_20261205_EXECUTIVE": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "07:40 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T19:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "INTO_93863_20261206_EXECUTIVE": {
       "movie": "Dune: Part Two - English",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -4080,72 +2936,6 @@
       "alerted_at": "2026-12-05T21:56:45+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "ACON_49116_20261205_PEARL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261205",
-      "time": "07:50 PM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-05T19:36:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "ACON_49151_20261205_PEARL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261205",
-      "time": "10:40 PM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-05T20:41:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "ACON_49117_20261205_PEARL": {
-      "movie": "Vrushakarma - Telugu",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261205",
-      "time": "10:50 PM",
-      "category": "PEARL",
-      "price": 59.0,
-      "alerted_at": "2026-12-05T22:31:46+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "MCSK_17468_20261205_SPECIAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "10:40 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T20:41:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17562_20261205_SPECIAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261205",
-      "time": "10:40 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T20:41:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17125_20261205_NORMAL": {
-      "movie": "Scene - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:30 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-05T22:16:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "INTO_93992_20261207_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -4168,17 +2958,6 @@
       "alerted_at": "2026-12-05T20:56:45+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "CBMC_17436_20261205_NORMAL": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:00 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T21:56:45+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "INTO_93993_20261208_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -4235,17 +3014,6 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "CBMC_17145_20261205_NORMAL": {
-      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261205",
-      "time": "10:10 PM",
-      "category": "NORMAL",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T21:16:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "PVHR_47373_20261208_CLASSIC": {
       "movie": "Scene - Tamil",
       "theatre": "PVR: Heritage RSL ECR",
@@ -4290,82 +3058,38 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "INTO_93795_20261205_EXECUTIVE": {
-      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+    "INTO_94000_20261208_EXECUTIVE": {
+      "movie": "O.M Operation Mole - Tamil",
       "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "09:45 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T21:36:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93831_20261205_EXECUTIVE": {
-      "movie": "Train - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "10:25 PM",
+      "date": "20261208",
+      "time": "11:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T22:46:45+05:30",
+      "alerted_at": "2026-12-06T01:42:00+05:30",
       "sold_out": false,
-      "soon_alerted": true
+      "soon_alerted": false
     },
-    "INTO_93811_20261205_EXECUTIVE": {
-      "movie": "Mayan - Beyond The Shadows - Malayalam",
+    "INTO_94001_20261208_EXECUTIVE": {
+      "movie": "Scene - Tamil",
       "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "10:15 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T22:31:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93803_20261205_EXECUTIVE": {
-      "movie": "Eetha - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "10:30 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-05T22:16:46+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "ACON_49122_20261205_PEARL": {
-      "movie": "Train - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261205",
-      "time": "10:35 PM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-05T22:26:46+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_93859_20261205_EXECUTIVE": {
-      "movie": "Dune: Part Two - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "10:40 PM",
-      "category": "EXECUTIVE",
-      "price": 61.74,
-      "alerted_at": "2026-12-05T22:46:45+05:30",
-      "sold_out": false,
-      "soon_alerted": true
-    },
-    "INTO_93851_20261205_EXECUTIVE": {
-      "movie": "Hello Kadhal - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261205",
-      "time": "10:40 PM",
+      "date": "20261208",
+      "time": "06:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T22:26:46+05:30",
+      "alerted_at": "2026-12-06T01:42:00+05:30",
       "sold_out": false,
-      "soon_alerted": true
+      "soon_alerted": false
+    },
+    "PVHR_47376_20261208_CLASSIC": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261208",
+      "time": "06:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T01:42:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
