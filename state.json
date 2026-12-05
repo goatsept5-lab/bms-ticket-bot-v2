@@ -370,9 +370,9 @@
       "time": "02:50 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-05T12:51:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47202_20261205_CLASSIC": {
       "movie": "Vrushakarma - Telugu",
