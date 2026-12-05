@@ -4067,7 +4067,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T19:26:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93863_20261206_EXECUTIVE": {
@@ -4100,7 +4100,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-05T20:06:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49117_20261205_PEARL": {
