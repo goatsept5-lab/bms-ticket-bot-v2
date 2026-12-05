@@ -3187,7 +3187,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93875_20261207_EXECUTIVE": {
@@ -3968,7 +3968,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-05T18:31:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17140_20261205_NORMAL": {
@@ -4012,6 +4012,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T18:41:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93802_20261205_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T18:51:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93810_20261205_EXECUTIVE": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T18:51:46+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
