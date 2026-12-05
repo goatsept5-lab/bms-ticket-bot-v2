@@ -4078,7 +4078,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-05T21:16:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49116_20261205_PEARL": {
@@ -4177,7 +4177,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-05T21:06:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93993_20261208_EXECUTIVE": {
@@ -4298,6 +4298,17 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T21:36:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93831_20261205_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "10:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:46:46+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
