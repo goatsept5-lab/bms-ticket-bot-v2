@@ -2804,6 +2804,83 @@
       "alerted_at": "2026-12-05T12:16:47+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17507_20261205_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261205",
+      "time": "12:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17498_20261205_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261205",
+      "time": "12:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93816_20261205_EXECUTIVE": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "12:45 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93828_20261205_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "01:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17239_20261205_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "01:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_47352_20261208_CLASSIC": {
+      "movie": "Scene - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261208",
+      "time": "10:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47356_20261209_CLASSIC": {
+      "movie": "Scene - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261209",
+      "time": "10:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T12:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
