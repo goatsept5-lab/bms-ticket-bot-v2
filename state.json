@@ -1063,8 +1063,8 @@
       "time": "12:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T08:16:47+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93840_20261205_EXECUTIVE": {
@@ -1440,6 +1440,116 @@
       "alerted_at": "2026-12-05T09:16:46+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17254_20261205_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "11:55 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17132_20261205_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "01:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17211_20261205_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "01:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17120_20261205_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "02:55 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17251_20261205_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "04:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17136_20261205_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "04:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17240_20261205_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "07:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17213_20261205_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "07:55 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17122_20261205_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:20 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17141_20261205_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T09:21:47+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
