@@ -1064,7 +1064,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T08:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93840_20261205_EXECUTIVE": {
@@ -1086,7 +1086,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T08:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47168_20261205_CLASSIC": {
@@ -1394,7 +1394,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T08:26:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93838_20261205_EXECUTIVE": {
@@ -1405,6 +1405,17 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T08:51:47+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17135_20261205_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T09:06:47+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
