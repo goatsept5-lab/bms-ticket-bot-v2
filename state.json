@@ -1316,9 +1316,9 @@
       "time": "07:25 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-05T01:09:20+05:30",
+      "alerted_at": "2026-12-05T17:26:44+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47223_20261206_CLASSIC": {
       "movie": "Appakutty - Tamil",
