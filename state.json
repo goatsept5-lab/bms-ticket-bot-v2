@@ -3242,7 +3242,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93920_20261207_EXECUTIVE": {
@@ -4144,7 +4144,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T22:16:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93992_20261207_EXECUTIVE": {
@@ -4331,6 +4331,39 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T22:16:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49122_20261205_PEARL": {
+      "movie": "Train - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261205",
+      "time": "10:35 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-05T22:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93859_20261205_EXECUTIVE": {
+      "movie": "Dune: Part Two - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "10:40 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-05T22:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93851_20261205_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261205",
+      "time": "10:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T22:26:46+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
