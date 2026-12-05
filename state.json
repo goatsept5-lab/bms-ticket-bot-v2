@@ -4099,9 +4099,9 @@
       "time": "10:40 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-05T20:36:46+05:30",
+      "alerted_at": "2026-12-05T20:41:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49117_20261205_PEARL": {
       "movie": "Vrushakarma - Telugu",
@@ -4121,9 +4121,9 @@
       "time": "10:40 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-05T20:16:45+05:30",
+      "alerted_at": "2026-12-05T20:41:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MCSK_17562_20261205_SPECIAL": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -4132,9 +4132,9 @@
       "time": "10:40 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-05T20:36:46+05:30",
+      "alerted_at": "2026-12-05T20:41:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
