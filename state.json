@@ -3120,8 +3120,8 @@
       "time": "02:55 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47348_20261207_CLASSIC": {
@@ -4122,7 +4122,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T20:41:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17562_20261205_SPECIAL": {
@@ -4133,7 +4133,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T20:41:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17125_20261205_NORMAL": {
@@ -4144,7 +4144,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-05T20:56:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93992_20261207_EXECUTIVE": {
@@ -4166,6 +4166,72 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T20:56:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17436_20261205_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:00 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93993_20261208_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261208",
+      "time": "09:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93996_20261208_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261208",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93998_20261208_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261208",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93994_20261209_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261209",
+      "time": "09:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_93997_20261209_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261209",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T21:06:46+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
