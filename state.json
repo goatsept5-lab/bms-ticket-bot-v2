@@ -470,7 +470,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47152_20261205_CLASSIC": {
@@ -2087,7 +2087,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-05T12:06:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47273_20261208_CLASSIC": {
@@ -2175,7 +2175,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47340_20261208_CLASSIC": {
@@ -2186,7 +2186,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47298_20261208_CLASSIC": {
@@ -2197,7 +2197,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47332_20261208_CLASSIC": {
@@ -2241,7 +2241,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47307_20261208_CLASSIC": {
@@ -2274,7 +2274,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47333_20261208_CLASSIC": {
@@ -2285,7 +2285,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47316_20261208_CLASSIC": {
@@ -2307,7 +2307,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47280_20261208_CLASSIC": {
@@ -2329,7 +2329,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47342_20261208_CLASSIC": {
@@ -2340,7 +2340,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47300_20261208_CLASSIC": {
@@ -2373,7 +2373,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47317_20261208_CLASSIC": {
@@ -2417,7 +2417,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47292_20261208_CLASSIC": {
@@ -2428,7 +2428,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47343_20261208_CLASSIC": {
@@ -2900,7 +2900,205 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-05T12:36:46+05:30",
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17212_20261205_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "04:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17137_20261205_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17214_20261205_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17241_20261205_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261205",
+      "time": "11:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17512_20261206_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261206",
+      "time": "04:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17554_20261209_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "12:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17558_20261209_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "12:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17555_20261209_SPECIAL": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "03:15 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17551_20261209_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "03:55 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17547_20261209_SPECIAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "04:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17559_20261209_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "04:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17548_20261209_SPECIAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17552_20261209_SPECIAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "07:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17560_20261209_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "07:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17553_20261209_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "10:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17549_20261209_SPECIAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17557_20261209_SPECIAL": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17561_20261209_SPECIAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261209",
+      "time": "10:40 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-05T13:26:46+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
