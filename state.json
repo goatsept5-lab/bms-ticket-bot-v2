@@ -3165,7 +3165,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T08:51:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17168_20261206_NORMAL": {
@@ -3244,6 +3244,138 @@
       "alerted_at": "2026-12-06T09:31:59+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_93833_20261206_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "10:05 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17164_20261206_NORMAL": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "10:45 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17253_20261206_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "11:55 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17171_20261206_NORMAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "12:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17243_20261206_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "01:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17165_20261206_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "01:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17225_20261206_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "01:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17169_20261206_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "04:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17226_20261206_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "04:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17244_20261206_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "07:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17159_20261206_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "10:20 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17510_20261206_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261206",
+      "time": "12:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
