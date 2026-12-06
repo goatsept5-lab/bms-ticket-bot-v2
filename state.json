@@ -2120,7 +2120,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93891_20261207_EXECUTIVE": {
@@ -2208,7 +2208,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93876_20261207_EXECUTIVE": {
@@ -3099,7 +3099,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-06T04:47:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93832_20261206_EXECUTIVE": {
@@ -3530,6 +3530,39 @@
       "alerted_at": "2026-12-06T18:08:31+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_93798_20261206_EXECUTIVE": {
+      "movie": "Scene - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "06:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T18:18:30+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17173_20261206_NORMAL": {
+      "movie": "Dune: Part Two - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "07:10 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-06T18:18:30+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17174_20261206_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T18:18:30+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
