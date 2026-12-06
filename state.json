@@ -337,9 +337,9 @@
       "time": "12:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T10:56:58+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47135_20261206_CLASSIC": {
       "movie": "Train - Tamil",
@@ -348,8 +348,8 @@
       "time": "01:25 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T10:56:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47145_20261206_CLASSIC": {
@@ -3220,7 +3220,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T10:51:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17504_20261206_SPECIAL": {
@@ -3308,7 +3308,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17225_20261206_NORMAL": {
@@ -3341,7 +3341,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T10:51:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17244_20261206_NORMAL": {
@@ -3352,7 +3352,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T10:51:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17159_20261206_NORMAL": {
