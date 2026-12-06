@@ -3497,6 +3497,28 @@
       "alerted_at": "2026-12-06T17:28:31+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17178_20261206_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T17:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17155_20261206_NORMAL": {
+      "movie": "Many Many Happy Returns - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T17:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
