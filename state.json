@@ -590,9 +590,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-03T06:47:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-06T08:46:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93820_20261206_EXECUTIVE": {
       "movie": "Vrushakarma - Telugu",
@@ -2108,8 +2108,8 @@
       "time": "02:55 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-06T07:51:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T08:46:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47348_20261207_CLASSIC": {
@@ -2934,7 +2934,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-06T07:12:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93992_20261207_EXECUTIVE": {
