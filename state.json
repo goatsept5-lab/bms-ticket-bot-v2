@@ -349,7 +349,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47145_20261206_CLASSIC": {
@@ -3219,8 +3219,8 @@
       "time": "03:55 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-06T09:26:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T10:51:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17504_20261206_SPECIAL": {
@@ -3253,7 +3253,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17164_20261206_NORMAL": {
@@ -3330,7 +3330,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17226_20261206_NORMAL": {
@@ -3340,8 +3340,8 @@
       "time": "04:50 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T10:51:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_17244_20261206_NORMAL": {
@@ -3351,8 +3351,8 @@
       "time": "07:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T10:51:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_17159_20261206_NORMAL": {
@@ -3375,6 +3375,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-06T10:11:59+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_17153_20261206_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "11:50 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T10:51:59+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
