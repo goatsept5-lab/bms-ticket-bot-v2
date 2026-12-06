@@ -304,9 +304,9 @@
       "time": "11:45 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T09:46:58+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47213_20261206_CLASSIC": {
       "movie": "O.M Operation Mole - Tamil",
@@ -591,7 +591,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-06T08:46:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93820_20261206_EXECUTIVE": {
