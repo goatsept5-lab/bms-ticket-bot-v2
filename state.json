@@ -524,9 +524,9 @@
       "time": "10:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T20:18:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47166_20261206_CLASSIC": {
       "movie": "Eetha - Hindi",
@@ -535,9 +535,9 @@
       "time": "10:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T20:18:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47148_20261206_CLASSIC": {
       "movie": "Hello Kadhal - Tamil",
@@ -931,8 +931,8 @@
       "time": "02:55 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-05T13:16:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T20:18:31+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47240_20261207_CLASSIC": {
