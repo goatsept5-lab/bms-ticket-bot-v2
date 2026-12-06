@@ -3385,7 +3385,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-06T10:51:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93796_20261206_EXECUTIVE": {
@@ -3418,6 +3418,17 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T11:56:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93804_20261206_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T12:06:58+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
