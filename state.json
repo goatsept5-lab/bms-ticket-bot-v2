@@ -601,9 +601,9 @@
       "time": "12:45 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-06T10:41:58+05:30",
+      "alerted_at": "2026-12-06T10:46:58+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93822_20261206_EXECUTIVE": {
       "movie": "Vrushakarma - Telugu",
