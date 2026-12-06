@@ -502,8 +502,8 @@
       "time": "07:45 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-06T09:31:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47216_20261206_CLASSIC": {
@@ -2175,7 +2175,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T18:56:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93875_20261207_EXECUTIVE": {
@@ -3233,6 +3233,17 @@
       "alerted_at": "2026-12-06T09:26:58+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_93871_20261206_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "09:40 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T09:31:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
