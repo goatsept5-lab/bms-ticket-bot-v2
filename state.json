@@ -3486,6 +3486,17 @@
       "alerted_at": "2026-12-06T17:08:31+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "ACON_49135_20261206_PEARL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261206",
+      "time": "07:50 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-06T17:28:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
