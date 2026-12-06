@@ -2109,7 +2109,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T09:06:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47348_20261207_CLASSIC": {
@@ -3200,6 +3200,39 @@
       "alerted_at": "2026-12-06T09:16:58+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17157_20261206_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "10:25 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T09:26:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17508_20261206_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261206",
+      "time": "03:55 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:26:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17504_20261206_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261206",
+      "time": "07:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T09:26:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
