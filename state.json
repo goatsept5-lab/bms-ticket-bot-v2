@@ -3285,9 +3285,9 @@
       "time": "12:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-06T09:51:58+05:30",
+      "alerted_at": "2026-12-06T10:21:58+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17243_20261206_NORMAL": {
       "movie": "Makkal Kaavalan - Tamil",
