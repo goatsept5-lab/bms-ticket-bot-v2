@@ -282,9 +282,9 @@
       "time": "10:55 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T08:56:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47205_20261206_CLASSIC": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -756,7 +756,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-06T06:12:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47220_20261206_CLASSIC": {
@@ -2109,7 +2109,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T08:46:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47348_20261207_CLASSIC": {
@@ -3165,6 +3165,17 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T08:51:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17168_20261206_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "09:45 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T08:56:59+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
