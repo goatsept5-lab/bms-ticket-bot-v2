@@ -3156,6 +3156,17 @@
       "alerted_at": "2026-12-06T08:26:59+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "INTO_93843_20261206_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "09:05 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T08:51:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
