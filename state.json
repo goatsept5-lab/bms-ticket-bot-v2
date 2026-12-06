@@ -338,7 +338,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-06T10:56:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47135_20261206_CLASSIC": {
@@ -371,7 +371,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-06T12:51:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47206_20261206_CLASSIC": {
@@ -393,7 +393,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47214_20261206_CLASSIC": {
@@ -426,7 +426,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47136_20261206_CLASSIC": {
@@ -447,9 +447,9 @@
       "time": "06:35 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T17:08:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47215_20261206_CLASSIC": {
       "movie": "Mayan - Beyond The Shadows - Malayalam",
@@ -470,7 +470,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-02T05:07:54+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47157_20261206_CLASSIC": {
@@ -480,9 +480,9 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T17:08:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47147_20261206_CLASSIC": {
       "movie": "Hello Kadhal - Tamil",
@@ -503,7 +503,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-06T13:06:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47216_20261206_CLASSIC": {
@@ -624,7 +624,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-02T09:47:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93860_20261206_EXECUTIVE": {
@@ -800,7 +800,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-05T01:09:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47247_20261207_CLASSIC": {
@@ -2142,7 +2142,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-06T13:16:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93963_20261207_EXECUTIVE": {
@@ -2252,7 +2252,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93877_20261207_EXECUTIVE": {
@@ -2824,7 +2824,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93991_20261209_EXECUTIVE": {
@@ -2945,7 +2945,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T13:16:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93995_20261207_EXECUTIVE": {
@@ -3363,7 +3363,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17510_20261206_SPECIAL": {
@@ -3407,7 +3407,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-06T11:46:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93844_20261206_EXECUTIVE": {
@@ -3451,8 +3451,41 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T12:56:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
+    },
+    "INTO_93821_20261206_EXECUTIVE": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "04:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T17:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17166_20261206_NORMAL": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "04:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T17:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17509_20261206_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261206",
+      "time": "10:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T17:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
