@@ -2933,9 +2933,9 @@
       "time": "10:40 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-06T09:16:58+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-06T22:28:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93992_20261207_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -3693,7 +3693,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T22:08:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93837_20261206_EXECUTIVE": {
@@ -3715,6 +3715,17 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-06T22:18:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93855_20261206_EXECUTIVE": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "10:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T22:28:32+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
