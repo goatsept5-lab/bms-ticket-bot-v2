@@ -547,7 +547,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-06T20:23:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47208_20261206_CLASSIC": {
@@ -3638,7 +3638,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-06T21:03:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17170_20261206_NORMAL": {
@@ -3671,7 +3671,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T21:38:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93815_20261206_EXECUTIVE": {
@@ -3693,6 +3693,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T22:08:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93837_20261206_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "10:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T22:18:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93807_20261206_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T22:18:33+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
