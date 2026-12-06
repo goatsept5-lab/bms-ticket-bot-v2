@@ -316,7 +316,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-06T10:06:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47155_20261206_CLASSIC": {
@@ -326,9 +326,9 @@
       "time": "12:30 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-02T05:07:54+05:30",
+      "alerted_at": "2026-12-06T10:31:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47189_20261206_CLASSIC": {
       "movie": "Pizza Boys - Tamil",
@@ -3374,7 +3374,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T10:11:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
