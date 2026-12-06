@@ -3123,6 +3123,28 @@
       "alerted_at": "2026-12-06T07:51:58+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17247_20261206_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "08:30 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T07:56:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17249_20261206_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "08:55 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T07:56:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
