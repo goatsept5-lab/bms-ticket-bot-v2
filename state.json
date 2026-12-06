@@ -3662,6 +3662,17 @@
       "alerted_at": "2026-12-06T21:33:32+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17163_20261206_NORMAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T21:38:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
