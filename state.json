@@ -3198,7 +3198,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T09:16:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17157_20261206_NORMAL": {
@@ -3242,7 +3242,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-06T09:31:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93833_20261206_EXECUTIVE": {
@@ -3297,7 +3297,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17165_20261206_NORMAL": {
@@ -3319,7 +3319,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T09:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17169_20261206_NORMAL": {
