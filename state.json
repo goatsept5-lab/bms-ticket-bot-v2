@@ -459,7 +459,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-06T11:36:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47207_20261206_CLASSIC": {
@@ -3398,6 +3398,17 @@
       "alerted_at": "2026-12-06T11:36:58+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17177_20261206_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "03:20 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T11:46:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
