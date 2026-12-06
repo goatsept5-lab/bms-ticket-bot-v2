@@ -2922,9 +2922,9 @@
       "time": "08:30 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-05T17:51:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-06T08:16:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93863_20261206_EXECUTIVE": {
       "movie": "Dune: Part Two - English",
@@ -3121,7 +3121,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-06T07:51:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17247_20261206_NORMAL": {
