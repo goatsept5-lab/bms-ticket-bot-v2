@@ -2945,7 +2945,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T20:56:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93995_20261207_EXECUTIVE": {
@@ -3396,7 +3396,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T11:36:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17177_20261206_NORMAL": {
@@ -3429,6 +3429,17 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-06T12:06:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17208_20261206_NORMAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T12:36:58+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
