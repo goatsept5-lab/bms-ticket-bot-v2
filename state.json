@@ -3673,6 +3673,28 @@
       "alerted_at": "2026-12-06T21:38:33+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_93815_20261206_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261206",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-06T22:08:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17228_20261206_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261206",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-06T22:08:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
