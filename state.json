@@ -1668,8 +1668,8 @@
       "time": "09:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-07T12:22:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93877_20261207_EXECUTIVE": {
@@ -1679,8 +1679,8 @@
       "time": "10:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-07T11:57:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-07T12:22:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93908_20261207_EXECUTIVE": {
@@ -2604,6 +2604,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-07T12:17:44+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "CBMC_17377_20261207_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261207",
+      "time": "05:00 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-07T12:22:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17399_20261207_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261207",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-07T12:22:45+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
