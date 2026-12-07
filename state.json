@@ -1679,8 +1679,8 @@
       "time": "10:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-07T21:17:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-07T21:47:59+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93908_20261207_EXECUTIVE": {
@@ -1878,7 +1878,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-06T17:18:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93940_20261208_EXECUTIVE": {
@@ -2769,6 +2769,17 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-07T21:37:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17379_20261207_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261207",
+      "time": "10:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-07T21:47:59+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
