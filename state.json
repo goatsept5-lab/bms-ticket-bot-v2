@@ -1701,9 +1701,9 @@
       "time": "11:25 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-07T23:18:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93879_20261208_EXECUTIVE": {
       "movie": "Train - Tamil",
@@ -1745,8 +1745,8 @@
       "time": "12:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-07T20:03:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-07T23:18:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93923_20261208_EXECUTIVE": {
@@ -1921,8 +1921,8 @@
       "time": "09:45 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-07T23:18:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93899_20261208_EXECUTIVE": {
@@ -2747,7 +2747,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-07T23:08:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17374_20261207_NORMAL": {
@@ -2802,7 +2802,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-07T22:17:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
