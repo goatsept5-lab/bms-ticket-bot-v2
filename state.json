@@ -2683,6 +2683,39 @@
       "alerted_at": "2026-12-07T18:37:58+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_93950_20261207_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261207",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-07T18:52:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_93935_20261207_EXECUTIVE": {
+      "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261207",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-07T18:52:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17378_20261207_NORMAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261207",
+      "time": "07:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-07T18:52:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
