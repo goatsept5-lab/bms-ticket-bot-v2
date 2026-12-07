@@ -1680,7 +1680,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-07T12:22:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93908_20261207_EXECUTIVE": {
@@ -2670,6 +2670,17 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-07T18:27:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17395_20261207_NORMAL": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261207",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-07T18:37:58+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
