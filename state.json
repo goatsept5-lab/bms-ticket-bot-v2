@@ -1239,9 +1239,9 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
+      "alerted_at": "2026-12-08T13:27:10+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93939_20261208_EXECUTIVE": {
       "movie": "Many Many Happy Returns - Malayalam",
