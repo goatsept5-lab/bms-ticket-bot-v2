@@ -1888,9 +1888,9 @@
       "time": "11:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-06T01:42:00+05:30",
+      "alerted_at": "2026-12-08T09:52:10+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94001_20261208_EXECUTIVE": {
       "movie": "Scene - Tamil",
