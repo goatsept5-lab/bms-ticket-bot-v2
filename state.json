@@ -2120,7 +2120,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-08T19:37:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47433_20261210_CLASSIC": {
@@ -2131,7 +2131,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-08T19:37:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47468_20261210_CLASSIC": {
@@ -2142,7 +2142,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-08T19:37:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47434_20261210_CLASSIC": {
@@ -2153,7 +2153,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-08T19:37:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47435_20261210_CLASSIC": {
@@ -2164,7 +2164,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-08T19:37:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47470_20261210_CLASSIC": {
@@ -2175,6 +2175,39 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "PVHR_47450_20261210_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "10:15 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:47:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47432_20261210_CLASSIC": {
+      "movie": "Train - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "10:20 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:47:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47437_20261210_CLASSIC": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "10:55 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:47:07+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
