@@ -1811,8 +1811,8 @@
       "time": "12:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T21:06:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-08T10:47:09+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93994_20261209_EXECUTIVE": {
@@ -1844,8 +1844,8 @@
       "time": "10:30 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-06T02:37:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-08T10:47:09+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47374_20261208_CLASSIC": {
@@ -1988,7 +1988,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-08T10:37:09+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17349_20261208_NORMAL": {
@@ -2010,8 +2010,19 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-08T10:37:09+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
+    },
+    "CBMC_17336_20261208_NORMAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261208",
+      "time": "11:30 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T10:47:09+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
