@@ -1968,6 +1968,17 @@
       "alerted_at": "2026-12-08T10:07:10+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17340_20261208_NORMAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261208",
+      "time": "11:10 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T10:17:09+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
