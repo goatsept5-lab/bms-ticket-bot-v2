@@ -2573,6 +2573,17 @@
       "alerted_at": "2026-12-08T20:32:06+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17357_20261208_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261208",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T21:07:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
