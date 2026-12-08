@@ -1394,7 +1394,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-08T20:17:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93883_20261208_EXECUTIVE": {
@@ -1437,9 +1437,9 @@
       "time": "10:40 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-07T22:17:59+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-08T22:12:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93926_20261208_EXECUTIVE": {
       "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
@@ -1449,7 +1449,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-08T21:27:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93885_20261209_EXECUTIVE": {
@@ -2628,6 +2628,17 @@
       "alerted_at": "2026-12-08T21:47:06+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MCSK_17537_20261208_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261208",
+      "time": "10:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T22:12:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
