@@ -1811,9 +1811,9 @@
       "time": "12:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-08T10:47:09+05:30",
+      "alerted_at": "2026-12-08T10:52:09+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93994_20261209_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
