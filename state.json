@@ -547,7 +547,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-07T22:33:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47291_20261208_CLASSIC": {
@@ -810,8 +810,8 @@
       "time": "04:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47295_20261209_CLASSIC": {
@@ -1240,7 +1240,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-08T13:27:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93939_20261208_EXECUTIVE": {
@@ -1306,7 +1306,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93898_20261208_EXECUTIVE": {
@@ -1339,7 +1339,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93882_20261208_EXECUTIVE": {
@@ -1372,7 +1372,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-07T23:18:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93899_20261208_EXECUTIVE": {
@@ -1382,8 +1382,8 @@
       "time": "09:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93941_20261208_EXECUTIVE": {
@@ -1515,7 +1515,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93973_20261209_EXECUTIVE": {
@@ -1548,7 +1548,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93989_20261209_EXECUTIVE": {
@@ -1823,7 +1823,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T21:06:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93997_20261209_EXECUTIVE": {
@@ -1900,7 +1900,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-06T01:42:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47376_20261208_CLASSIC": {
@@ -2056,6 +2056,127 @@
       "alerted_at": "2026-12-08T13:07:10+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "MCSK_17532_20261208_SPECIAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261208",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17536_20261208_SPECIAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261208",
+      "time": "07:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17544_20261208_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261208",
+      "time": "07:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17338_20261208_NORMAL": {
+      "movie": "Hail Mary - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261208",
+      "time": "07:25 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17451_20261208_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261208",
+      "time": "07:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_47463_20261210_CLASSIC": {
+      "movie": "Scene - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "10:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47433_20261210_CLASSIC": {
+      "movie": "Train - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "01:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47468_20261210_CLASSIC": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "02:55 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47434_20261210_CLASSIC": {
+      "movie": "Train - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "04:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47435_20261210_CLASSIC": {
+      "movie": "Train - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "07:45 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47470_20261210_CLASSIC": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "10:20 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-08T19:37:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
