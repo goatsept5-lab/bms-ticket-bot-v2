@@ -2582,7 +2582,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-08T22:27:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17529_20261208_NORMAL": {
@@ -2604,7 +2604,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-08T21:27:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17361_20261208_NORMAL": {
@@ -2637,6 +2637,28 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-08T22:12:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47475_20261209_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261209",
+      "time": "09:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T22:37:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47476_20261210_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261210",
+      "time": "09:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-08T22:37:07+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
