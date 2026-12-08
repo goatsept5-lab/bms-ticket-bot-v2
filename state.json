@@ -1173,9 +1173,9 @@
       "time": "12:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
+      "alerted_at": "2026-12-08T10:12:09+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93953_20261208_EXECUTIVE": {
       "movie": "Eetha - Hindi",
