@@ -327,7 +327,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47302_20261209_CLASSIC": {
@@ -789,7 +789,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T11:38:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93901_20261209_EXECUTIVE": {
@@ -800,7 +800,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T10:13:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93958_20261209_EXECUTIVE": {
@@ -877,7 +877,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93944_20261209_EXECUTIVE": {
@@ -888,7 +888,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93959_20261209_EXECUTIVE": {
@@ -932,7 +932,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93903_20261209_EXECUTIVE": {
@@ -953,9 +953,9 @@
       "time": "06:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
+      "alerted_at": "2026-12-09T18:00:53+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93960_20261209_EXECUTIVE": {
       "movie": "Eetha - Hindi",
@@ -975,9 +975,9 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
+      "alerted_at": "2026-12-09T18:00:53+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93888_20261209_EXECUTIVE": {
       "movie": "Train - Tamil",
@@ -1075,7 +1075,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_93976_20261209_EXECUTIVE": {
@@ -1438,7 +1438,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-08T20:32:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94068_20261210_EXECUTIVE": {
@@ -1504,7 +1504,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-08T20:32:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94069_20261210_EXECUTIVE": {
@@ -1526,7 +1526,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T11:38:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94056_20261210_EXECUTIVE": {
@@ -1603,7 +1603,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-08T22:37:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47476_20261210_CLASSIC": {
@@ -1625,7 +1625,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47503_20261211_CLASSIC": {
@@ -1636,7 +1636,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47485_20261211_CLASSIC": {
@@ -1702,7 +1702,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47493_20261211_CLASSIC": {
@@ -1768,7 +1768,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47492_20261211_CLASSIC": {
@@ -1823,7 +1823,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47499_20261211_CLASSIC": {
@@ -1878,7 +1878,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94095_20261211_EXECUTIVE": {
@@ -1977,7 +1977,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94098_20261211_EXECUTIVE": {
@@ -2010,7 +2010,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94084_20261211_EXECUTIVE": {
@@ -2076,7 +2076,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47535_20261212_CLASSIC": {
@@ -2109,7 +2109,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47551_20261212_CLASSIC": {
@@ -2175,7 +2175,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47546_20261212_CLASSIC": {
@@ -2241,7 +2241,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47547_20261212_CLASSIC": {
@@ -2296,7 +2296,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47539_20261212_CLASSIC": {
@@ -2351,7 +2351,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94107_20261212_EXECUTIVE": {
@@ -2450,7 +2450,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94110_20261212_EXECUTIVE": {
@@ -2527,7 +2527,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47540_20261213_CLASSIC": {
@@ -2560,7 +2560,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47555_20261213_CLASSIC": {
@@ -2626,7 +2626,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47549_20261213_CLASSIC": {
@@ -2692,7 +2692,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47550_20261213_CLASSIC": {
@@ -2747,7 +2747,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47544_20261213_CLASSIC": {
@@ -2802,7 +2802,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94113_20261213_EXECUTIVE": {
@@ -3066,7 +3066,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94140_20261211_EXECUTIVE": {
@@ -3077,7 +3077,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94141_20261212_EXECUTIVE": {
@@ -3099,7 +3099,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94143_20261212_EXECUTIVE": {
@@ -3143,7 +3143,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94147_20261213_EXECUTIVE": {
@@ -3187,7 +3187,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:28:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94154_20261213_EXECUTIVE": {
@@ -3220,7 +3220,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:38:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17407_20261209_NORMAL": {
@@ -3231,7 +3231,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:38:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17433_20261209_NORMAL": {
@@ -3242,7 +3242,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:38:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94103_20261211_EXECUTIVE": {
@@ -3275,6 +3275,116 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17408_20261209_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "06:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17434_20261209_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_47583_20261211_CLASSIC": {
+      "movie": "Vadamanjuviratu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261211",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47512_20261211_CLASSIC": {
+      "movie": "Guru The Mentor - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261211",
+      "time": "12:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94100_20261211_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94081_20261211_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "06:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47584_20261212_CLASSIC": {
+      "movie": "Vadamanjuviratu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261212",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47545_20261212_CLASSIC": {
+      "movie": "Guru The Mentor - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261212",
+      "time": "12:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47585_20261213_CLASSIC": {
+      "movie": "Vadamanjuviratu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261213",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47548_20261213_CLASSIC": {
+      "movie": "Guru The Mentor - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261213",
+      "time": "12:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T18:00:53+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
