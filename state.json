@@ -788,8 +788,8 @@
       "time": "11:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T09:53:40+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93901_20261209_EXECUTIVE": {
@@ -833,7 +833,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:28:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93973_20261209_EXECUTIVE": {
@@ -1525,8 +1525,8 @@
       "time": "09:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-08T20:32:06+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94056_20261210_EXECUTIVE": {
@@ -3209,6 +3209,72 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:28:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17419_20261209_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "12:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17407_20261209_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "03:05 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17433_20261209_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "03:20 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94103_20261211_EXECUTIVE": {
+      "movie": "Arikomban - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94161_20261212_EXECUTIVE": {
+      "movie": "Arikomban - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94165_20261213_EXECUTIVE": {
+      "movie": "Arikomban - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:38:39+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
