@@ -1503,8 +1503,8 @@
       "time": "07:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-08T20:32:06+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T21:10:54+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94069_20261210_EXECUTIVE": {
@@ -1965,8 +1965,8 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T21:10:54+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94089_20261211_EXECUTIVE": {
@@ -3464,6 +3464,17 @@
       "alerted_at": "2026-12-09T19:15:53+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17550_20261209_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "10:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T21:10:54+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
