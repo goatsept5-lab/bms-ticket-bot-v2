@@ -3473,6 +3473,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-09T21:10:54+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_17422_20261209_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "10:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T21:20:54+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17409_20261209_NORMAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "10:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T21:20:54+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
