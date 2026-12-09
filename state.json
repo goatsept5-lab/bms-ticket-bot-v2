@@ -799,9 +799,9 @@
       "time": "12:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T10:03:40+05:30",
+      "alerted_at": "2026-12-09T10:13:39+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_93958_20261209_EXECUTIVE": {
       "movie": "Eetha - Hindi",
@@ -2980,6 +2980,39 @@
       "alerted_at": "2026-12-09T10:03:40+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "PVHR_47509_20261211_CLASSIC": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261211",
+      "time": "10:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T10:13:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47554_20261212_CLASSIC": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261212",
+      "time": "10:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T10:13:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47558_20261213_CLASSIC": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261213",
+      "time": "10:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T10:13:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
