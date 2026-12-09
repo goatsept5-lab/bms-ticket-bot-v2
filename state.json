@@ -832,9 +832,9 @@
       "time": "12:45 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-09T00:17:07+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-09T11:13:39+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93973_20261209_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
