@@ -3497,6 +3497,17 @@
       "alerted_at": "2026-12-09T21:20:54+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17551_20261209_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T21:40:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
