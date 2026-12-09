@@ -832,8 +832,8 @@
       "time": "12:45 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-09T11:13:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T11:28:40+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_93973_20261209_EXECUTIVE": {
@@ -1526,7 +1526,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-08T20:32:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94056_20261210_EXECUTIVE": {
@@ -3044,7 +3044,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-09T11:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94101_20261211_EXECUTIVE": {
@@ -3165,6 +3165,50 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94150_20261212_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:28:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94152_20261212_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "06:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:28:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94154_20261213_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:28:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94156_20261213_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "06:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:28:40+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
