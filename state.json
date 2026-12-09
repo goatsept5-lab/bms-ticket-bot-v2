@@ -821,8 +821,8 @@
       "time": "12:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T10:38:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93928_20261209_EXECUTIVE": {
@@ -2978,7 +2978,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-09T10:03:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47509_20261211_CLASSIC": {
@@ -3013,6 +3013,28 @@
       "alerted_at": "2026-12-09T10:13:39+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17410_20261209_NORMAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "11:30 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T10:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17406_20261209_NORMAL": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "11:30 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T10:38:39+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
