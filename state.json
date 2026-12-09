@@ -777,9 +777,9 @@
       "time": "10:05 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-09T10:03:40+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_93988_20261209_EXECUTIVE": {
       "movie": "O.M Operation Mole - Tamil",
@@ -799,8 +799,8 @@
       "time": "12:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-05T17:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-09T10:03:40+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93958_20261209_EXECUTIVE": {
@@ -2969,6 +2969,17 @@
       "alerted_at": "2026-12-09T06:08:39+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17401_20261209_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "11:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T10:03:40+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
