@@ -3409,6 +3409,17 @@
       "alerted_at": "2026-12-09T18:30:53+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17430_20261209_NORMAL": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261209",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T18:40:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
