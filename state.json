@@ -326,9 +326,9 @@
       "time": "11:35 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-05T12:16:47+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47302_20261209_CLASSIC": {
       "movie": "MaatruBhumi: May War Rest in Peace - Hindi",
@@ -833,7 +833,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-09T11:13:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_93973_20261209_EXECUTIVE": {
@@ -3046,6 +3046,127 @@
       "alerted_at": "2026-12-09T11:08:39+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_94101_20261211_EXECUTIVE": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "12:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94085_20261211_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "03:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94140_20261211_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "10:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94141_20261212_EXECUTIVE": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "12:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94142_20261212_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "03:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94143_20261212_EXECUTIVE": {
+      "movie": "Scene - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "06:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94144_20261212_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "10:05 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94145_20261213_EXECUTIVE": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "12:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94146_20261213_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "03:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94147_20261213_EXECUTIVE": {
+      "movie": "Scene - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "06:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94148_20261213_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "10:05 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-09T11:18:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
