@@ -2395,7 +2395,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-09T19:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47569_20261212_CLASSIC": {
@@ -2791,6 +2791,72 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-10T12:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17552_20261210_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261210",
+      "time": "02:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17465_20261210_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261210",
+      "time": "02:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94102_20261211_EXECUTIVE": {
+      "movie": "Gentleman (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94093_20261211_EXECUTIVE": {
+      "movie": "Munnabhai M.B.B.S. - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 57.12,
+      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94159_20261212_EXECUTIVE": {
+      "movie": "Gentleman (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94160_20261212_EXECUTIVE": {
+      "movie": "Munnabhai M.B.B.S. - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 57.12,
+      "alerted_at": "2026-12-10T13:10:00+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
