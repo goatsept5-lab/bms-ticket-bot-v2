@@ -316,7 +316,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-10T09:30:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47432_20261210_CLASSIC": {
@@ -1163,7 +1163,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47523_20261212_CLASSIC": {
@@ -2483,6 +2483,17 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-10T09:40:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47613_20261211_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261211",
+      "time": "07:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T09:49:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
