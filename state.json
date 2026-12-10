@@ -2944,8 +2944,8 @@
       "time": "03:05 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-10T14:09:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-10T14:44:59+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_17474_20261210_NORMAL": {
@@ -2955,8 +2955,8 @@
       "time": "05:05 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-10T14:09:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-10T14:44:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_17497_20261210_NORMAL": {
