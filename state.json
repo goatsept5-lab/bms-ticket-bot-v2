@@ -2636,8 +2636,19 @@
       "time": "12:45 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-10T11:05:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-10T11:50:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17482_20261210_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261210",
+      "time": "12:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T11:50:00+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
