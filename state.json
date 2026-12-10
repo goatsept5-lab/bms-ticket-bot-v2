@@ -2551,6 +2551,50 @@
       "alerted_at": "2026-12-10T10:09:59+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_94166_20261211_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261211",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T10:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47623_20261212_CLASSIC": {
+      "movie": "Arivu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261212",
+      "time": "07:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T10:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94167_20261212_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T10:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94168_20261213_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T10:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
