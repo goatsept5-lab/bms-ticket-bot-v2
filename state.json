@@ -2474,6 +2474,17 @@
       "alerted_at": "2026-12-10T09:30:00+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "PVHR_47611_20261211_CLASSIC": {
+      "movie": "Vadamanjuviratu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261211",
+      "time": "01:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T09:40:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
