@@ -1592,7 +1592,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-10T14:00:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94129_20261212_EXECUTIVE": {
@@ -2692,7 +2692,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-10T11:59:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47627_20261213_CLASSIC": {
@@ -2812,8 +2812,8 @@
       "time": "02:00 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-10T13:10:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-10T14:09:59+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94102_20261211_EXECUTIVE": {
@@ -2890,7 +2890,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-10T13:29:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94188_20261212_EXECUTIVE": {
@@ -2901,7 +2901,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-10T13:29:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94163_20261213_EXECUTIVE": {
@@ -2934,6 +2934,39 @@
       "category": "EXECUTIVE",
       "price": 54.12,
       "alerted_at": "2026-12-10T14:00:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17470_20261210_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261210",
+      "time": "03:05 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T14:09:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17474_20261210_NORMAL": {
+      "movie": "Hello Kadhal - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261210",
+      "time": "05:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T14:09:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17497_20261210_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261210",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T14:09:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
