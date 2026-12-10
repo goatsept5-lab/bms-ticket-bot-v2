@@ -2637,7 +2637,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-10T11:05:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
