@@ -2439,7 +2439,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-10T09:30:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94193_20261213_EXECUTIVE": {
@@ -2769,7 +2769,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-10T12:20:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94184_20261211_EXECUTIVE": {
@@ -2870,6 +2870,61 @@
       "alerted_at": "2026-12-10T13:20:00+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_94185_20261212_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T13:29:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94187_20261212_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-10T13:29:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94188_20261212_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261212",
+      "time": "10:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-10T13:29:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94163_20261213_EXECUTIVE": {
+      "movie": "Gentleman (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-10T13:29:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94164_20261213_EXECUTIVE": {
+      "movie": "Munnabhai M.B.B.S. - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 57.12,
+      "alerted_at": "2026-12-10T13:29:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
