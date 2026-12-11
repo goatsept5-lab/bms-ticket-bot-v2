@@ -602,7 +602,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-11T15:34:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94098_20261211_EXECUTIVE": {
@@ -2031,8 +2031,8 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-11T15:34:03+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T16:39:04+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_47614_20261211_CLASSIC": {
@@ -2639,6 +2639,17 @@
       "alerted_at": "2026-12-11T16:29:03+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MCSK_17606_20261211_SPECIAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261211",
+      "time": "04:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T16:39:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
