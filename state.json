@@ -392,9 +392,9 @@
       "time": "05:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-11T17:04:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47492_20261211_CLASSIC": {
       "movie": "Mayan - Beyond The Shadows - Malayalam",
@@ -2032,7 +2032,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-11T16:39:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47614_20261211_CLASSIC": {
@@ -2262,9 +2262,9 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 57.12,
-      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "alerted_at": "2026-12-11T17:04:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94159_20261212_EXECUTIVE": {
       "movie": "Gentleman (Tamil) - Tamil",
