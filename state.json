@@ -1800,9 +1800,9 @@
       "time": "10:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T11:38:39+05:30",
+      "alerted_at": "2026-12-11T20:19:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94161_20261212_EXECUTIVE": {
       "movie": "Arikomban - Tamil",
@@ -2119,9 +2119,9 @@
       "time": "10:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-11T19:19:04+05:30",
+      "alerted_at": "2026-12-11T20:19:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47626_20261212_CLASSIC": {
       "movie": "Cheranaattu Yaanai Thantham - Tamil",
@@ -2813,7 +2813,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-11T20:14:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
