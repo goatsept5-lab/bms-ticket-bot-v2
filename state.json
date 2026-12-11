@@ -2108,9 +2108,9 @@
       "time": "09:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-10T11:59:59+05:30",
+      "alerted_at": "2026-12-11T19:59:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94175_20261211_EXECUTIVE": {
       "movie": "Mayan - Beyond The Shadows - Malayalam",
@@ -2802,7 +2802,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-11T19:19:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17604_20261211_SPECIAL": {
