@@ -404,7 +404,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-11T16:59:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47498_20261211_CLASSIC": {
@@ -612,9 +612,9 @@
       "time": "06:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-10T13:40:00+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-11T17:59:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94080_20261211_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -2660,6 +2660,28 @@
       "price": 59.43,
       "alerted_at": "2026-12-11T16:49:03+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "INTO_94203_20261213_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "09:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T17:59:03+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94200_20261213_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261213",
+      "time": "09:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T17:59:03+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
