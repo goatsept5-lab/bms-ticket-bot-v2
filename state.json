@@ -492,7 +492,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-10T11:39:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47507_20261211_CLASSIC": {
@@ -536,7 +536,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94096_20261211_EXECUTIVE": {
@@ -568,8 +568,8 @@
       "time": "02:55 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-10T11:39:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94097_20261211_EXECUTIVE": {
@@ -579,8 +579,8 @@
       "time": "03:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-10T13:40:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94078_20261211_EXECUTIVE": {
@@ -590,9 +590,9 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T21:10:54+05:30",
+      "alerted_at": "2026-12-11T15:34:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94089_20261211_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -601,9 +601,9 @@
       "time": "03:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94098_20261211_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -668,7 +668,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94105_20261211_EXECUTIVE": {
@@ -1108,7 +1108,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94111_20261212_EXECUTIVE": {
@@ -1130,7 +1130,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94121_20261212_EXECUTIVE": {
@@ -1482,7 +1482,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94131_20261213_EXECUTIVE": {
@@ -1493,7 +1493,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-11T04:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94115_20261213_EXECUTIVE": {
@@ -1646,9 +1646,9 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94140_20261211_EXECUTIVE": {
       "movie": "AOT - Aakasamlo Oka Tara - Telugu",
@@ -2010,7 +2010,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-10T09:40:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47613_20261211_CLASSIC": {
@@ -2031,9 +2031,9 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-10T09:59:59+05:30",
+      "alerted_at": "2026-12-11T15:34:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47614_20261211_CLASSIC": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -2043,7 +2043,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-10T09:59:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47624_20261213_CLASSIC": {
@@ -2175,7 +2175,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-10T12:09:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94179_20261212_EXECUTIVE": {
@@ -2208,7 +2208,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-10T12:20:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94183_20261211_EXECUTIVE": {
@@ -2230,7 +2230,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-10T12:20:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94189_20261212_EXECUTIVE": {
@@ -2251,9 +2251,9 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.12,
-      "alerted_at": "2026-12-10T13:10:00+05:30",
+      "alerted_at": "2026-12-11T15:34:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94093_20261211_EXECUTIVE": {
       "movie": "Munnabhai M.B.B.S. - Hindi",
@@ -2296,7 +2296,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-10T13:29:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94187_20261212_EXECUTIVE": {
@@ -2362,7 +2362,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47631_20261211_CLASSIC": {
@@ -2373,7 +2373,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47630_20261211_CLASSIC": {
@@ -2384,7 +2384,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47629_20261211_CLASSIC": {
@@ -2406,7 +2406,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94195_20261211_EXECUTIVE": {
@@ -2416,9 +2416,9 @@
       "time": "04:20 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-11T00:55:53+05:30",
+      "alerted_at": "2026-12-11T15:34:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47633_20261212_CLASSIC": {
       "movie": "Mr Bhaarath - Tamil",
@@ -2573,6 +2573,39 @@
       "alerted_at": "2026-12-11T00:55:53+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17761_20261211_NORMAL": {
+      "movie": "Arikomban - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "03:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17742_20261211_NORMAL": {
+      "movie": "Thalapathi - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "04:00 PM",
+      "category": "NORMAL",
+      "price": 54.12,
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17758_20261211_NORMAL": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "04:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-11T15:34:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
