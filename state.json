@@ -645,9 +645,9 @@
       "time": "07:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-11T18:34:04+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94099_20261211_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -2483,7 +2483,7 @@
       "category": "EXECUTIVE",
       "price": 54.12,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94196_20261212_EXECUTIVE": {
@@ -2681,7 +2681,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-11T17:59:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94204_20261212_EXECUTIVE": {
@@ -2691,8 +2691,8 @@
       "time": "09:15 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-11T18:09:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T18:34:04+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94199_20261212_EXECUTIVE": {
@@ -2702,8 +2702,8 @@
       "time": "09:30 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-11T18:09:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T18:34:04+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94201_20261212_EXECUTIVE": {
@@ -2713,8 +2713,8 @@
       "time": "09:40 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-11T18:09:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T18:34:04+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94202_20261213_EXECUTIVE": {
@@ -2724,8 +2724,8 @@
       "time": "09:40 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-11T18:09:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-11T18:34:04+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
