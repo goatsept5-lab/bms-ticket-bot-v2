@@ -656,9 +656,9 @@
       "time": "09:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-10T13:40:00+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-11T21:09:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94082_20261211_EXECUTIVE": {
       "movie": "Train - Tamil",
