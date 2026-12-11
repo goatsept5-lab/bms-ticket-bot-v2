@@ -2727,6 +2727,61 @@
       "alerted_at": "2026-12-11T18:34:04+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17668_20261211_NORMAL": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "07:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-11T18:49:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17649_20261211_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "08:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T18:49:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17751_20261211_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "08:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T18:49:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17752_20261211_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T18:49:03+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17650_20261211_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261211",
+      "time": "11:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-11T18:49:03+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
