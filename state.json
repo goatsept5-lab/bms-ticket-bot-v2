@@ -1844,9 +1844,9 @@
       "time": "09:30 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-11T18:34:04+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-12T08:51:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94201_20261212_EXECUTIVE": {
       "movie": "Train - Tamil",
@@ -1902,6 +1902,28 @@
       "alerted_at": "2026-12-12T08:41:12+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17706_20261212_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261212",
+      "time": "09:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T08:51:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17638_20261212_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261212",
+      "time": "09:50 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T08:51:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
