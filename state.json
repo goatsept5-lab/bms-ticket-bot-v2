@@ -370,9 +370,9 @@
       "time": "03:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-12T13:41:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47537_20261212_CLASSIC": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -2208,7 +2208,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-12T13:26:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94235_20261214_EXECUTIVE": {
@@ -2428,7 +2428,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94268_20261215_EXECUTIVE": {
@@ -2439,7 +2439,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94260_20261215_EXECUTIVE": {
@@ -2450,7 +2450,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94250_20261215_EXECUTIVE": {
@@ -2472,7 +2472,7 @@
       "category": "EXECUTIVE",
       "price": 54.12,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94273_20261215_EXECUTIVE": {
@@ -2494,7 +2494,7 @@
       "category": "EXECUTIVE",
       "price": 54.12,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94251_20261215_EXECUTIVE": {
@@ -2538,7 +2538,7 @@
       "category": "EXECUTIVE",
       "price": 57.12,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94252_20261215_EXECUTIVE": {
@@ -2560,7 +2560,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94271_20261215_EXECUTIVE": {
@@ -2615,7 +2615,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T13:21:16+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94279_20261215_EXECUTIVE": {
