@@ -1141,7 +1141,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47554_20261212_CLASSIC": {
@@ -1900,7 +1900,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-12T08:41:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17706_20261212_NORMAL": {
