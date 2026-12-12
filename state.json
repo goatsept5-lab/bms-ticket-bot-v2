@@ -580,7 +580,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:26:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94127_20261212_EXECUTIVE": {
@@ -1548,7 +1548,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T11:46:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94180_20261213_EXECUTIVE": {
@@ -2043,8 +2043,63 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:26:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
+    },
+    "INTO_94206_20261214_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T12:36:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94207_20261214_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "12:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T12:36:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94208_20261214_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "03:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T12:36:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94209_20261214_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "06:35 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T12:36:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94210_20261214_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "09:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T12:36:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
