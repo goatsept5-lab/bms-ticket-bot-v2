@@ -360,7 +360,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47552_20261212_CLASSIC": {
@@ -2010,6 +2010,28 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-12T11:16:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17766_20261212_NORMAL": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261212",
+      "time": "01:00 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T12:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17607_20261212_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261212",
+      "time": "01:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T12:06:15+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
