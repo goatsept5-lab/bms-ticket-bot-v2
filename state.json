@@ -998,7 +998,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94137_20261213_EXECUTIVE": {
@@ -2087,7 +2087,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:36:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94210_20261214_EXECUTIVE": {
@@ -2153,7 +2153,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:51:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94224_20261215_EXECUTIVE": {
@@ -2164,7 +2164,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:51:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94215_20261215_EXECUTIVE": {
@@ -2175,7 +2175,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:51:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94216_20261215_EXECUTIVE": {
@@ -2186,7 +2186,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:51:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94226_20261215_EXECUTIVE": {
@@ -2197,7 +2197,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:51:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17711_20261212_NORMAL": {
@@ -2230,7 +2230,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:56:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94236_20261214_EXECUTIVE": {
@@ -2263,7 +2263,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-12T12:56:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94237_20261214_EXECUTIVE": {
@@ -2285,7 +2285,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T12:56:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94242_20261214_EXECUTIVE": {
@@ -2329,6 +2329,259 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-12T12:56:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17626_20261212_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261212",
+      "time": "02:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94245_20261214_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94265_20261214_EXECUTIVE": {
+      "movie": "Murattu Kalai - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94256_20261214_EXECUTIVE": {
+      "movie": "Gentleman (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94246_20261214_EXECUTIVE": {
+      "movie": "Train (Telugu) - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "04:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94257_20261214_EXECUTIVE": {
+      "movie": "Munnabhai M.B.B.S. - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 57.12,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94247_20261214_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94267_20261214_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261214",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94259_20261215_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "09:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94268_20261215_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94260_20261215_EXECUTIVE": {
+      "movie": "America Aavi - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "12:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94250_20261215_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94269_20261215_EXECUTIVE": {
+      "movie": "Murattu Kalai - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94273_20261215_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "03:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94261_20261215_EXECUTIVE": {
+      "movie": "Gentleman (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94251_20261215_EXECUTIVE": {
+      "movie": "Train (Telugu) - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "04:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94270_20261215_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "06:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94274_20261215_EXECUTIVE": {
+      "movie": "Scene - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "06:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94262_20261215_EXECUTIVE": {
+      "movie": "Munnabhai M.B.B.S. - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 57.12,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94252_20261215_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94263_20261215_EXECUTIVE": {
+      "movie": "Arikomban - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94271_20261215_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94253_20261215_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261215",
+      "time": "10:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T13:06:15+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
