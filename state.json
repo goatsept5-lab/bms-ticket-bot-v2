@@ -1547,9 +1547,9 @@
       "time": "12:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-10T12:09:59+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-12T11:46:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94180_20261213_EXECUTIVE": {
       "movie": "America Aavi - Tamil",
