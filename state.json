@@ -1933,7 +1933,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-12T09:21:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17719_20261212_NORMAL": {
@@ -1968,6 +1968,17 @@
       "alerted_at": "2026-12-12T10:11:13+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "PVHR_47560_20261212_CLASSIC": {
+      "movie": "Murattu Kalai - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261212",
+      "time": "04:05 PM",
+      "category": "CLASSIC",
+      "price": 54.12,
+      "alerted_at": "2026-12-12T10:31:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
