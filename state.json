@@ -2001,6 +2001,17 @@
       "alerted_at": "2026-12-12T11:06:15+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17785_20261212_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261212",
+      "time": "12:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-12T11:16:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
