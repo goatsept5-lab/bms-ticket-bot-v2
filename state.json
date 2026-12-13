@@ -414,8 +414,8 @@
       "time": "05:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-10T09:30:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-13T14:36:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47550_20261213_CLASSIC": {
@@ -601,9 +601,9 @@
       "time": "03:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-10T14:00:00+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-13T14:36:34+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94138_20261213_EXECUTIVE": {
       "movie": "O.M Operation Mole - Tamil",
@@ -623,9 +623,9 @@
       "time": "03:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-13T14:36:34+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94116_20261213_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -722,9 +722,9 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-09T11:18:40+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-13T14:36:34+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94147_20261213_EXECUTIVE": {
       "movie": "Scene - Tamil",
