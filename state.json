@@ -349,7 +349,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-10T09:30:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47549_20261213_CLASSIC": {
@@ -558,7 +558,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-09T06:08:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94114_20261213_EXECUTIVE": {
@@ -591,7 +591,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-13T01:15:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94115_20261213_EXECUTIVE": {
@@ -612,9 +612,9 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-09T06:08:39+05:30",
+      "alerted_at": "2026-12-13T13:56:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94123_20261213_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -690,7 +690,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-12T11:51:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47558_20261213_CLASSIC": {
@@ -800,7 +800,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-09T18:00:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17256_20261218_NORMAL": {
@@ -855,7 +855,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-13T01:05:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94194_20261213_EXECUTIVE": {
@@ -899,7 +899,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-10T10:30:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47627_20261213_CLASSIC": {
@@ -942,9 +942,9 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.12,
-      "alerted_at": "2026-12-10T13:29:59+05:30",
+      "alerted_at": "2026-12-13T13:56:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94164_20261213_EXECUTIVE": {
       "movie": "Munnabhai M.B.B.S. - Hindi",
@@ -965,7 +965,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47639_20261213_CLASSIC": {
@@ -976,7 +976,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47640_20261213_CLASSIC": {
@@ -986,8 +986,8 @@
       "time": "04:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-13T13:56:33+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47641_20261213_CLASSIC": {
@@ -1019,9 +1019,9 @@
       "time": "03:10 PM",
       "category": "EXECUTIVE",
       "price": 54.12,
-      "alerted_at": "2026-12-11T00:55:53+05:30",
+      "alerted_at": "2026-12-13T13:56:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94197_20261213_EXECUTIVE": {
       "movie": "Train (Telugu) - Telugu",
@@ -1042,7 +1042,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94200_20261213_EXECUTIVE": {
@@ -1680,7 +1680,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47737_20261214_CLASSIC": {
@@ -1691,7 +1691,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47708_20261214_CLASSIC": {
@@ -1724,7 +1724,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47667_20261214_CLASSIC": {
@@ -1779,7 +1779,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47738_20261214_CLASSIC": {
@@ -1823,7 +1823,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47668_20261214_CLASSIC": {
@@ -1856,7 +1856,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47703_20261214_CLASSIC": {
@@ -1867,7 +1867,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47706_20261214_CLASSIC": {
@@ -1889,7 +1889,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47739_20261214_CLASSIC": {
@@ -1922,7 +1922,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47690_20261214_CLASSIC": {
@@ -1955,7 +1955,7 @@
       "category": "CLASSIC",
       "price": 54.12,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47704_20261214_CLASSIC": {
@@ -1977,7 +1977,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47733_20261214_CLASSIC": {
@@ -1988,7 +1988,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47643_20261214_CLASSIC": {
@@ -2010,7 +2010,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47691_20261214_CLASSIC": {
@@ -2043,7 +2043,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47700_20261214_CLASSIC": {
@@ -2065,7 +2065,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47755_20261215_CLASSIC": {
@@ -2912,6 +2912,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17723_20261213_NORMAL": {
+      "movie": "Thalapathi - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "04:00 PM",
+      "category": "NORMAL",
+      "price": 54.12,
+      "alerted_at": "2026-12-13T13:56:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17662_20261213_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "06:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-13T13:56:33+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
