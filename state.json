@@ -723,7 +723,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-13T14:36:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94147_20261213_EXECUTIVE": {
@@ -1030,9 +1030,9 @@
       "time": "04:20 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-11T00:55:53+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94203_20261213_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -2958,6 +2958,72 @@
       "alerted_at": "2026-12-13T14:56:34+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17947_20261213_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "05:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17949_20261213_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "05:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17724_20261213_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "07:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17950_20261213_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "07:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17021_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "07:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17020_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "10:15 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T15:26:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
