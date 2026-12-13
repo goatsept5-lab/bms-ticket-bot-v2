@@ -2934,7 +2934,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-13T16:51:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17654_20261213_NORMAL": {
@@ -3044,6 +3044,28 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-13T18:41:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_47621_20261213_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261213",
+      "time": "07:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T19:06:35+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17645_20261213_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "08:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T19:06:35+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
