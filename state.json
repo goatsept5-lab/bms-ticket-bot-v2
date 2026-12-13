@@ -2922,9 +2922,9 @@
       "time": "04:00 PM",
       "category": "NORMAL",
       "price": 54.12,
-      "alerted_at": "2026-12-13T13:56:33+05:30",
+      "alerted_at": "2026-12-13T14:01:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17662_20261213_NORMAL": {
       "movie": "Eetha - Hindi",
@@ -2934,6 +2934,17 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-13T13:56:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17654_20261213_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261213",
+      "time": "04:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-13T14:01:34+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
