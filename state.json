@@ -634,8 +634,8 @@
       "time": "06:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-10T14:00:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-13T18:56:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94132_20261213_EXECUTIVE": {
@@ -920,8 +920,8 @@
       "time": "10:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-10T11:59:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-13T18:56:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94180_20261213_EXECUTIVE": {
