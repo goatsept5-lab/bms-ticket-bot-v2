@@ -2078,6 +2078,83 @@
       "alerted_at": "2026-12-15T01:12:04+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94372_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "06:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94373_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "09:45 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94385_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "10:10 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94381_20261217_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "04:05 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94375_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "04:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94383_20261217_EXECUTIVE": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "10:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94377_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "11:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
