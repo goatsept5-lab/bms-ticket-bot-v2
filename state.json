@@ -2474,6 +2474,50 @@
       "alerted_at": "2026-12-14T23:07:04+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94350_20261216_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:32:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94351_20261216_EXECUTIVE": {
+      "movie": "Murattu Kalai - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.12,
+      "alerted_at": "2026-12-14T23:32:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94352_20261216_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "06:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-14T23:32:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94353_20261216_EXECUTIVE": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "10:15 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-14T23:32:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
