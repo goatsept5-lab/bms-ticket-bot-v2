@@ -1979,6 +1979,105 @@
       "alerted_at": "2026-12-15T00:42:04+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "PVHR_47814_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "06:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47815_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "09:25 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47816_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "12:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47820_20261217_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "01:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47817_20261217_CLASSIC": {
+      "movie": "Arivu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "04:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47818_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "07:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47822_20261217_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "07:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47819_20261217_CLASSIC": {
+      "movie": "Arivu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "10:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47823_20261217_CLASSIC": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "11:00 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
