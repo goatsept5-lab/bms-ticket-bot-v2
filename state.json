@@ -1669,7 +1669,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47745_20261216_CLASSIC": {
@@ -1845,7 +1845,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47762_20261216_CLASSIC": {
@@ -1856,7 +1856,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47771_20261216_CLASSIC": {
@@ -1878,7 +1878,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47747_20261216_CLASSIC": {
@@ -1911,7 +1911,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47698_20261216_CLASSIC": {
@@ -1966,7 +1966,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47780_20261216_CLASSIC": {
@@ -1977,7 +1977,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47686_20261216_CLASSIC": {
@@ -1999,7 +1999,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47699_20261216_CLASSIC": {
@@ -2032,7 +2032,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47764_20261216_CLASSIC": {
@@ -2054,7 +2054,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49044_20261217_PEARL": {
@@ -2142,6 +2142,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-14T10:37:37+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_17818_20261214_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261214",
+      "time": "11:50 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T10:57:37+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
