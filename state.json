@@ -601,9 +601,9 @@
       "time": "10:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-12T13:06:15+05:30",
+      "alerted_at": "2026-12-14T20:57:04+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94259_20261215_EXECUTIVE": {
       "movie": "Arivu - Tamil",
@@ -855,7 +855,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-14T10:47:37+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47737_20261214_CLASSIC": {
@@ -1086,7 +1086,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-14T10:27:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47753_20261214_CLASSIC": {
@@ -1273,7 +1273,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47765_20261215_CLASSIC": {
@@ -1492,8 +1492,8 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-14T20:57:04+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47783_20261215_CLASSIC": {
@@ -1691,7 +1691,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47777_20261216_CLASSIC": {
@@ -1724,7 +1724,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47729_20261216_CLASSIC": {
@@ -1735,7 +1735,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47683_20261216_CLASSIC": {
@@ -1757,7 +1757,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47770_20261216_CLASSIC": {
@@ -1779,7 +1779,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47786_20261216_CLASSIC": {
@@ -1823,7 +1823,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47684_20261216_CLASSIC": {
@@ -1933,7 +1933,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47731_20261216_CLASSIC": {
@@ -2021,7 +2021,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47788_20261216_CLASSIC": {
@@ -2076,7 +2076,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17257_20261218_NORMAL": {
@@ -2087,7 +2087,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17021_20261217_NORMAL": {
@@ -2153,7 +2153,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-14T10:57:37+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17824_20261214_NORMAL": {
@@ -2175,8 +2175,41 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-14T11:37:37+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
+    },
+    "PVHR_47790_20261215_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261215",
+      "time": "12:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T20:57:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47789_20261215_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261215",
+      "time": "03:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T20:57:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47791_20261215_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261215",
+      "time": "10:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T20:57:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
