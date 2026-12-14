@@ -2331,6 +2331,149 @@
       "alerted_at": "2026-12-14T22:57:04+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94338_20261216_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "11:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94342_20261216_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "12:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94334_20261216_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "12:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94339_20261216_EXECUTIVE": {
+      "movie": "Vrushakarma - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "02:55 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94347_20261216_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "03:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94343_20261216_EXECUTIVE": {
+      "movie": "O.M Operation Mole - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "03:35 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94335_20261216_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94340_20261216_EXECUTIVE": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "06:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94348_20261216_EXECUTIVE": {
+      "movie": "Scene - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "06:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94344_20261216_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "07:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94341_20261216_EXECUTIVE": {
+      "movie": "Train - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "10:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94345_20261216_EXECUTIVE": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94337_20261216_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "10:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-14T23:07:04+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
