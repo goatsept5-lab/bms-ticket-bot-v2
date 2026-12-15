@@ -2936,6 +2936,39 @@
       "alerted_at": "2026-12-15T21:07:36+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17838_20261215_NORMAL": {
+      "movie": "Sivaji-The Boss - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261215",
+      "time": "10:10 PM",
+      "category": "NORMAL",
+      "price": 54.12,
+      "alerted_at": "2026-12-15T21:17:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18060_20261215_NORMAL": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261215",
+      "time": "10:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-15T21:17:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17847_20261215_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261215",
+      "time": "10:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T21:17:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
