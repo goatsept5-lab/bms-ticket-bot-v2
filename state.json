@@ -393,7 +393,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-12T13:06:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94269_20261215_EXECUTIVE": {
@@ -832,9 +832,9 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-14T20:57:04+05:30",
+      "alerted_at": "2026-12-15T18:02:36+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47783_20261215_CLASSIC": {
       "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
@@ -1460,7 +1460,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-14T20:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47789_20261215_CLASSIC": {
@@ -1471,7 +1471,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-14T20:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47791_20261215_CLASSIC": {
@@ -1482,7 +1482,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-14T20:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94354_20261216_EXECUTIVE": {
@@ -1493,7 +1493,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94355_20261216_EXECUTIVE": {
@@ -1504,7 +1504,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94359_20261216_EXECUTIVE": {
@@ -1515,7 +1515,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94356_20261216_EXECUTIVE": {
@@ -1526,7 +1526,7 @@
       "category": "EXECUTIVE",
       "price": 54.12,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94360_20261216_EXECUTIVE": {
@@ -1537,7 +1537,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94357_20261216_EXECUTIVE": {
@@ -1548,7 +1548,7 @@
       "category": "EXECUTIVE",
       "price": 57.12,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94361_20261216_EXECUTIVE": {
@@ -1559,7 +1559,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94358_20261216_EXECUTIVE": {
@@ -1570,7 +1570,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94362_20261216_EXECUTIVE": {
@@ -1581,7 +1581,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94338_20261216_EXECUTIVE": {
@@ -1592,7 +1592,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94342_20261216_EXECUTIVE": {
@@ -1603,7 +1603,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94334_20261216_EXECUTIVE": {
@@ -1625,7 +1625,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94347_20261216_EXECUTIVE": {
@@ -1636,7 +1636,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94343_20261216_EXECUTIVE": {
@@ -1647,7 +1647,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94335_20261216_EXECUTIVE": {
@@ -1669,7 +1669,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94348_20261216_EXECUTIVE": {
@@ -1680,7 +1680,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94344_20261216_EXECUTIVE": {
@@ -1691,7 +1691,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94341_20261216_EXECUTIVE": {
@@ -1702,7 +1702,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94345_20261216_EXECUTIVE": {
@@ -1713,7 +1713,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94337_20261216_EXECUTIVE": {
@@ -1724,7 +1724,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94350_20261216_EXECUTIVE": {
@@ -1735,7 +1735,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-14T23:32:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94351_20261216_EXECUTIVE": {
@@ -1746,7 +1746,7 @@
       "category": "EXECUTIVE",
       "price": 54.12,
       "alerted_at": "2026-12-14T23:32:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94352_20261216_EXECUTIVE": {
@@ -1757,7 +1757,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T23:32:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94353_20261216_EXECUTIVE": {
@@ -1768,7 +1768,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-14T23:32:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47798_20261217_CLASSIC": {
@@ -2109,7 +2109,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94381_20261217_EXECUTIVE": {
@@ -2120,7 +2120,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94375_20261217_EXECUTIVE": {
@@ -2142,7 +2142,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94377_20261217_EXECUTIVE": {
@@ -2153,6 +2153,710 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-15T01:57:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17862_20261215_NORMAL": {
+      "movie": "Eetha - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261215",
+      "time": "06:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17837_20261215_NORMAL": {
+      "movie": "Thalapathi - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261215",
+      "time": "06:55 PM",
+      "category": "NORMAL",
+      "price": 54.12,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17976_20261216_NORMAL": {
+      "movie": "Ganesh: Dust to Stardust - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "04:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244107_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244197_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244241_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244257_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244275_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244113_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244263_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244269_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "06:01 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244485_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "09:30 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244264_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "09:30 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244270_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:00 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244258_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:05 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244242_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:10 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244114_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:10 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244198_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:15 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244108_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:30 AM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244486_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "12:50 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244265_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "12:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244271_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "01:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244259_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "01:25 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244115_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "01:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244199_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "01:35 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244109_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "01:50 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244487_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:10 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244266_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:10 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244272_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244260_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:45 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244116_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244203_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Telugu) - Telugu",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:50 PM",
+      "category": "SECOND CLASS",
+      "price": 59.44,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244200_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "04:55 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244110_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "05:10 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244488_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "07:30 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244267_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "07:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244273_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "08:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244261_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "08:05 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244243_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "08:10 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244117_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "08:10 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244201_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "08:15 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244111_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "08:30 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244489_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:50 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244268_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "10:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244274_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "11:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244262_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "11:25 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244244_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "11:30 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244118_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "11:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244202_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "11:35 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244112_20261217_SECOND CLASS": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261217",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94394_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "06:10 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94395_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "09:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47824_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "06:10 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47827_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "06:20 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47826_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "06:25 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47829_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "06:40 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47825_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "09:35 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47828_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "10:05 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17959_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "01:25 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17958_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "01:45 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17961_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "05:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18001_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "05:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17995_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "08:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17960_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "11:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-15T18:02:36+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
