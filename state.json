@@ -3002,6 +3002,50 @@
       "alerted_at": "2026-12-15T22:12:37+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "ACON_49146_20261217_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261217",
+      "time": "01:15 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-15T22:57:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49361_20261217_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261217",
+      "time": "04:40 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-15T22:57:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49147_20261217_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261217",
+      "time": "07:55 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-15T22:57:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49362_20261217_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261217",
+      "time": "11:10 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-15T22:57:36+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
