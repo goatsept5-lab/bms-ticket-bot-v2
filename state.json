@@ -216,8 +216,8 @@
       "time": "10:45 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-11-22T01:40:16+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_17017_20261219_NORMAL": {
@@ -810,8 +810,8 @@
       "time": "10:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94338_20261216_EXECUTIVE": {
@@ -953,8 +953,8 @@
       "time": "10:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94350_20261216_EXECUTIVE": {
@@ -1316,8 +1316,8 @@
       "time": "06:15 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T12:19:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94373_20261217_EXECUTIVE": {
@@ -1338,8 +1338,8 @@
       "time": "10:10 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94381_20261217_EXECUTIVE": {
@@ -1713,7 +1713,7 @@
       "category": "SECOND CLASS",
       "price": 59.44,
       "alerted_at": "2026-12-15T18:02:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_244200_20261217_SECOND CLASS": {
@@ -1944,7 +1944,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-15T18:02:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47827_20261217_CLASSIC": {
@@ -2054,7 +2054,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-15T18:02:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17960_20261217_NORMAL": {
@@ -2625,8 +2625,8 @@
       "time": "08:40 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-16T12:34:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94463_20261217_EXECUTIVE": {
@@ -2636,8 +2636,8 @@
       "time": "11:50 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-16T12:34:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17703_20261216_SPECIAL": {
@@ -3407,7 +3407,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T15:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17963_20261217_NORMAL": {
@@ -3418,6 +3418,94 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T15:59:51+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "INTO_94392_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "06:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94374_20261217_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "01:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94386_20261217_EXECUTIVE": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "01:35 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94393_20261217_EXECUTIVE": {
+      "movie": "Alias Rukmini - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "05:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94376_20261217_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "07:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94466_20261218_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "06:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94467_20261218_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "09:20 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17902_20261218_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T23:21:45+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
