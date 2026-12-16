@@ -865,9 +865,9 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94343_20261216_EXECUTIVE": {
       "movie": "O.M Operation Mole - Tamil",
@@ -876,9 +876,9 @@
       "time": "03:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-14T23:07:04+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94335_20261216_EXECUTIVE": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -2658,8 +2658,8 @@
       "time": "06:35 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47908_20261217_CLASSIC": {
@@ -2824,7 +2824,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94429_20261219_EXECUTIVE": {
@@ -2978,7 +2978,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17757_20261219_SPECIAL": {
@@ -2989,7 +2989,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17745_20261219_SPECIAL": {
@@ -3000,7 +3000,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17751_20261219_SPECIAL": {
@@ -3011,7 +3011,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17746_20261219_SPECIAL": {
@@ -3022,7 +3022,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17747_20261219_SPECIAL": {
@@ -3033,7 +3033,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17759_20261219_SPECIAL": {
@@ -3055,7 +3055,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17760_20261219_SPECIAL": {
@@ -3066,6 +3066,292 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17797_20261221_SPECIAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "06:20 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17785_20261221_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "07:25 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17798_20261221_SPECIAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "09:35 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17786_20261221_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "10:10 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17799_20261221_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "12:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17787_20261221_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "12:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17793_20261221_SPECIAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "01:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17788_20261221_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "03:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17800_20261221_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "03:55 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17789_20261221_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "07:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17801_20261221_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17790_20261221_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17802_20261221_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261221",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17821_20261222_SPECIAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "06:20 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17809_20261222_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "07:25 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17822_20261222_SPECIAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "09:35 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17810_20261222_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "10:10 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17823_20261222_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "12:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17811_20261222_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "12:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17817_20261222_SPECIAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "01:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17812_20261222_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "03:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17824_20261222_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "03:55 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17813_20261222_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "07:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17825_20261222_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17814_20261222_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17826_20261222_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261222",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:59:51+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
