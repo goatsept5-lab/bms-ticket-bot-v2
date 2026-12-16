@@ -205,8 +205,8 @@
       "time": "07:25 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-15T21:32:36+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T15:29:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_93339_20261216_EXECUTIVE": {
@@ -2813,7 +2813,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94435_20261219_EXECUTIVE": {
@@ -3121,7 +3121,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17787_20261221_SPECIAL": {
@@ -3154,7 +3154,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17800_20261221_SPECIAL": {
@@ -3165,7 +3165,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17789_20261221_SPECIAL": {
@@ -3176,7 +3176,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17801_20261221_SPECIAL": {
@@ -3187,7 +3187,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17790_20261221_SPECIAL": {
@@ -3198,7 +3198,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17802_20261221_SPECIAL": {
@@ -3209,7 +3209,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17821_20261222_SPECIAL": {
@@ -3231,7 +3231,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17822_20261222_SPECIAL": {
@@ -3242,7 +3242,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17810_20261222_SPECIAL": {
@@ -3253,7 +3253,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17823_20261222_SPECIAL": {
@@ -3264,7 +3264,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17811_20261222_SPECIAL": {
@@ -3275,7 +3275,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17817_20261222_SPECIAL": {
@@ -3286,7 +3286,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17812_20261222_SPECIAL": {
@@ -3297,7 +3297,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17824_20261222_SPECIAL": {
@@ -3308,7 +3308,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17813_20261222_SPECIAL": {
@@ -3319,7 +3319,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17825_20261222_SPECIAL": {
@@ -3330,7 +3330,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17814_20261222_SPECIAL": {
@@ -3341,7 +3341,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17826_20261222_SPECIAL": {
@@ -3352,7 +3352,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94465_20261217_EXECUTIVE": {
@@ -3376,6 +3376,17 @@
       "alerted_at": "2026-12-16T15:19:52+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94365_20261216_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "04:05 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T15:29:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
