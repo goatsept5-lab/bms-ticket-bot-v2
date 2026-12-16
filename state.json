@@ -2065,7 +2065,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-15T18:02:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49146_20261217_PEARL": {
@@ -2658,8 +2658,8 @@
       "time": "06:35 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T12:39:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47908_20261217_CLASSIC": {
@@ -2747,6 +2747,204 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-16T13:49:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94424_20261218_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94426_20261219_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "06:00 AM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94427_20261219_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "09:25 AM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94433_20261219_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94452_20261219_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94434_20261219_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94435_20261219_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94429_20261219_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "04:50 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94436_20261219_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "06:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94430_20261219_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "08:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94437_20261219_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94431_20261219_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "11:40 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94456_20261220_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "06:00 AM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94457_20261220_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "09:25 AM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94454_20261220_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94459_20261220_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "04:50 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94460_20261220_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "08:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94461_20261220_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "11:40 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-16T14:29:51+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
