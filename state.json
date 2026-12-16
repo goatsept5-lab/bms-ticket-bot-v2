@@ -744,9 +744,9 @@
       "time": "12:50 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-14T22:57:04+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-16T12:09:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94356_20261216_EXECUTIVE": {
       "movie": "Gentleman (Tamil) - Tamil",
