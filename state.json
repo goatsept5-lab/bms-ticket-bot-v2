@@ -965,7 +965,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94351_20261216_EXECUTIVE": {
@@ -2672,6 +2672,17 @@
       "alerted_at": "2026-12-16T12:39:51+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17909_20261216_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "01:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
