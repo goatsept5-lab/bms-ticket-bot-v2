@@ -1933,7 +1933,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-15T18:02:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47824_20261217_CLASSIC": {
@@ -2581,9 +2581,9 @@
       "time": "03:45 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T12:19:52+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_17935_20261216_NORMAL": {
       "movie": "Idupu Kayitham - Telugu",
@@ -2758,7 +2758,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94426_20261219_EXECUTIVE": {
@@ -2791,7 +2791,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94452_20261219_EXECUTIVE": {
@@ -2802,7 +2802,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94434_20261219_EXECUTIVE": {
@@ -2867,8 +2867,8 @@
       "time": "09:55 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94431_20261219_EXECUTIVE": {
@@ -2945,6 +2945,127 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-16T14:29:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17939_20261216_NORMAL": {
+      "movie": "Mayan - Beyond The Shadows - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "03:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17729_20261218_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261218",
+      "time": "07:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17741_20261218_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261218",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17757_20261219_SPECIAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "12:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17745_20261219_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "12:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17751_20261219_SPECIAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "01:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17746_20261219_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "03:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17747_20261219_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "07:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17759_20261219_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17748_20261219_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17760_20261219_SPECIAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T14:49:52+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
