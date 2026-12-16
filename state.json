@@ -1316,8 +1316,8 @@
       "time": "06:15 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94373_20261217_EXECUTIVE": {
@@ -2549,6 +2549,72 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-16T11:54:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94364_20261216_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261216",
+      "time": "12:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17918_20261216_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "02:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17927_20261216_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "03:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17935_20261216_NORMAL": {
+      "movie": "Idupu Kayitham - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "04:05 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17910_20261216_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "04:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17915_20261216_NORMAL": {
+      "movie": "Thalapathi - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "06:55 PM",
+      "category": "NORMAL",
+      "price": 54.12,
+      "alerted_at": "2026-12-16T12:19:52+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
