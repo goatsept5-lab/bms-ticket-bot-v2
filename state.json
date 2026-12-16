@@ -2639,6 +2639,39 @@
       "alerted_at": "2026-12-16T12:34:51+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17703_20261216_SPECIAL": {
+      "movie": "Scene - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261216",
+      "time": "12:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:39:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17999_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "06:35 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T12:39:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47908_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "11:25 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T12:39:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
