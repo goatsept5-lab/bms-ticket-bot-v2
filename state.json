@@ -2714,7 +2714,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-16T13:44:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94422_20261218_EXECUTIVE": {
@@ -2736,6 +2736,17 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-16T13:44:51+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "PVHR_47909_20261217_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261217",
+      "time": "04:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T13:49:51+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
