@@ -2582,7 +2582,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17935_20261216_NORMAL": {
@@ -2592,9 +2592,9 @@
       "time": "04:05 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-16T12:19:52+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-16T15:09:51+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_17910_20261216_NORMAL": {
       "movie": "Arivu - Tamil",
@@ -2659,7 +2659,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47908_20261217_CLASSIC": {
@@ -2967,7 +2967,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17741_20261218_SPECIAL": {
@@ -3044,7 +3044,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17748_20261219_SPECIAL": {
@@ -3066,7 +3066,7 @@
       "category": "SPECIAL",
       "price": 61.74,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17797_20261221_SPECIAL": {
@@ -3077,7 +3077,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17785_20261221_SPECIAL": {
@@ -3088,7 +3088,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17798_20261221_SPECIAL": {
@@ -3099,7 +3099,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17786_20261221_SPECIAL": {
@@ -3110,7 +3110,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17799_20261221_SPECIAL": {
@@ -3132,7 +3132,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17793_20261221_SPECIAL": {
@@ -3143,7 +3143,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17788_20261221_SPECIAL": {
@@ -3220,7 +3220,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17809_20261222_SPECIAL": {
