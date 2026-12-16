@@ -1393,9 +1393,9 @@
       "time": "04:10 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-16T13:59:51+05:30",
+      "alerted_at": "2026-12-16T14:14:52+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244107_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday - English",
