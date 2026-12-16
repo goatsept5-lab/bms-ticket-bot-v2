@@ -2658,8 +2658,8 @@
       "time": "06:35 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T15:14:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-16T15:59:51+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47908_20261217_CLASSIC": {
@@ -2956,7 +2956,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17729_20261218_SPECIAL": {
@@ -3387,6 +3387,39 @@
       "alerted_at": "2026-12-16T15:29:52+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17919_20261216_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261216",
+      "time": "04:55 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T15:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17998_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "06:55 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T15:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17963_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "07:15 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-16T15:59:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
