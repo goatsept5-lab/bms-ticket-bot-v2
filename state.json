@@ -2617,6 +2617,28 @@
       "alerted_at": "2026-12-16T12:19:52+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "INTO_94462_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "08:40 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T12:34:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94463_20261217_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "11:50 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-16T12:34:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
