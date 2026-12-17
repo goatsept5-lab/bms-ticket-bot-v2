@@ -370,9 +370,9 @@
       "time": "01:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-15T00:42:04+05:30",
+      "alerted_at": "2026-12-17T11:19:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47801_20261217_CLASSIC": {
       "movie": "Mr Bhaarath - Tamil",
@@ -1349,9 +1349,9 @@
       "time": "01:15 PM",
       "category": "PEARL",
       "price": 60.0,
-      "alerted_at": "2026-12-15T22:57:36+05:30",
+      "alerted_at": "2026-12-17T11:19:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49361_20261217_PEARL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
