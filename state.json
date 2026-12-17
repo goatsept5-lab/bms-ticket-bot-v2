@@ -668,7 +668,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T14:19:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_244107_20261217_SECOND CLASS": {
@@ -3528,6 +3528,28 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17994_20261217_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "04:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T16:04:36+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94594_20261218_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T16:04:36+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
