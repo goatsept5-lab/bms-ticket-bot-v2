@@ -360,7 +360,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-17T11:14:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47805_20261217_CLASSIC": {
@@ -2912,7 +2912,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T13:14:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94559_20261221_EXECUTIVE": {
@@ -3287,6 +3287,28 @@
       "price": 59.43,
       "alerted_at": "2026-12-17T11:59:33+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "MCSK_17723_20261217_SPECIAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261217",
+      "time": "01:25 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T13:59:35+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49056_20261218_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261218",
+      "time": "10:05 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-17T13:59:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
