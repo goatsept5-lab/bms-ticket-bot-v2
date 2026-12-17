@@ -2881,6 +2881,17 @@
       "alerted_at": "2026-12-17T08:39:18+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_17988_20261217_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "04:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T09:19:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
