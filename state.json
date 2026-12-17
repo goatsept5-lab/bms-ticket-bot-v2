@@ -2526,9 +2526,9 @@
       "time": "06:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T15:19:52+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-17T05:39:17+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_17998_20261217_NORMAL": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
