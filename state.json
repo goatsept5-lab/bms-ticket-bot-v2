@@ -767,7 +767,7 @@
       "category": "SECOND CLASS",
       "price": 61.74,
       "alerted_at": "2026-12-17T07:34:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244264_20261217_SECOND CLASS": {
@@ -778,7 +778,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-17T07:34:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244270_20261217_SECOND CLASS": {
