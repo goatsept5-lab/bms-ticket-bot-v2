@@ -3772,6 +3772,50 @@
       "alerted_at": "2026-12-17T18:43:31+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17984_20261217_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "07:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17987_20261217_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "10:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94600_20261219_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "11:10 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T18:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94602_20261220_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T18:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
