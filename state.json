@@ -3750,6 +3750,17 @@
       "alerted_at": "2026-12-17T18:18:31+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "ACON_49067_20261220_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261220",
+      "time": "07:00 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-17T18:38:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
