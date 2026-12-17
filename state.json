@@ -1097,7 +1097,7 @@
       "category": "SECOND CLASS",
       "price": 61.74,
       "alerted_at": "2026-12-17T18:33:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244489_20261217_SECOND CLASS": {
@@ -1372,7 +1372,7 @@
       "category": "PEARL",
       "price": 60.0,
       "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49362_20261217_PEARL": {
@@ -2659,7 +2659,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47838_20261218_CLASSIC": {
@@ -3913,7 +3913,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:58:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47991_20261221_CLASSIC": {
@@ -3935,7 +3935,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:58:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47993_20261221_CLASSIC": {
@@ -4232,7 +4232,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-17T19:28:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94608_20261218_EXECUTIVE": {
