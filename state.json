@@ -414,9 +414,9 @@
       "time": "04:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-15T00:42:04+05:30",
+      "alerted_at": "2026-12-17T14:44:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47802_20261217_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -953,9 +953,9 @@
       "time": "04:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T14:44:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244260_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday - English",
@@ -1360,9 +1360,9 @@
       "time": "04:40 PM",
       "category": "PEARL",
       "price": 60.0,
-      "alerted_at": "2026-12-15T22:57:36+05:30",
+      "alerted_at": "2026-12-17T14:44:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49147_20261217_PEARL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
