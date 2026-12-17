@@ -579,8 +579,8 @@
       "time": "10:35 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T20:38:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T21:28:31+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_47823_20261217_CLASSIC": {
@@ -1140,9 +1140,9 @@
       "time": "11:25 PM",
       "category": "SECOND CLASS",
       "price": 61.74,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T21:28:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244244_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday - English",
@@ -1855,9 +1855,9 @@
       "time": "11:25 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-16T12:39:51+05:30",
+      "alerted_at": "2026-12-17T21:28:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47910_20261217_CLASSIC": {
       "movie": "Makkal Kaavalan - Tamil",
