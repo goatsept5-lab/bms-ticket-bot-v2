@@ -470,7 +470,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-15T00:42:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47797_20261217_CLASSIC": {
@@ -2009,8 +2009,8 @@
       "time": "06:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T14:09:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94430_20261219_EXECUTIVE": {
@@ -3308,6 +3308,17 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-17T13:59:35+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18002_20261217_NORMAL": {
+      "movie": "Avengers: Doomsday (Hindi) - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "06:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-17T14:09:35+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
