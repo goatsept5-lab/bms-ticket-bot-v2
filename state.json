@@ -536,7 +536,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T09:54:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47817_20261217_CLASSIC": {
@@ -591,7 +591,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-15T01:12:04+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94372_20261217_EXECUTIVE": {
@@ -800,7 +800,7 @@
       "category": "SECOND CLASS",
       "price": 61.74,
       "alerted_at": "2026-12-17T08:09:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244242_20261217_SECOND CLASS": {
@@ -1921,8 +1921,8 @@
       "time": "12:15 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T10:19:17+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94426_20261219_EXECUTIVE": {
@@ -2891,6 +2891,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-17T09:19:17+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "INTO_94406_20261218_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T10:19:17+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
