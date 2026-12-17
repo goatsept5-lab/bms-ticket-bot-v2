@@ -579,9 +579,9 @@
       "time": "10:35 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T16:34:36+05:30",
+      "alerted_at": "2026-12-17T20:38:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47823_20261217_CLASSIC": {
       "movie": "Mayan - Beyond The Shadows - Malayalam",
@@ -1383,7 +1383,7 @@
       "category": "PEARL",
       "price": 60.0,
       "alerted_at": "2026-12-15T22:57:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49053_20261218_PEARL": {
@@ -2703,7 +2703,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47880_20261219_CLASSIC": {
