@@ -656,9 +656,9 @@
       "time": "10:20 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "alerted_at": "2026-12-17T20:23:32+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94377_20261217_EXECUTIVE": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -1064,7 +1064,7 @@
       "category": "SECOND CLASS",
       "price": 61.74,
       "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244117_20261217_SECOND CLASS": {
@@ -1096,8 +1096,8 @@
       "time": "08:30 PM",
       "category": "SECOND CLASS",
       "price": 61.74,
-      "alerted_at": "2026-12-17T18:33:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T20:23:32+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MAYJ_244489_20261217_SECOND CLASS": {
@@ -4287,6 +4287,61 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-17T20:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48027_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "10:15 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T20:23:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48028_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "01:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T20:23:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48029_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "04:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T20:23:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48030_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "07:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T20:23:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48031_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "10:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T20:23:32+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
