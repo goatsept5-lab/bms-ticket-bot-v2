@@ -909,9 +909,9 @@
       "time": "01:35 PM",
       "category": "SECOND CLASS",
       "price": 61.74,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T11:39:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244109_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday - English",
@@ -2581,9 +2581,9 @@
       "time": "01:35 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "alerted_at": "2026-12-17T11:39:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94393_20261217_EXECUTIVE": {
       "movie": "Alias Rukmini - Telugu",
@@ -2923,7 +2923,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94576_20261221_EXECUTIVE": {
@@ -2934,7 +2934,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94560_20261221_EXECUTIVE": {
@@ -2945,7 +2945,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94577_20261221_EXECUTIVE": {
@@ -2956,7 +2956,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94561_20261221_EXECUTIVE": {
@@ -2967,7 +2967,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94578_20261221_EXECUTIVE": {
@@ -2978,7 +2978,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94562_20261221_EXECUTIVE": {
@@ -2989,7 +2989,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94579_20261221_EXECUTIVE": {
@@ -3000,7 +3000,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94563_20261221_EXECUTIVE": {
@@ -3011,7 +3011,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94545_20261221_EXECUTIVE": {
@@ -3022,7 +3022,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94565_20261222_EXECUTIVE": {
@@ -3198,6 +3198,39 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94589_20261221_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-17T11:39:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94590_20261222_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:39:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94591_20261222_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-17T11:39:34+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
