@@ -2648,7 +2648,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47837_20261218_CLASSIC": {
@@ -4993,6 +4993,50 @@
       "alerted_at": "2026-12-17T22:18:32+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_94622_20261218_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "06:20 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T22:28:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94623_20261219_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "07:30 AM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T22:28:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94604_20261219_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "08:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T22:28:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94624_20261220_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "07:30 AM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T22:28:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
