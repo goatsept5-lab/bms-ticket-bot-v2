@@ -799,9 +799,9 @@
       "time": "10:05 AM",
       "category": "SECOND CLASS",
       "price": 61.74,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T08:09:17+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244242_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday - English",
@@ -1272,9 +1272,9 @@
       "time": "10:05 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T08:09:17+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17959_20261217_NORMAL": {
       "movie": "Avengers: Doomsday - English",
