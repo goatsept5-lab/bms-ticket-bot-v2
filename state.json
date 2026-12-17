@@ -1932,8 +1932,8 @@
       "time": "06:00 AM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T18:43:31+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94427_20261219_EXECUTIVE": {
@@ -2053,8 +2053,8 @@
       "time": "06:00 AM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T18:43:31+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94457_20261220_EXECUTIVE": {
@@ -3319,7 +3319,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94432_20261219_EXECUTIVE": {
@@ -3571,8 +3571,8 @@
       "time": "09:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-17T16:34:36+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T18:43:31+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94596_20261218_EXECUTIVE": {
@@ -3692,8 +3692,8 @@
       "time": "07:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-17T18:18:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T18:43:31+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94597_20261218_EXECUTIVE": {
@@ -3759,6 +3759,17 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-17T18:38:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94599_20261219_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T18:43:31+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
