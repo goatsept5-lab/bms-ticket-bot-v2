@@ -1261,9 +1261,9 @@
       "time": "06:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "alerted_at": "2026-12-18T04:03:44+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94467_20261218_EXECUTIVE": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
