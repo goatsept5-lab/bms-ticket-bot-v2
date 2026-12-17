@@ -4234,6 +4234,61 @@
       "alerted_at": "2026-12-17T19:28:32+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "INTO_94608_20261218_EXECUTIVE": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "07:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T20:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48019_20261221_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "12:10 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T20:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48020_20261221_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "03:30 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T20:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48021_20261221_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "06:50 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T20:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48022_20261221_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "10:10 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T20:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
