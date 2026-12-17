@@ -205,9 +205,9 @@
       "time": "07:00 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-15T23:07:36+05:30",
+      "alerted_at": "2026-12-18T05:03:43+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49057_20261219_PEARL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
