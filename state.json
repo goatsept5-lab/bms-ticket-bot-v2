@@ -392,9 +392,9 @@
       "time": "04:25 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-15T00:42:04+05:30",
+      "alerted_at": "2026-12-17T14:29:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47811_20261217_CLASSIC": {
       "movie": "Avengers: Doomsday - English",
@@ -1965,8 +1965,8 @@
       "time": "12:15 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T14:29:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94434_20261219_EXECUTIVE": {
@@ -3264,7 +3264,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:59:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94592_20261223_EXECUTIVE": {
@@ -3319,6 +3319,17 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-17T14:09:35+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94432_20261219_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "06:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T14:29:34+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
