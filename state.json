@@ -656,8 +656,8 @@
       "time": "10:20 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94377_20261217_EXECUTIVE": {
@@ -1085,9 +1085,9 @@
       "time": "08:15 PM",
       "category": "SECOND CLASS",
       "price": 61.74,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T18:18:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244111_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday - English",
@@ -1823,7 +1823,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-16T23:21:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94463_20261217_EXECUTIVE": {
@@ -1867,7 +1867,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94421_20261218_EXECUTIVE": {
@@ -3572,7 +3572,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T16:34:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94596_20261218_EXECUTIVE": {
@@ -3583,7 +3583,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94598_20261219_EXECUTIVE": {
@@ -3594,7 +3594,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47933_20261219_CLASSIC": {
@@ -3682,6 +3682,72 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:13:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94382_20261217_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261217",
+      "time": "07:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94597_20261218_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "08:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94410_20261218_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "11:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94411_20261218_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "02:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94412_20261218_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "06:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94413_20261218_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "09:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:18:31+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
