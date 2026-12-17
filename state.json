@@ -304,9 +304,9 @@
       "time": "09:45 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-15T00:42:04+05:30",
+      "alerted_at": "2026-12-17T07:49:17+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47804_20261217_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -612,9 +612,9 @@
       "time": "09:45 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-15T01:57:05+05:30",
+      "alerted_at": "2026-12-17T07:49:17+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94385_20261217_EXECUTIVE": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
