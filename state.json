@@ -3244,6 +3244,50 @@
       "alerted_at": "2026-12-17T11:49:33+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_17986_20261217_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "12:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:59:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94409_20261218_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261218",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:59:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94592_20261223_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:59:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94593_20261223_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-17T11:59:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
