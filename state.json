@@ -546,9 +546,9 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-15T01:12:04+05:30",
+      "alerted_at": "2026-12-17T14:19:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47818_20261217_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -667,8 +667,8 @@
       "time": "11:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-15T01:57:05+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T14:19:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_244107_20261217_SECOND CLASS": {
@@ -1075,7 +1075,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-15T18:02:36+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_244201_20261217_SECOND CLASS": {
