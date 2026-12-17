@@ -887,9 +887,9 @@
       "time": "01:25 PM",
       "category": "SECOND CLASS",
       "price": 61.74,
-      "alerted_at": "2026-12-15T18:02:36+05:30",
+      "alerted_at": "2026-12-17T11:29:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244115_20261217_SECOND CLASS": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -2570,9 +2570,9 @@
       "time": "01:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T23:21:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94386_20261217_EXECUTIVE": {
       "movie": "Ramayana (Tamil) - Tamil",
@@ -2912,6 +2912,292 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T10:49:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94559_20261221_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94576_20261221_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "11:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94560_20261221_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94577_20261221_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "02:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94561_20261221_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94578_20261221_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "06:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94562_20261221_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "06:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94579_20261221_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "09:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94563_20261221_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94545_20261221_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261221",
+      "time": "11:40 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94565_20261222_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94566_20261222_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94567_20261222_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94549_20261222_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "04:50 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94568_20261222_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "06:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94550_20261222_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "08:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94569_20261222_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94551_20261222_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "11:40 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94571_20261223_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94572_20261223_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94573_20261223_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94555_20261223_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "04:50 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94574_20261223_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "06:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94556_20261223_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "08:15 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94575_20261223_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94557_20261223_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "11:40 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T11:29:33+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
