@@ -3693,7 +3693,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:43:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94597_20261218_EXECUTIVE": {
@@ -3814,6 +3814,138 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-17T18:48:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17989_20261217_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261217",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47929_20261218_CLASSIC": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261218",
+      "time": "11:45 AM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47953_20261218_CLASSIC": {
+      "movie": "606 - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261218",
+      "time": "12:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47931_20261218_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261218",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47930_20261218_CLASSIC": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261218",
+      "time": "06:35 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47932_20261218_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261218",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94603_20261220_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "11:10 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47989_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "09:35 AM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47990_20261221_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "01:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47991_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "04:10 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47992_20261221_CLASSIC": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "07:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47993_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "10:45 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T18:58:32+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
