@@ -3902,7 +3902,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-17T18:58:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47990_20261221_CLASSIC": {
@@ -3924,7 +3924,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-17T18:58:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47992_20261221_CLASSIC": {
@@ -3946,6 +3946,182 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-17T18:58:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47954_20261218_CLASSIC": {
+      "movie": "Deluxe - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261218",
+      "time": "07:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47955_20261219_CLASSIC": {
+      "movie": "606 - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "12:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47956_20261219_CLASSIC": {
+      "movie": "Deluxe - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "07:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47957_20261220_CLASSIC": {
+      "movie": "606 - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "12:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47958_20261220_CLASSIC": {
+      "movie": "Deluxe - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "07:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47966_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "11:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48015_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "12:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47967_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "02:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47942_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48016_20261221_CLASSIC": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "03:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47968_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "05:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48017_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "06:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47969_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "08:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47944_20261221_CLASSIC": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48018_20261221_CLASSIC": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "10:05 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47970_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "11:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-17T19:08:31+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
