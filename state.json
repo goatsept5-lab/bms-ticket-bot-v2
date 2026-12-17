@@ -382,7 +382,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T14:14:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47795_20261217_CLASSIC": {
@@ -425,8 +425,8 @@
       "time": "07:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-15T00:42:04+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47796_20261217_CLASSIC": {
@@ -3396,6 +3396,138 @@
       "category": "PEARL",
       "price": 60.0,
       "alerted_at": "2026-12-17T15:19:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47898_20261219_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "06:15 AM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47899_20261219_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "09:35 AM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47894_20261219_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "12:55 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47895_20261219_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "04:15 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47896_20261219_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "07:35 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47897_20261219_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261219",
+      "time": "10:55 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47900_20261220_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "06:15 AM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47901_20261220_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "09:35 AM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47902_20261220_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "12:55 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47903_20261220_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "04:15 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47904_20261220_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "07:35 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_47905_20261220_CLASSIC": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261220",
+      "time": "10:55 PM",
+      "category": "CLASSIC",
+      "price": 61.74,
+      "alerted_at": "2026-12-17T15:24:34+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
