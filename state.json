@@ -349,7 +349,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-18T17:14:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47860_20261219_CLASSIC": {
@@ -371,7 +371,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47861_20261219_CLASSIC": {
@@ -1933,7 +1933,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-18T20:59:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49379_20261218_PEARL": {
@@ -3913,7 +3913,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T19:49:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94447_20261219_EXECUTIVE": {
@@ -4011,8 +4011,8 @@
       "time": "11:35 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-18T23:20:08+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-18T23:40:08+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_17742_20261218_SPECIAL": {
