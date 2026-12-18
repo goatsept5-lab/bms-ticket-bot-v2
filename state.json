@@ -2097,9 +2097,9 @@
       "time": "11:10 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-17T16:09:35+05:30",
+      "alerted_at": "2026-12-18T21:14:57+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94405_20261218_EXECUTIVE": {
       "movie": "Love Bite - Tamil",
