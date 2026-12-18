@@ -1272,9 +1272,9 @@
       "time": "09:20 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-16T23:21:45+05:30",
+      "alerted_at": "2026-12-18T07:24:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17902_20261218_NORMAL": {
       "movie": "Dune: Part Three - English",
@@ -2725,7 +2725,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T05:34:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48019_20261221_CLASSIC": {
@@ -3529,6 +3529,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-18T06:59:00+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18009_20261218_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "08:20 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T07:24:00+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
