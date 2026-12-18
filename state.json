@@ -2251,9 +2251,9 @@
       "time": "02:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-18T12:09:12+05:30",
+      "alerted_at": "2026-12-18T12:49:12+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94412_20261218_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -2626,7 +2626,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-18T11:09:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17900_20261218_NORMAL": {
@@ -3616,6 +3616,50 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2026-12-18T11:59:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94617_20261222_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-18T12:49:12+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94618_20261222_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261222",
+      "time": "11:10 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-18T12:49:12+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94619_20261223_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "07:30 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-18T12:49:12+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94620_20261223_EXECUTIVE": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261223",
+      "time": "11:10 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2026-12-18T12:49:12+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
