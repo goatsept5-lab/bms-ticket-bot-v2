@@ -1878,7 +1878,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-18T08:09:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94432_20261219_EXECUTIVE": {
@@ -2339,9 +2339,9 @@
       "time": "12:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T18:58:32+05:30",
+      "alerted_at": "2026-12-18T10:24:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47931_20261218_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
