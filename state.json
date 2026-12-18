@@ -326,9 +326,9 @@
       "time": "10:45 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-18T20:49:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94425_20261218_EXECUTIVE": {
       "movie": "Eetha - Hindi",
@@ -3970,6 +3970,17 @@
       "alerted_at": "2026-12-18T20:14:56+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "ACON_49371_20261218_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261218",
+      "time": "09:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-18T20:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
