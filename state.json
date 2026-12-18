@@ -1,27 +1,5 @@
 {
   "alerts": {
-    "CBMC_16502_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "08:00 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-11-20T08:00:23+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_16503_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "11:15 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-11-20T08:00:23+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "CBMC_16504_20261219_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
       "theatre": "Cinepolis: BSR Mall, OMR",
@@ -52,28 +30,6 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-11-20T08:00:23+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_16500_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "01:30 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-11-20T08:10:23+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_16501_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "04:45 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-11-20T08:10:23+05:30",
       "sold_out": true,
       "soon_alerted": false
     },
@@ -176,39 +132,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "CBMC_17256_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "07:00 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-10T14:34:59+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17257_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "10:15 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-13T00:55:57+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "ACON_49053_20261218_PEARL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261218",
-      "time": "07:00 AM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-18T05:03:43+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "ACON_49057_20261219_PEARL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
       "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
@@ -219,127 +142,6 @@
       "alerted_at": "2026-12-15T23:07:36+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "PVHR_47843_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "12:15 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T10:19:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47848_20261218_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "01:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T12:34:12+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47853_20261218_CLASSIC": {
-      "movie": "Arivu - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "03:05 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T13:49:14+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47844_20261218_CLASSIC": {
-      "movie": "Mr Bhaarath - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "03:40 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T13:44:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47849_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "04:10 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T14:14:14+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47845_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "06:35 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T17:14:55+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47850_20261218_CLASSIC": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "07:35 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T17:49:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47855_20261218_CLASSIC": {
-      "movie": "Arivu - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "09:55 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47846_20261218_CLASSIC": {
-      "movie": "Mr Bhaarath - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "10:05 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T11:34:12+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47851_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "10:45 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T20:49:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94425_20261218_EXECUTIVE": {
-      "movie": "Eetha - Hindi",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "03:40 PM",
-      "category": "EXECUTIVE",
-      "price": 59.43,
-      "alerted_at": "2026-12-18T13:44:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "PVHR_47870_20261219_CLASSIC": {
       "movie": "Mr Bhaarath - Tamil",
@@ -627,50 +429,6 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "INTO_94421_20261218_EXECUTIVE": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "04:25 PM",
-      "category": "EXECUTIVE",
-      "price": 66.74,
-      "alerted_at": "2026-12-18T14:29:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94422_20261218_EXECUTIVE": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "07:50 PM",
-      "category": "EXECUTIVE",
-      "price": 66.74,
-      "alerted_at": "2026-12-17T00:16:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_94423_20261218_EXECUTIVE": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "11:15 PM",
-      "category": "EXECUTIVE",
-      "price": 66.74,
-      "alerted_at": "2026-12-18T18:49:55+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_94424_20261218_EXECUTIVE": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "12:15 PM",
-      "category": "EXECUTIVE",
-      "price": 66.74,
-      "alerted_at": "2026-12-18T10:19:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "INTO_94426_20261219_EXECUTIVE": {
       "movie": "Dune: Part Three - English",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -690,7 +448,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-18T18:19:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94433_20261219_EXECUTIVE": {
@@ -856,28 +614,6 @@
       "price": 66.74,
       "alerted_at": "2026-12-16T14:29:51+05:30",
       "sold_out": false,
-      "soon_alerted": false
-    },
-    "MCSK_17729_20261218_SPECIAL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261218",
-      "time": "07:00 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T17:49:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17741_20261218_SPECIAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261218",
-      "time": "07:10 PM",
-      "category": "SPECIAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17757_20261219_SPECIAL": {
@@ -1254,105 +990,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "INTO_94466_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "06:00 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T04:03:44+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94467_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "09:20 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T07:24:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17902_20261218_NORMAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "10:50 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-16T23:21:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47836_20261218_CLASSIC": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "08:00 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47837_20261218_CLASSIC": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "11:00 AM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T01:08:44+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47838_20261218_CLASSIC": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "02:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47839_20261218_CLASSIC": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "05:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T05:44:00+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47840_20261218_CLASSIC": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "08:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "PVHR_47841_20261218_CLASSIC": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "11:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "PVHR_47880_20261219_CLASSIC": {
       "movie": "Love Bite - Tamil",
       "theatre": "PVR: Heritage RSL ECR",
@@ -1483,28 +1120,6 @@
       "price": 54.35,
       "alerted_at": "2026-12-17T00:11:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
-    },
-    "INTO_94406_20261218_EXECUTIVE": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "12:50 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T12:24:33+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_94408_20261218_EXECUTIVE": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "06:50 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T13:14:34+05:30",
-      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94559_20261221_EXECUTIVE": {
@@ -1826,28 +1441,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "INTO_94407_20261218_EXECUTIVE": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "03:50 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T11:49:33+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_94409_20261218_EXECUTIVE": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "09:55 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T14:49:35+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "INTO_94592_20261223_EXECUTIVE": {
       "movie": "Dune: Part Three - English",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -1870,17 +1463,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "ACON_49056_20261218_PEARL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261218",
-      "time": "10:05 AM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-18T08:09:01+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "INTO_94432_20261219_EXECUTIVE": {
       "movie": "Love Bite - Tamil",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -1891,61 +1473,6 @@
       "alerted_at": "2026-12-18T23:00:07+05:30",
       "sold_out": true,
       "soon_alerted": false
-    },
-    "PVHR_47832_20261218_CLASSIC": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "12:55 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T10:59:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47892_20261218_CLASSIC": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "04:15 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T14:19:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47834_20261218_CLASSIC": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "07:35 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T17:39:55+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47893_20261218_CLASSIC": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "10:55 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T20:59:57+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "ACON_49379_20261218_PEARL": {
-      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261218",
-      "time": "11:00 PM",
-      "category": "PEARL",
-      "price": 60.0,
-      "alerted_at": "2026-12-18T21:04:57+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "PVHR_47898_20261219_CLASSIC": {
       "movie": "Dune: Part Three - English",
@@ -2079,50 +1606,6 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "INTO_94594_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "07:30 PM",
-      "category": "EXECUTIVE",
-      "price": 66.74,
-      "alerted_at": "2026-12-18T17:34:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94595_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday - English",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "11:10 PM",
-      "category": "EXECUTIVE",
-      "price": 66.74,
-      "alerted_at": "2026-12-18T21:14:57+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94405_20261218_EXECUTIVE": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "09:50 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T18:43:31+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "INTO_94596_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "07:30 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "INTO_94598_20261219_EXECUTIVE": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -2222,61 +1705,6 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "INTO_94597_20261218_EXECUTIVE": {
-      "movie": "Arivu - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "08:30 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T06:34:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94410_20261218_EXECUTIVE": {
-      "movie": "Mr Bhaarath - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "11:30 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T09:34:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94411_20261218_EXECUTIVE": {
-      "movie": "Arivu - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "02:45 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T12:49:12+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94412_20261218_EXECUTIVE": {
-      "movie": "Mr Bhaarath - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "06:15 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T16:34:14+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "INTO_94413_20261218_EXECUTIVE": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "09:20 PM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-17T19:48:32+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
     "ACON_49067_20261220_PEARL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
       "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
@@ -2319,61 +1747,6 @@
       "price": 66.74,
       "alerted_at": "2026-12-17T18:48:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
-    },
-    "PVHR_47929_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "11:45 AM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T09:49:01+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47953_20261218_CLASSIC": {
-      "movie": "606 - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "12:20 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T10:24:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47931_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "03:10 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T14:49:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47930_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday - English",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "06:35 PM",
-      "category": "CLASSIC",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T16:39:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "PVHR_47932_20261218_CLASSIC": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "10:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T12:09:12+05:30",
-      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94603_20261220_EXECUTIVE": {
@@ -2441,17 +1814,6 @@
       "alerted_at": "2026-12-17T18:58:32+05:30",
       "sold_out": true,
       "soon_alerted": false
-    },
-    "PVHR_47954_20261218_CLASSIC": {
-      "movie": "Deluxe - Tamil",
-      "theatre": "PVR: Heritage RSL ECR",
-      "date": "20261218",
-      "time": "07:00 PM",
-      "category": "CLASSIC",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T17:04:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "PVHR_47955_20261219_CLASSIC": {
       "movie": "606 - Tamil",
@@ -2618,28 +1980,6 @@
       "sold_out": true,
       "soon_alerted": false
     },
-    "CBMC_17899_20261218_NORMAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "01:05 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T12:54:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_17900_20261218_NORMAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "04:20 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T14:24:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "INTO_94605_20261220_EXECUTIVE": {
       "movie": "Arivu - Tamil",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -2716,17 +2056,6 @@
       "alerted_at": "2026-12-17T19:18:31+05:30",
       "sold_out": true,
       "soon_alerted": false
-    },
-    "INTO_94608_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "07:30 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T05:34:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "PVHR_48019_20261221_CLASSIC": {
       "movie": "Dune: Part Three - English",
@@ -3465,17 +2794,6 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "INTO_94622_20261218_EXECUTIVE": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "INOX: The Marina Mall, OMR",
-      "date": "20261218",
-      "time": "06:20 AM",
-      "category": "EXECUTIVE",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T04:23:44+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "INTO_94623_20261219_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
       "theatre": "INOX: The Marina Mall, OMR",
@@ -3508,94 +2826,6 @@
       "alerted_at": "2026-12-17T22:28:31+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "CBMC_18058_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "06:05 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T05:18:43+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17725_20261218_SPECIAL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261218",
-      "time": "07:25 AM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T06:59:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18009_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "08:20 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T07:24:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18059_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "09:05 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T08:09:01+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18163_20261218_NORMAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "09:50 AM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T09:29:00+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18026_20261218_NORMAL": {
-      "movie": "Avengers: Doomsday (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "11:35 AM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T10:39:01+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17726_20261218_SPECIAL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261218",
-      "time": "10:10 AM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T10:49:00+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_18032_20261218_NORMAL": {
-      "movie": "Arivu - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "12:15 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T11:24:12+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "INTO_94615_20261221_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
@@ -3662,17 +2892,6 @@
       "alerted_at": "2026-12-18T12:49:12+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "CBMC_18033_20261218_NORMAL": {
-      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "03:05 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T14:24:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "INTO_94584_20261223_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -3762,72 +2981,6 @@
       "sold_out": false,
       "soon_alerted": false
     },
-    "CBMC_18007_20261218_NORMAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "05:40 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T16:44:13+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17730_20261218_SPECIAL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261218",
-      "time": "10:20 PM",
-      "category": "SPECIAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T18:09:56+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_18003_20261218_NORMAL": {
-      "movie": "Ramayana (Tamil) - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "06:25 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T17:29:55+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18121_20261218_NORMAL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "08:00 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T17:29:55+05:30",
-      "sold_out": true,
-      "soon_alerted": false
-    },
-    "CBMC_17901_20261218_NORMAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "07:35 PM",
-      "category": "NORMAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T18:39:55+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "ACON_49373_20261218_PEARL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261218",
-      "time": "07:30 PM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-18T19:29:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
     "PVHR_48107_20261224_CLASSIC": {
       "movie": "King - Hindi",
       "theatre": "PVR: Heritage RSL ECR",
@@ -3871,17 +3024,6 @@
       "alerted_at": "2026-12-18T19:29:56+05:30",
       "sold_out": false,
       "soon_alerted": false
-    },
-    "CBMC_18005_20261218_NORMAL": {
-      "movie": "Mr Bhaarath - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "08:45 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T19:49:56+05:30",
-      "sold_out": true,
-      "soon_alerted": true
     },
     "INTO_94444_20261219_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -3969,61 +3111,6 @@
       "price": 59.43,
       "alerted_at": "2026-12-18T20:14:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
-    },
-    "ACON_49371_20261218_PEARL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
-      "date": "20261218",
-      "time": "09:45 PM",
-      "category": "PEARL",
-      "price": 54.0,
-      "alerted_at": "2026-12-18T21:19:57+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18031_20261218_NORMAL": {
-      "movie": "Train - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "10:20 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T21:59:57+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18120_20261218_NORMAL": {
-      "movie": "Love Bite - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "11:00 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T22:09:57+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "CBMC_18011_20261218_NORMAL": {
-      "movie": "Makkal Kaavalan - Tamil",
-      "theatre": "Cinepolis: BSR Mall, OMR",
-      "date": "20261218",
-      "time": "11:35 PM",
-      "category": "NORMAL",
-      "price": 54.35,
-      "alerted_at": "2026-12-18T23:40:08+05:30",
-      "sold_out": true,
-      "soon_alerted": true
-    },
-    "MCSK_17742_20261218_SPECIAL": {
-      "movie": "Dune: Part Three - English",
-      "theatre": "Miraj Cinemas: Sekaran Mall",
-      "date": "20261218",
-      "time": "10:30 PM",
-      "category": "SPECIAL",
-      "price": 61.74,
-      "alerted_at": "2026-12-18T23:05:07+05:30",
-      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94638_20261225_EXECUTIVE": {
