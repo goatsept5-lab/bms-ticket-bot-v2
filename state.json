@@ -437,7 +437,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-17T18:43:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94427_20261219_EXECUTIVE": {
@@ -3198,6 +3198,50 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-19T00:10:08+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94642_20261226_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261226",
+      "time": "10:20 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-19T00:15:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94643_20261226_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261226",
+      "time": "02:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-19T00:15:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94644_20261226_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261226",
+      "time": "06:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-19T00:15:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94645_20261226_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261226",
+      "time": "10:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-19T00:15:07+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
