@@ -1877,9 +1877,9 @@
       "time": "10:05 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-17T13:59:35+05:30",
+      "alerted_at": "2026-12-18T08:09:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94432_20261219_EXECUTIVE": {
       "movie": "Love Bite - Tamil",
@@ -3539,6 +3539,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T07:24:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18059_20261218_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "09:05 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T08:09:01+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
