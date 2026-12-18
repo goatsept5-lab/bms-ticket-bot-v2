@@ -1888,8 +1888,8 @@
       "time": "06:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-17T14:29:34+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-18T19:49:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47832_20261218_CLASSIC": {
@@ -2450,7 +2450,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-18T17:04:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47955_20261219_CLASSIC": {
@@ -3495,7 +3495,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T22:28:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94624_20261220_EXECUTIVE": {
@@ -3825,7 +3825,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-18T19:29:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48107_20261224_CLASSIC": {
@@ -3869,6 +3869,61 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-18T19:29:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18005_20261218_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "08:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T19:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94444_20261219_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "11:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T19:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94445_20261219_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "02:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T19:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94446_20261219_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "06:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T19:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94447_20261219_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261219",
+      "time": "09:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T19:49:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
