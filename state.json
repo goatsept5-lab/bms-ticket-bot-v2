@@ -2625,9 +2625,9 @@
       "time": "01:05 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-17T19:18:31+05:30",
+      "alerted_at": "2026-12-18T11:09:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17900_20261218_NORMAL": {
       "movie": "Dune: Part Three - English",
