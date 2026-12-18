@@ -3781,6 +3781,28 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T16:59:55+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "CBMC_18003_20261218_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "06:25 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T17:29:55+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18121_20261218_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T17:29:55+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
