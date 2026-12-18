@@ -953,8 +953,8 @@
       "time": "10:20 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-18T22:09:57+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17760_20261219_SPECIAL": {
@@ -3990,6 +3990,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T21:59:57+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18120_20261218_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T22:09:57+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
