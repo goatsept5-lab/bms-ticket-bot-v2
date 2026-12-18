@@ -1921,9 +1921,9 @@
       "time": "07:35 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T15:09:34+05:30",
+      "alerted_at": "2026-12-18T17:39:55+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47893_20261218_CLASSIC": {
       "movie": "Dune: Part Three - English",
@@ -3803,7 +3803,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T17:29:55+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
