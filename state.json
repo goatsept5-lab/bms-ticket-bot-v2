@@ -2252,7 +2252,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T18:18:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94412_20261218_EXECUTIVE": {
@@ -3562,6 +3562,17 @@
       "price": 61.74,
       "alerted_at": "2026-12-18T09:29:00+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18026_20261218_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261218",
+      "time": "11:35 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-18T10:39:01+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
