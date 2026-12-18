@@ -293,9 +293,9 @@
       "time": "07:35 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-18T17:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47855_20261218_CLASSIC": {
       "movie": "Arivu - Tamil",
@@ -657,7 +657,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-18T14:49:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94424_20261218_EXECUTIVE": {
@@ -865,9 +865,9 @@
       "time": "07:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-18T17:49:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MCSK_17741_20261218_SPECIAL": {
       "movie": "Dune: Part Three - English",
@@ -920,8 +920,8 @@
       "time": "03:50 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-18T17:49:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17747_20261219_SPECIAL": {
@@ -931,8 +931,8 @@
       "time": "07:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-18T17:49:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17759_20261219_SPECIAL": {
@@ -3781,7 +3781,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T17:34:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18003_20261218_NORMAL": {
