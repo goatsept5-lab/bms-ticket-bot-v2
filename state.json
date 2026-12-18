@@ -239,7 +239,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-18T12:34:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47853_20261218_CLASSIC": {
@@ -249,9 +249,9 @@
       "time": "03:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-18T13:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47844_20261218_CLASSIC": {
       "movie": "Mr Bhaarath - Tamil",
