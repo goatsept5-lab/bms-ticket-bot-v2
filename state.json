@@ -712,7 +712,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-17T14:29:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94434_20261219_EXECUTIVE": {
@@ -3770,7 +3770,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T16:44:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17730_20261218_SPECIAL": {
