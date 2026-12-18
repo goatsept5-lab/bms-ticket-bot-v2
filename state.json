@@ -3494,8 +3494,8 @@
       "time": "08:30 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-17T22:28:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-18T19:59:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94624_20261220_EXECUTIVE": {
