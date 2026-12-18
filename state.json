@@ -327,7 +327,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-18T20:49:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94425_20261218_EXECUTIVE": {
@@ -1889,7 +1889,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T23:00:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47832_20261218_CLASSIC": {
@@ -3495,7 +3495,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T19:59:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94624_20261220_EXECUTIVE": {
@@ -4012,7 +4012,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-18T23:20:08+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17742_20261218_SPECIAL": {
