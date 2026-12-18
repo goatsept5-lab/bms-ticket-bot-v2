@@ -3816,6 +3816,61 @@
       "alerted_at": "2026-12-18T18:39:55+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "ACON_49373_20261218_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261218",
+      "time": "07:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-18T19:29:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_48107_20261224_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261224",
+      "time": "10:10 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-18T19:29:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48108_20261224_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261224",
+      "time": "02:20 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-18T19:29:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48109_20261224_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261224",
+      "time": "06:30 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-18T19:29:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48110_20261224_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261224",
+      "time": "10:40 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-18T19:29:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
