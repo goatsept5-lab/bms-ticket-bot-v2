@@ -2801,9 +2801,9 @@
       "time": "07:30 AM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-17T22:28:31+05:30",
+      "alerted_at": "2026-12-19T05:30:44+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94604_20261219_EXECUTIVE": {
       "movie": "Arivu - Tamil",
