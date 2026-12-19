@@ -3341,7 +3341,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-19T12:25:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17743_20261219_SPECIAL": {
@@ -3495,7 +3495,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T12:10:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18131_20261219_NORMAL": {
@@ -3505,8 +3505,8 @@
       "time": "11:00 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-19T12:25:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T12:55:57+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18015_20261219_NORMAL": {
