@@ -216,9 +216,9 @@
       "time": "04:10 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-19T14:10:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47873_20261219_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -3065,8 +3065,8 @@
       "time": "09:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-19T13:35:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T14:10:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94634_20261224_EXECUTIVE": {
@@ -3495,7 +3495,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T13:50:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18131_20261219_NORMAL": {
@@ -3540,6 +3540,17 @@
       "price": 54.0,
       "alerted_at": "2026-12-19T12:35:56+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "CBMC_18129_20261219_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "05:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T14:10:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
