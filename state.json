@@ -525,7 +525,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-19T08:30:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94437_20261219_EXECUTIVE": {
@@ -3396,7 +3396,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-19T11:35:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49391_20261219_PEARL": {
@@ -3528,6 +3528,17 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-19T12:15:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49390_20261219_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "12:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-19T12:35:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
