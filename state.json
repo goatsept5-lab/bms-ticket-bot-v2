@@ -161,9 +161,9 @@
       "time": "09:35 AM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-19T07:35:43+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47871_20261219_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -1492,9 +1492,9 @@
       "time": "09:35 AM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "alerted_at": "2026-12-19T07:35:43+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47894_20261219_CLASSIC": {
       "movie": "Dune: Part Three - English",
