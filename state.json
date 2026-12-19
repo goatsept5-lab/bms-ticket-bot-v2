@@ -271,9 +271,9 @@
       "time": "10:45 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-19T20:46:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94453_20261219_EXECUTIVE": {
       "movie": "Eetha - Hindi",
@@ -338,7 +338,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47877_20261220_CLASSIC": {
@@ -1734,8 +1734,8 @@
       "time": "11:10 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-17T18:48:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T20:46:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94602_20261220_EXECUTIVE": {
@@ -3890,8 +3890,8 @@
       "time": "10:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-19T20:21:13+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T20:46:13+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_18040_20261220_NORMAL": {
@@ -3913,7 +3913,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T20:41:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
