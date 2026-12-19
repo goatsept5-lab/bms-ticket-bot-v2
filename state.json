@@ -1085,9 +1085,9 @@
       "time": "07:00 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-17T18:38:31+05:30",
+      "alerted_at": "2026-12-20T05:01:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94602_20261220_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
