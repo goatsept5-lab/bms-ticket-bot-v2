@@ -2625,9 +2625,9 @@
       "time": "06:05 AM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-19T20:11:13+05:30",
+      "alerted_at": "2026-12-20T04:06:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MCSK_17762_20261220_SPECIAL": {
       "movie": "Love Bite - Tamil",
