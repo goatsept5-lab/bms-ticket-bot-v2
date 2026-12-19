@@ -1240,7 +1240,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94566_20261222_EXECUTIVE": {
@@ -3065,8 +3065,8 @@
       "time": "09:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-18T19:49:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T08:10:43+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94634_20261224_EXECUTIVE": {
@@ -3352,8 +3352,19 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T08:00:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
+    },
+    "CBMC_18035_20261219_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "09:05 AM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-19T08:10:43+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
