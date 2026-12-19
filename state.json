@@ -524,9 +524,9 @@
       "time": "08:15 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-19T16:11:13+05:30",
+      "alerted_at": "2026-12-19T18:16:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94437_20261219_EXECUTIVE": {
       "movie": "Love Bite - Tamil",
@@ -3615,8 +3615,8 @@
       "time": "09:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T17:56:13+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T18:16:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49388_20261219_PEARL": {
