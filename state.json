@@ -3616,7 +3616,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-19T18:16:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49388_20261219_PEARL": {
@@ -3715,6 +3715,50 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T16:56:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244570_20261219_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261219",
+      "time": "08:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-19T18:26:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244516_20261219_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261219",
+      "time": "09:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-19T18:26:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244571_20261219_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261219",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-19T18:26:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244517_20261219_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261219",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-19T18:26:13+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
