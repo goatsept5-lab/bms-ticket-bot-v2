@@ -568,8 +568,8 @@
       "time": "09:25 AM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T20:06:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94454_20261220_EXECUTIVE": {
@@ -3572,7 +3572,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-19T14:20:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49387_20261219_PEARL": {
