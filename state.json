@@ -503,7 +503,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-19T11:25:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94436_20261219_EXECUTIVE": {
@@ -3341,7 +3341,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-19T11:55:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17743_20261219_SPECIAL": {
@@ -3406,8 +3406,118 @@
       "time": "03:30 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T11:45:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17903_20261219_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "01:05 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18016_20261219_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "02:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18037_20261219_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "03:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18017_20261219_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "05:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18038_20261219_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "06:25 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17905_20261219_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18130_20261219_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18018_20261219_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "08:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18131_20261219_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18015_20261219_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "11:35 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T12:10:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
