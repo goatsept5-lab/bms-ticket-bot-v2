@@ -283,7 +283,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-19T13:40:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47875_20261220_CLASSIC": {
@@ -3561,7 +3561,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-19T15:15:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48126_20261220_CLASSIC": {
@@ -3605,7 +3605,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-19T15:36:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49393_20261219_PEARL": {
