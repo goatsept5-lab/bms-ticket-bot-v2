@@ -3835,9 +3835,9 @@
       "time": "11:20 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-19T19:11:13+05:30",
+      "alerted_at": "2026-12-19T21:21:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244234_20261219_SECOND CLASS": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
