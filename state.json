@@ -3462,7 +3462,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T16:26:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_17905_20261219_NORMAL": {
@@ -3473,7 +3473,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-19T12:10:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18130_20261219_NORMAL": {
@@ -3615,8 +3615,8 @@
       "time": "09:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T16:51:13+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T17:11:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49388_20261219_PEARL": {
