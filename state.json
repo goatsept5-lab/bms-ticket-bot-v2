@@ -205,9 +205,9 @@
       "time": "03:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-19T13:40:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47862_20261219_CLASSIC": {
       "movie": "Avengers: Doomsday - English",
@@ -282,9 +282,9 @@
       "time": "03:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-19T13:40:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47875_20261220_CLASSIC": {
       "movie": "Mr Bhaarath - Tamil",
@@ -1504,7 +1504,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-19T10:55:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47895_20261219_CLASSIC": {
