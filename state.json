@@ -3583,7 +3583,7 @@
       "category": "PEARL",
       "price": 60.0,
       "alerted_at": "2026-12-19T14:50:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49392_20261219_PEARL": {
@@ -3615,8 +3615,8 @@
       "time": "09:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T14:50:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T16:51:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49388_20261219_PEARL": {
