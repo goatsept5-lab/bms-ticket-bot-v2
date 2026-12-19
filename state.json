@@ -524,8 +524,8 @@
       "time": "08:15 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-19T08:30:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T12:45:57+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94437_20261219_EXECUTIVE": {
@@ -3407,7 +3407,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-19T12:40:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_17903_20261219_NORMAL": {
@@ -3539,7 +3539,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-19T12:35:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
