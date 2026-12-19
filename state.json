@@ -3296,9 +3296,9 @@
       "time": "11:35 AM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "alerted_at": "2026-12-19T09:35:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18036_20261219_NORMAL": {
       "movie": "Arivu - Tamil",
