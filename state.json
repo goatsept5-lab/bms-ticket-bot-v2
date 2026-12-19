@@ -227,9 +227,9 @@
       "time": "06:35 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-19T07:40:43+05:30",
+      "alerted_at": "2026-12-19T16:36:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47863_20261219_CLASSIC": {
       "movie": "Makkal Kaavalan - Tamil",
@@ -1646,9 +1646,9 @@
       "time": "06:35 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T18:13:31+05:30",
+      "alerted_at": "2026-12-19T16:36:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47936_20261219_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -3385,7 +3385,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-19T15:30:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49385_20261219_PEARL": {
@@ -3594,7 +3594,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-19T16:31:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49386_20261219_PEARL": {
