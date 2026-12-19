@@ -2793,6 +2793,17 @@
       "alerted_at": "2026-12-20T02:21:29+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94449_20261220_EXECUTIVE": {
+      "movie": "Arivu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "02:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T02:36:30+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
