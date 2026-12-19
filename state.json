@@ -3266,6 +3266,72 @@
       "alerted_at": "2026-12-19T05:45:44+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18013_20261219_NORMAL": {
+      "movie": "Avengers: Doomsday (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "08:20 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18127_20261219_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "11:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18027_20261219_NORMAL": {
+      "movie": "Avengers: Doomsday (Hindi) - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "11:35 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18036_20261219_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "12:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18128_20261219_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "02:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49066_20261219_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "10:05 AM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-19T06:30:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
