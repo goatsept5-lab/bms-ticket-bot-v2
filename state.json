@@ -2661,6 +2661,17 @@
       "alerted_at": "2026-12-19T21:16:28+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "CBMC_18041_20261220_NORMAL": {
+      "movie": "Avengers: Doomsday - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261220",
+      "time": "09:05 AM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T00:06:30+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
