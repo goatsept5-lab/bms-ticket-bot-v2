@@ -3758,8 +3758,8 @@
       "time": "11:59 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-19T18:26:13+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T20:41:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_244555_20261219_SECOND CLASS": {
@@ -3814,7 +3814,7 @@
       "category": "SECOND CLASS",
       "price": 61.74,
       "alerted_at": "2026-12-19T19:11:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244549_20261219_SECOND CLASS": {
@@ -3904,6 +3904,17 @@
       "alerted_at": "2026-12-19T20:11:13+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17851_20261219_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261219",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T20:41:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
