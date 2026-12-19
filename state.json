@@ -1119,7 +1119,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94559_20261221_EXECUTIVE": {
@@ -2670,7 +2670,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T21:18:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48042_20261222_CLASSIC": {
@@ -2758,7 +2758,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T21:18:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48046_20261223_CLASSIC": {
@@ -3561,7 +3561,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-19T14:20:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48126_20261220_CLASSIC": {
@@ -3638,6 +3638,17 @@
       "category": "PEARL",
       "price": 60.0,
       "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49068_20261220_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261220",
+      "time": "10:05 AM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-19T15:00:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
