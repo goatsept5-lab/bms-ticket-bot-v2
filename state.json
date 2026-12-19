@@ -1734,9 +1734,9 @@
       "time": "11:10 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-19T20:46:13+05:30",
+      "alerted_at": "2026-12-19T21:16:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94602_20261220_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
@@ -3913,8 +3913,41 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T20:56:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
+    },
+    "MCSK_17762_20261220_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261220",
+      "time": "10:10 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T21:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17769_20261220_SPECIAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261220",
+      "time": "01:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T21:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17766_20261220_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261220",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T21:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
