@@ -3340,8 +3340,8 @@
       "time": "06:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-19T10:30:57+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T11:55:56+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17743_20261219_SPECIAL": {
