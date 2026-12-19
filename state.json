@@ -228,7 +228,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-19T16:36:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47863_20261219_CLASSIC": {
@@ -3473,7 +3473,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-19T17:36:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18130_20261219_NORMAL": {
