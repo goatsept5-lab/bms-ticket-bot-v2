@@ -162,7 +162,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-19T07:35:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47871_20261219_CLASSIC": {
@@ -1493,7 +1493,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-19T07:35:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47894_20261219_CLASSIC": {
@@ -1822,9 +1822,9 @@
       "time": "12:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T19:08:31+05:30",
+      "alerted_at": "2026-12-19T10:20:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47956_20261219_CLASSIC": {
       "movie": "Deluxe - Tamil",
@@ -3330,7 +3330,7 @@
       "category": "PEARL",
       "price": 60.0,
       "alerted_at": "2026-12-19T08:05:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94438_20261220_EXECUTIVE": {
@@ -3341,7 +3341,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-19T07:30:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17743_20261219_SPECIAL": {
