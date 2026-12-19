@@ -3615,8 +3615,8 @@
       "time": "09:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T18:31:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T18:46:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49388_20261219_PEARL": {
@@ -3693,7 +3693,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T16:56:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17764_20261220_SPECIAL": {
@@ -3737,7 +3737,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-19T18:26:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_244571_20261219_SECOND CLASS": {
@@ -3748,7 +3748,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-19T18:26:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_244517_20261219_SECOND CLASS": {
