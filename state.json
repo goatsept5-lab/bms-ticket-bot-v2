@@ -1074,8 +1074,8 @@
       "time": "11:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T08:50:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47888_20261220_CLASSIC": {
@@ -1107,8 +1107,8 @@
       "time": "08:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T00:11:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T08:50:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47891_20261220_CLASSIC": {
@@ -3044,7 +3044,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T19:49:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94446_20261219_EXECUTIVE": {
@@ -3363,6 +3363,17 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-19T08:10:43+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_17907_20261219_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261219",
+      "time": "09:50 AM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-19T08:50:45+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
