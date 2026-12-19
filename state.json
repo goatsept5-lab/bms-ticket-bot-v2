@@ -227,8 +227,8 @@
       "time": "09:25 AM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-19T20:06:13+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T02:21:29+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94454_20261220_EXECUTIVE": {
@@ -238,8 +238,8 @@
       "time": "12:15 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T02:21:29+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94459_20261220_EXECUTIVE": {
@@ -2758,6 +2758,39 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-20T00:16:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94439_20261220_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "09:50 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T02:21:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94448_20261220_EXECUTIVE": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "11:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T02:21:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94440_20261220_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "12:50 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T02:21:29+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
