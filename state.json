@@ -3593,9 +3593,9 @@
       "time": "06:30 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T16:11:13+05:30",
+      "alerted_at": "2026-12-19T16:31:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49386_20261219_PEARL": {
       "movie": "Love Bite - Tamil",
