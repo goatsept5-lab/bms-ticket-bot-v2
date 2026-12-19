@@ -3406,9 +3406,9 @@
       "time": "03:30 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-19T12:40:56+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_17903_20261219_NORMAL": {
       "movie": "Dune: Part Three - English",
@@ -3550,7 +3550,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-19T14:10:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48127_20261219_CLASSIC": {
@@ -3572,6 +3572,72 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-19T14:20:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49387_20261219_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "04:35 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49392_20261219_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "06:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49386_20261219_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "07:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49393_20261219_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "09:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49388_20261219_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261219",
+      "time": "11:00 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49406_20261220_PEARL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261220",
+      "time": "04:35 PM",
+      "category": "PEARL",
+      "price": 60.0,
+      "alerted_at": "2026-12-19T14:50:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
