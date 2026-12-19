@@ -3651,6 +3651,39 @@
       "alerted_at": "2026-12-19T15:00:56+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "PVHR_48128_20261221_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261221",
+      "time": "06:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T16:06:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48129_20261222_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261222",
+      "time": "06:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T16:06:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48130_20261223_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261223",
+      "time": "06:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-19T16:06:13+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
