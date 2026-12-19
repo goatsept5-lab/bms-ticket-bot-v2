@@ -1723,9 +1723,9 @@
       "time": "07:30 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-17T18:43:31+05:30",
+      "alerted_at": "2026-12-19T17:31:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94600_20261219_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
