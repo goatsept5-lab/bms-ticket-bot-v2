@@ -569,7 +569,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-19T20:06:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94454_20261220_EXECUTIVE": {
@@ -700,8 +700,8 @@
       "time": "10:30 PM",
       "category": "SPECIAL",
       "price": 61.74,
-      "alerted_at": "2026-12-16T14:49:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-19T20:21:13+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17797_20261221_SPECIAL": {
@@ -1526,7 +1526,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-19T17:36:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47897_20261219_CLASSIC": {
@@ -3781,7 +3781,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-19T19:11:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244409_20261219_SECOND CLASS": {
@@ -3792,7 +3792,7 @@
       "category": "SECOND CLASS",
       "price": 61.74,
       "alerted_at": "2026-12-19T19:11:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244473_20261219_SECOND CLASS": {
@@ -3890,9 +3890,9 @@
       "time": "10:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-19T20:11:13+05:30",
+      "alerted_at": "2026-12-19T20:21:13+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18040_20261220_NORMAL": {
       "movie": "Avengers: Doomsday - English",
