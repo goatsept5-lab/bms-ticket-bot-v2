@@ -2537,9 +2537,9 @@
       "time": "04:35 PM",
       "category": "PEARL",
       "price": 60.0,
-      "alerted_at": "2026-12-19T14:50:56+05:30",
+      "alerted_at": "2026-12-20T14:37:25+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49068_20261220_PEARL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
