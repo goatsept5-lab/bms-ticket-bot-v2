@@ -2647,8 +2647,8 @@
       "time": "01:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-20T08:46:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T09:06:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17766_20261220_SPECIAL": {
@@ -3132,6 +3132,17 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16636_20261223_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T09:06:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
