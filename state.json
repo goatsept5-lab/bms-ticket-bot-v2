@@ -2232,6 +2232,50 @@
       "alerted_at": "2026-12-20T09:06:59+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "PVHR_48119_20261227_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "10:10 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-21T00:22:42+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48120_20261227_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "02:20 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-21T00:22:42+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48121_20261227_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "06:30 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-21T00:22:42+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48122_20261227_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "10:40 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-21T00:22:42+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
