@@ -128,9 +128,9 @@
       "time": "03:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-20T13:41:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47867_20261220_CLASSIC": {
       "movie": "Avengers: Doomsday - English",
@@ -998,7 +998,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-20T10:56:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47903_20261220_CLASSIC": {
@@ -3264,7 +3264,7 @@
       "category": "SECOND CLASS",
       "price": 59.44,
       "alerted_at": "2026-12-20T12:16:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244520_20261220_SECOND CLASS": {
