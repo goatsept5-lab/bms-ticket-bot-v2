@@ -3385,7 +3385,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-20T21:02:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18168_20261220_NORMAL": {
