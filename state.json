@@ -2889,9 +2889,9 @@
       "time": "11:35 AM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-20T07:56:45+05:30",
+      "alerted_at": "2026-12-20T09:37:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18135_20261220_NORMAL": {
       "movie": "Love Bite - Tamil",
