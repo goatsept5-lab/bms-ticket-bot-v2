@@ -3417,8 +3417,8 @@
       "time": "11:35 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-20T22:37:41+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T23:27:41+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MAYJ_244983_20261220_SECOND CLASS": {
@@ -3462,7 +3462,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-20T22:47:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244984_20261220_SECOND CLASS": {
@@ -3473,7 +3473,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-20T22:47:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
