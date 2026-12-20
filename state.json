@@ -227,9 +227,9 @@
       "time": "09:25 AM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-20T02:21:29+05:30",
+      "alerted_at": "2026-12-20T07:26:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94454_20261220_EXECUTIVE": {
       "movie": "Dune: Part Three - English",
