@@ -2340,7 +2340,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-20T11:07:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94635_20261224_EXECUTIVE": {
@@ -3418,6 +3418,61 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-20T22:37:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244983_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "11:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T22:47:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244982_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "11:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T22:47:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244573_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T22:47:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244523_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T22:47:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244984_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T22:47:41+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
