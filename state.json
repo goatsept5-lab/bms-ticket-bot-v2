@@ -250,7 +250,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-20T14:52:24+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94460_20261220_EXECUTIVE": {
@@ -1019,9 +1019,9 @@
       "time": "07:35 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T15:24:34+05:30",
+      "alerted_at": "2026-12-20T17:37:24+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47905_20261220_CLASSIC": {
       "movie": "Dune: Part Three - English",
@@ -3010,9 +3010,9 @@
       "time": "07:35 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-20T15:37:25+05:30",
+      "alerted_at": "2026-12-20T17:37:24+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16628_20261221_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
