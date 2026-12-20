@@ -2977,8 +2977,8 @@
       "time": "08:45 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-20T08:46:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18137_20261220_NORMAL": {
@@ -2999,8 +2999,8 @@
       "time": "03:05 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-20T08:57:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_17945_20261220_NORMAL": {
@@ -3231,8 +3231,63 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-20T12:06:59+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "MAYJ_244574_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "12:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MAYJ_244576_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "01:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244253_20261220_SECOND CLASS": {
+      "movie": "Avengers: Doomsday (Hindi) - Hindi",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "01:30 PM",
+      "category": "SECOND CLASS",
+      "price": 59.44,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244520_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "03:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244521_20261220_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261220",
+      "time": "06:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-20T12:16:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
