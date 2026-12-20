@@ -1074,8 +1074,8 @@
       "time": "10:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T18:13:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T17:27:24+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49067_20261220_PEARL": {
