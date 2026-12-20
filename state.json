@@ -3387,6 +3387,17 @@
       "alerted_at": "2026-12-20T21:02:40+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18168_20261220_NORMAL": {
+      "movie": "Train - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261220",
+      "time": "10:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T21:17:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
