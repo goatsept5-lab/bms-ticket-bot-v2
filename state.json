@@ -205,8 +205,8 @@
       "time": "03:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T11:07:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94456_20261220_EXECUTIVE": {
@@ -2339,8 +2339,8 @@
       "time": "10:20 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-18T20:14:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T11:07:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94635_20261224_EXECUTIVE": {
@@ -2856,9 +2856,9 @@
       "time": "01:05 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-20T07:36:46+05:30",
+      "alerted_at": "2026-12-20T11:07:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18134_20261220_NORMAL": {
       "movie": "Love Bite - Tamil",
@@ -3186,8 +3186,8 @@
       "time": "06:50 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-20T10:21:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T11:07:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94451_20261220_EXECUTIVE": {
