@@ -2857,7 +2857,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-20T11:07:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18134_20261220_NORMAL": {
@@ -2912,7 +2912,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-20T13:06:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18133_20261220_NORMAL": {
@@ -3176,7 +3176,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-20T10:21:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94442_20261220_EXECUTIVE": {
@@ -3286,7 +3286,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-20T12:16:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49396_20261220_PEARL": {
