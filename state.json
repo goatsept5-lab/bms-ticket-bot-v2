@@ -107,7 +107,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-20T02:56:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47858_20261220_CLASSIC": {
@@ -2648,7 +2648,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-20T08:46:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17766_20261220_SPECIAL": {
@@ -2989,6 +2989,149 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-20T08:46:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18043_20261220_NORMAL": {
+      "movie": "AOT - Aakasamlo Oka Tara (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261220",
+      "time": "03:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_17945_20261220_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261220",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16628_20261221_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261221",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16629_20261221_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261221",
+      "time": "04:45 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16630_20261221_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261221",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16631_20261221_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261221",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16632_20261222_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16633_20261222_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "04:45 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16634_20261222_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16635_20261222_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16637_20261223_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "04:45 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16638_20261223_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_16639_20261223_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-20T08:57:00+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
