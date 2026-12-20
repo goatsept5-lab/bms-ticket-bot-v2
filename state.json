@@ -3288,6 +3288,17 @@
       "alerted_at": "2026-12-20T12:16:59+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "ACON_49396_20261220_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261220",
+      "time": "03:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-20T13:16:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
