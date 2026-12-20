@@ -2881,6 +2881,17 @@
       "alerted_at": "2026-12-20T07:36:46+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18047_20261220_NORMAL": {
+      "movie": "Avengers: Doomsday (Hindi) - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261220",
+      "time": "11:35 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-20T07:56:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
