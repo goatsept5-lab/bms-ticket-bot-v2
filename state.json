@@ -195,7 +195,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-20T20:47:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94455_20261220_EXECUTIVE": {
@@ -3461,8 +3461,8 @@
       "time": "11:59 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-20T22:47:41+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T23:37:42+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MAYJ_244984_20261220_SECOND CLASS": {
