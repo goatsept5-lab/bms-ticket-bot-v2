@@ -271,9 +271,9 @@
       "time": "11:40 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
+      "alerted_at": "2026-12-20T21:42:42+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MCSK_17797_20261221_SPECIAL": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
@@ -3395,8 +3395,8 @@
       "time": "10:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-20T21:17:41+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T21:42:42+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
