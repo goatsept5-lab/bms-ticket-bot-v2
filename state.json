@@ -260,8 +260,8 @@
       "time": "08:15 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-16T14:29:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T10:27:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94461_20261220_EXECUTIVE": {
@@ -2780,7 +2780,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-20T09:31:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94440_20261220_EXECUTIVE": {
@@ -2956,7 +2956,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-20T08:46:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18136_20261220_NORMAL": {
@@ -3187,6 +3187,28 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-20T10:21:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94451_20261220_EXECUTIVE": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "09:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T10:27:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94443_20261220_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261220",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-20T10:27:00+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
