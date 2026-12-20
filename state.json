@@ -1108,7 +1108,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-20T21:12:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47989_20261221_CLASSIC": {
