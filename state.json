@@ -2768,9 +2768,9 @@
       "time": "09:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-20T02:21:29+05:30",
+      "alerted_at": "2026-12-20T07:51:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94448_20261220_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -2845,9 +2845,9 @@
       "time": "09:50 AM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-20T07:36:46+05:30",
+      "alerted_at": "2026-12-20T07:51:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_17943_20261220_NORMAL": {
       "movie": "Dune: Part Three - English",
