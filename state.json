@@ -172,8 +172,8 @@
       "time": "09:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T18:37:24+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_47879_20261220_CLASSIC": {
@@ -1075,7 +1075,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-20T17:27:24+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49067_20261220_PEARL": {
@@ -3318,8 +3318,8 @@
       "time": "10:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-20T17:47:24+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T18:37:24+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17852_20261220_SPECIAL": {
