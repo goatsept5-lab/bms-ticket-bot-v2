@@ -139,9 +139,9 @@
       "time": "04:10 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-16T11:54:51+05:30",
+      "alerted_at": "2026-12-20T14:12:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_47878_20261220_CLASSIC": {
       "movie": "Avengers: Doomsday (Tamil) - Tamil",
