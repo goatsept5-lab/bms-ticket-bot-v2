@@ -3472,8 +3472,8 @@
       "time": "11:59 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-20T22:47:41+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-20T23:47:41+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
