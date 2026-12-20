@@ -173,7 +173,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-20T18:37:24+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47879_20261220_CLASSIC": {
@@ -3319,7 +3319,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-20T18:37:24+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17852_20261220_SPECIAL": {
@@ -3341,7 +3341,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-20T18:27:24+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244572_20261220_SECOND CLASS": {
