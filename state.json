@@ -2119,9 +2119,9 @@
       "time": "04:45 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "alerted_at": "2026-12-21T14:48:35+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16630_20261221_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
