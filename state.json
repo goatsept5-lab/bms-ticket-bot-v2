@@ -2364,6 +2364,17 @@
       "alerted_at": "2026-12-21T16:08:35+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_18110_20261221_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261221",
+      "time": "06:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-21T17:18:35+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
