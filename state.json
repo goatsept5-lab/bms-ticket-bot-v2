@@ -348,8 +348,8 @@
       "time": "06:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-21T01:37:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-21T15:38:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94562_20261221_EXECUTIVE": {
@@ -722,8 +722,8 @@
       "time": "03:10 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T19:08:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-21T15:38:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48016_20261221_CLASSIC": {
@@ -733,9 +733,9 @@
       "time": "03:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T19:08:31+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-21T15:38:35+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_47968_20261221_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -887,8 +887,8 @@
       "time": "03:30 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T20:08:31+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-21T15:38:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48021_20261221_CLASSIC": {
