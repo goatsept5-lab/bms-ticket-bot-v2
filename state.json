@@ -2276,6 +2276,17 @@
       "alerted_at": "2026-12-21T00:22:42+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18062_20261221_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D)(Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261221",
+      "time": "10:15 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-21T08:53:18+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
