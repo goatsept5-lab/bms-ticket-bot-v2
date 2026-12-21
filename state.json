@@ -327,7 +327,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-21T12:53:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94561_20261221_EXECUTIVE": {
@@ -1394,7 +1394,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-21T12:48:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48096_20261221_CLASSIC": {
@@ -1404,9 +1404,9 @@
       "time": "03:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T21:18:31+05:30",
+      "alerted_at": "2026-12-21T13:08:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48097_20261221_CLASSIC": {
       "movie": "Deluxe - Tamil",
