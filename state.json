@@ -1528,6 +1528,28 @@
       "alerted_at": "2026-12-22T10:25:40+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_18245_20261222_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "12:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-22T11:20:40+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18150_20261222_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "12:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-22T11:20:40+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
