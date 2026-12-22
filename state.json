@@ -106,9 +106,9 @@
       "time": "07:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-16T14:59:51+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-22T17:34:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MCSK_17825_20261222_SPECIAL": {
       "movie": "Dune: Part Three - English",
@@ -558,7 +558,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T20:48:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_47945_20261222_CLASSIC": {
@@ -800,7 +800,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T21:18:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48102_20261222_CLASSIC": {
@@ -920,9 +920,9 @@
       "time": "07:30 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-18T12:49:12+05:30",
+      "alerted_at": "2026-12-22T17:34:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94618_20261222_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
@@ -965,7 +965,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T16:24:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94585_20261223_EXECUTIVE": {
@@ -1635,8 +1635,8 @@
       "time": "06:10 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-22T17:19:21+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-22T17:34:21+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
