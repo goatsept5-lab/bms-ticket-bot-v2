@@ -404,7 +404,7 @@
       "category": "CLASSIC",
       "price": 61.74,
       "alerted_at": "2026-12-22T13:30:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48063_20261222_CLASSIC": {
@@ -602,7 +602,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-22T13:40:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_47947_20261222_CLASSIC": {
@@ -1031,7 +1031,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T16:39:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94583_20261222_EXECUTIVE": {
@@ -1393,9 +1393,9 @@
       "time": "04:45 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "alerted_at": "2026-12-22T16:44:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16634_20261222_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
@@ -1615,6 +1615,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-22T13:35:41+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18113_20261222_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "05:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-22T16:44:21+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
