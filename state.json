@@ -1119,7 +1119,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-18T20:14:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94637_20261224_EXECUTIVE": {
@@ -1548,7 +1548,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-22T12:00:41+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94650_20261222_EXECUTIVE": {
@@ -1583,6 +1583,17 @@
       "alerted_at": "2026-12-22T12:00:41+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18096_20261222_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "01:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-22T12:10:41+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
