@@ -106,8 +106,8 @@
       "time": "07:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-22T17:34:21+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-22T18:59:21+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_17825_20261222_SPECIAL": {
@@ -1658,7 +1658,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-22T18:49:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
