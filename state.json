@@ -799,9 +799,9 @@
       "time": "07:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T21:18:31+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-22T17:39:22+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48102_20261222_CLASSIC": {
       "movie": "Arivu - Tamil",
@@ -964,8 +964,8 @@
       "time": "11:30 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-18T16:24:13+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-22T17:39:22+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94585_20261223_EXECUTIVE": {
@@ -987,7 +987,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-18T16:24:13+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94587_20261223_EXECUTIVE": {
@@ -1636,7 +1636,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-22T17:34:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
