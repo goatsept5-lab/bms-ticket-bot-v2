@@ -128,8 +128,8 @@
       "time": "10:20 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-22T20:44:21+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-22T21:14:21+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_17826_20261222_SPECIAL": {
@@ -1416,7 +1416,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-22T20:59:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_16637_20261223_NORMAL": {
