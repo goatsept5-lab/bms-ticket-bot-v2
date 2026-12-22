@@ -1638,6 +1638,17 @@
       "alerted_at": "2026-12-22T17:34:21+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_18098_20261222_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261222",
+      "time": "07:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-22T18:39:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
