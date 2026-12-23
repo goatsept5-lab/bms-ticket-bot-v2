@@ -118,7 +118,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:45:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48057_20261223_CLASSIC": {
@@ -315,9 +315,9 @@
       "time": "01:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-17T21:18:31+05:30",
+      "alerted_at": "2026-12-23T11:00:16+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48104_20261223_CLASSIC": {
       "movie": "Arivu - Tamil",
