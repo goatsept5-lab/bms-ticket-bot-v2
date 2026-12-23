@@ -3101,6 +3101,39 @@
       "alerted_at": "2026-12-23T15:00:32+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18101_20261223_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "04:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-23T15:20:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_94682_20261224_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "09:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T15:20:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94697_20261225_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "09:15 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T15:20:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
