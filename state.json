@@ -150,9 +150,9 @@
       "time": "03:30 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T20:48:31+05:30",
+      "alerted_at": "2026-12-23T13:35:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48068_20261223_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -239,7 +239,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:10:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48084_20261223_CLASSIC": {
@@ -1394,6 +1394,171 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:25:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48199_20261225_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "09:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48194_20261225_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "10:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48200_20261225_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "11:55 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48195_20261225_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "01:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48201_20261225_CLASSIC": {
+      "movie": "King (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "02:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48196_20261225_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "04:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48202_20261225_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "07:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48197_20261225_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "07:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48203_20261225_CLASSIC": {
+      "movie": "King (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "10:05 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48198_20261225_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "10:45 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48272_20261226_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "11:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48273_20261226_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "02:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48274_20261226_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "05:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48275_20261226_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "08:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48276_20261226_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "11:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:35:33+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
