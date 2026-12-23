@@ -945,6 +945,105 @@
       "alerted_at": "2026-12-23T09:20:16+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18154_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "11:15 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18251_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "12:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18247_20261223_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "12:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18100_20261223_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "01:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18155_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "01:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18116_20261223_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "02:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18220_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "03:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18156_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "04:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18250_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "05:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T09:30:17+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
