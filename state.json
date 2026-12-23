@@ -425,9 +425,9 @@
       "time": "02:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-18T16:24:13+05:30",
+      "alerted_at": "2026-12-23T12:45:33+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94586_20261223_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
