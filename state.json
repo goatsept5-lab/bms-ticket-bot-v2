@@ -194,9 +194,9 @@
       "time": "10:10 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T20:48:31+05:30",
+      "alerted_at": "2026-12-23T20:12:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48070_20261223_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -371,7 +371,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T19:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48047_20261223_CLASSIC": {
@@ -1097,7 +1097,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-23T12:10:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18232_20261224_NORMAL": {
@@ -1800,8 +1800,8 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:00:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T20:12:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94685_20261224_EXECUTIVE": {
@@ -3484,6 +3484,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T19:22:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18158_20261223_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "10:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T20:12:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
