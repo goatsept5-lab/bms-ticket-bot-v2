@@ -294,7 +294,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-17T20:58:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48103_20261223_CLASSIC": {
@@ -3253,7 +3253,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T18:57:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18191_20261224_NORMAL": {
@@ -3308,7 +3308,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-23T18:57:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48285_20261224_CLASSIC": {
@@ -3330,7 +3330,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-23T18:57:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18276_20261225_NORMAL": {
@@ -3407,6 +3407,39 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-23T18:57:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18177_20261225_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "02:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T19:07:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18178_20261225_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "06:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T19:07:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18184_20261226_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "10:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T19:07:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
