@@ -1030,8 +1030,8 @@
       "time": "04:45 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:50:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T16:30:32+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_18250_20261223_NORMAL": {
@@ -2461,7 +2461,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T15:40:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94719_20261225_EXECUTIVE": {
@@ -3110,7 +3110,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-23T15:20:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94682_20261224_EXECUTIVE": {
@@ -3187,6 +3187,28 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T16:10:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94805_20261224_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T16:30:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94806_20261224_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "03:25 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T16:30:32+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
