@@ -74,7 +74,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T22:08:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94557_20261223_EXECUTIVE": {
@@ -3494,9 +3494,9 @@
       "time": "10:45 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-23T20:12:59+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-23T22:43:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MCSK_17838_20261223_SPECIAL": {
       "movie": "Love Bite - Tamil",
@@ -3505,8 +3505,8 @@
       "time": "10:20 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-23T22:18:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T22:43:00+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
