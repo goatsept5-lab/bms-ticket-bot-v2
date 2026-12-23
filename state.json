@@ -3134,6 +3134,17 @@
       "alerted_at": "2026-12-23T15:20:32+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94664_20261224_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "09:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T15:25:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
