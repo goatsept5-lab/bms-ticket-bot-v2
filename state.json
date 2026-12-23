@@ -73,8 +73,8 @@
       "time": "09:55 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-17T11:29:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T22:08:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94557_20261223_EXECUTIVE": {
@@ -448,7 +448,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T20:43:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48107_20261224_CLASSIC": {
