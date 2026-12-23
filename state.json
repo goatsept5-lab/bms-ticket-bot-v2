@@ -799,9 +799,9 @@
       "time": "11:15 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-20T08:57:00+05:30",
+      "alerted_at": "2026-12-23T21:17:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_16636_20261223_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
@@ -1734,8 +1734,8 @@
       "time": "03:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:50:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T21:17:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94667_20261224_EXECUTIVE": {
