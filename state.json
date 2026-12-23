@@ -403,9 +403,9 @@
       "time": "11:10 PM",
       "category": "EXECUTIVE",
       "price": 61.74,
-      "alerted_at": "2026-12-18T12:49:12+05:30",
+      "alerted_at": "2026-12-23T21:13:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94584_20261223_EXECUTIVE": {
       "movie": "Mr Bhaarath - Tamil",
@@ -1217,8 +1217,8 @@
       "time": "03:10 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T21:13:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48154_20261224_CLASSIC": {
@@ -1735,7 +1735,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:50:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94667_20261224_EXECUTIVE": {
@@ -2483,7 +2483,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:50:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94720_20261225_EXECUTIVE": {
