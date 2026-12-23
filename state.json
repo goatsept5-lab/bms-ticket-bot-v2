@@ -986,9 +986,9 @@
       "time": "01:00 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-23T12:10:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_18155_20261223_NORMAL": {
       "movie": "Love Bite - Tamil",
@@ -1043,6 +1043,61 @@
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "CBMC_18170_20261224_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "10:15 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T12:10:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18171_20261224_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "02:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T12:10:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18192_20261224_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "06:00 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T12:10:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18234_20261224_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "07:45 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-23T12:10:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18193_20261224_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "09:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T12:10:33+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
