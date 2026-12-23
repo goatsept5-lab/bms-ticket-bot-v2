@@ -1715,6 +1715,61 @@
       "alerted_at": "2026-12-23T13:45:33+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94665_20261224_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:50:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94666_20261224_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:50:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94667_20261224_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:50:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94676_20261224_EXECUTIVE": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "07:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T13:50:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94668_20261224_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "09:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T13:50:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
