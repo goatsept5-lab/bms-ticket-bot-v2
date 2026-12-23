@@ -954,7 +954,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18251_20261223_NORMAL": {
@@ -965,7 +965,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18247_20261223_NORMAL": {
@@ -976,7 +976,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18100_20261223_NORMAL": {
@@ -987,7 +987,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18155_20261223_NORMAL": {
@@ -998,7 +998,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18116_20261223_NORMAL": {
@@ -1009,7 +1009,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18220_20261223_NORMAL": {
@@ -1020,7 +1020,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18156_20261223_NORMAL": {
@@ -1031,7 +1031,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18250_20261223_NORMAL": {
@@ -1042,7 +1042,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T09:30:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
