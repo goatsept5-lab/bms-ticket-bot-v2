@@ -337,9 +337,9 @@
       "time": "04:10 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T21:18:31+05:30",
+      "alerted_at": "2026-12-23T14:10:32+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48105_20261223_CLASSIC": {
       "movie": "Deluxe - Tamil",
@@ -1955,6 +1955,50 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:00:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17837_20261223_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261223",
+      "time": "07:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T14:10:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94660_20261224_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "12:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T14:10:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94661_20261224_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "04:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T14:10:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94691_20261224_EXECUTIVE": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261224",
+      "time": "11:15 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T14:10:32+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
