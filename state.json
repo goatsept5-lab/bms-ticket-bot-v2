@@ -381,9 +381,9 @@
       "time": "10:40 PM",
       "category": "CLASSIC",
       "price": 61.74,
-      "alerted_at": "2026-12-17T21:18:31+05:30",
+      "alerted_at": "2026-12-23T20:43:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94619_20261223_EXECUTIVE": {
       "movie": "Avengers: Doomsday - English",
@@ -447,8 +447,8 @@
       "time": "09:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T19:22:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T20:43:00+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48107_20261224_CLASSIC": {
@@ -1284,7 +1284,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:25:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48156_20261224_CLASSIC": {
