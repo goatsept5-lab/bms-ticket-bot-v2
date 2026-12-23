@@ -304,9 +304,9 @@
       "time": "12:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T09:55:17+05:30",
+      "alerted_at": "2026-12-23T10:20:16+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48044_20261223_CLASSIC": {
       "movie": "Makkal Kaavalan - Tamil",
