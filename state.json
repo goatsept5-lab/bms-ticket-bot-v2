@@ -1988,7 +1988,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T14:10:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94691_20261224_EXECUTIVE": {
@@ -1999,6 +1999,61 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T14:10:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94722_20261225_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "09:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T14:25:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94723_20261225_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T14:25:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94724_20261225_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "03:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-23T14:25:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94725_20261225_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "07:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T14:25:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94726_20261225_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-23T14:25:33+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
