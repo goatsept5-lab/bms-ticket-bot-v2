@@ -1965,8 +1965,8 @@
       "time": "07:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-23T17:00:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-23T17:20:32+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94660_20261224_EXECUTIVE": {
@@ -2659,7 +2659,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94771_20261226_EXECUTIVE": {
@@ -3211,6 +3211,17 @@
       "alerted_at": "2026-12-23T16:30:32+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18161_20261223_NORMAL": {
+      "movie": "Ramayana (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261223",
+      "time": "06:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-23T17:20:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
