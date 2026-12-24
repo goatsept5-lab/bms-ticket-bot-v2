@@ -3044,7 +3044,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-24T14:27:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18273_20261225_NORMAL": {
@@ -3242,7 +3242,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-24T19:10:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48291_20261225_CLASSIC": {
@@ -3396,6 +3396,28 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94808_20261225_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "06:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T21:20:25+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94809_20261225_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261225",
+      "time": "06:05 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T21:20:25+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
