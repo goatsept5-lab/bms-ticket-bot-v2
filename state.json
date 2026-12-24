@@ -624,7 +624,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T16:27:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48160_20261224_CLASSIC": {
@@ -1371,8 +1371,8 @@
       "time": "11:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T14:10:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T19:10:26+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94722_20261225_EXECUTIVE": {
@@ -3231,6 +3231,50 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48290_20261225_CLASSIC": {
+      "movie": "Avira - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "08:45 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T19:10:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48291_20261225_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "11:45 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:10:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48292_20261225_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "06:10 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:10:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48293_20261225_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "09:35 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:10:26+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
