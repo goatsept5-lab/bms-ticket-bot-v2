@@ -3420,6 +3420,39 @@
       "alerted_at": "2026-12-24T21:20:25+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17872_20261224_SPECIAL": {
+      "movie": "King - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261224",
+      "time": "10:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T22:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_48135_20261224_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261224",
+      "time": "10:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T22:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18235_20261224_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "11:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-24T22:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
