@@ -2879,7 +2879,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-24T12:42:16+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49474_20261224_PEARL": {
@@ -2891,6 +2891,17 @@
       "price": 54.0,
       "alerted_at": "2026-12-24T13:07:15+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18265_20261224_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "02:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T13:37:15+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
