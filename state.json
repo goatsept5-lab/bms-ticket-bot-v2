@@ -459,7 +459,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-23T12:10:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18234_20261224_NORMAL": {
@@ -2570,9 +2570,9 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-24T08:37:01+05:30",
+      "alerted_at": "2026-12-24T13:27:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18191_20261224_NORMAL": {
       "movie": "King (Tamil) - Tamil",
@@ -2868,7 +2868,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-24T13:17:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49551_20261224_PEARL": {
@@ -2890,7 +2890,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-24T13:07:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
