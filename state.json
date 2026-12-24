@@ -2912,7 +2912,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T13:52:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18257_20261224_NORMAL": {
