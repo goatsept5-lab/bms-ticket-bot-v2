@@ -1151,9 +1151,9 @@
       "time": "09:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-24T15:27:15+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94683_20261224_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
@@ -1207,7 +1207,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-24T20:20:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94681_20261224_EXECUTIVE": {
@@ -1372,7 +1372,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-24T19:50:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94722_20261225_EXECUTIVE": {
@@ -1470,8 +1470,8 @@
       "time": "03:50 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T14:40:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94705_20261225_EXECUTIVE": {
@@ -2549,7 +2549,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T16:10:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94805_20261224_EXECUTIVE": {
@@ -3341,6 +3341,61 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T20:25:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48307_20261225_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "08:20 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48302_20261225_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261225",
+      "time": "08:25 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48306_20261226_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "08:20 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48305_20261227_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "08:20 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48304_20261227_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "08:25 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T20:50:26+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
