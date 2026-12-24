@@ -41,7 +41,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T22:50:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94634_20261224_EXECUTIVE": {
