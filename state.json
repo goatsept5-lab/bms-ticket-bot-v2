@@ -3098,9 +3098,9 @@
       "time": "07:00 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-24T16:17:15+05:30",
+      "alerted_at": "2026-12-24T17:02:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
