@@ -855,7 +855,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:35:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48197_20261225_CLASSIC": {
@@ -1394,7 +1394,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:25:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94724_20261225_EXECUTIVE": {
@@ -2043,7 +2043,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94731_20261226_EXECUTIVE": {
@@ -3320,6 +3320,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-24T19:35:26+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "PVHR_48300_20261227_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "06:10 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T20:10:25+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
