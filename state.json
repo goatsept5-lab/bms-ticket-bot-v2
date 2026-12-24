@@ -2548,9 +2548,9 @@
       "time": "11:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-24T21:00:25+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-24T22:20:25+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94805_20261224_EXECUTIVE": {
       "movie": "Thagappan - Tamil",
