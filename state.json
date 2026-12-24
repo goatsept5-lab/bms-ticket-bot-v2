@@ -1251,7 +1251,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:00:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48169_20261225_CLASSIC": {
@@ -3429,7 +3429,7 @@
       "category": "SPECIAL",
       "price": 59.43,
       "alerted_at": "2026-12-24T22:10:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48135_20261224_CLASSIC": {
@@ -3473,6 +3473,28 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T23:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18343_20261225_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "06:05 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T23:30:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18335_20261225_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "08:30 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T23:30:26+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
