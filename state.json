@@ -1481,8 +1481,8 @@
       "time": "06:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:40:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T16:07:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94706_20261225_EXECUTIVE": {
@@ -1844,8 +1844,8 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:50:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T16:07:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94714_20261225_EXECUTIVE": {
@@ -3066,7 +3066,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T15:57:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17860_20261224_SPECIAL": {
@@ -3077,6 +3077,17 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T15:47:16+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_48133_20261224_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261224",
+      "time": "04:50 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T16:07:15+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
