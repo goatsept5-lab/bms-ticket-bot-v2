@@ -535,9 +535,9 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
+      "alerted_at": "2026-12-24T07:02:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48152_20261224_CLASSIC": {
       "movie": "Thagappan - Tamil",
@@ -2504,9 +2504,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:25:32+05:30",
+      "alerted_at": "2026-12-24T07:02:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94800_20261224_EXECUTIVE": {
       "movie": "King - Hindi",
