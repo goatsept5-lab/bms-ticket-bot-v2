@@ -106,8 +106,8 @@
       "time": "02:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-18T23:05:07+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94640_20261225_EXECUTIVE": {
@@ -1471,7 +1471,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T14:40:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94705_20261225_EXECUTIVE": {
@@ -2538,7 +2538,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:02:16+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94803_20261224_EXECUTIVE": {
@@ -2571,7 +2571,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-24T14:07:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18191_20261224_NORMAL": {
@@ -2900,8 +2900,8 @@
       "time": "02:15 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-24T14:02:16+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48287_20261224_CLASSIC": {
@@ -2934,7 +2934,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:17:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18297_20261224_NORMAL": {
@@ -2945,7 +2945,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:17:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18264_20261224_NORMAL": {
@@ -2956,7 +2956,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:17:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18294_20261224_NORMAL": {
@@ -2967,6 +2967,94 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:17:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18263_20261224_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "08:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18301_20261224_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "09:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18300_20261224_NORMAL": {
+      "movie": "Dada - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "10:15 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18303_20261224_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "10:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49473_20261224_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261224",
+      "time": "04:05 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18176_20261225_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "10:15 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18328_20261225_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "06:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18273_20261225_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-24T14:27:15+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
