@@ -2570,8 +2570,8 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-24T13:27:15+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T14:07:15+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_18191_20261224_NORMAL": {
