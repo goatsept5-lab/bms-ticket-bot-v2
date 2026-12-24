@@ -2856,8 +2856,8 @@
       "time": "12:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-24T11:27:02+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T11:52:01+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
