@@ -612,9 +612,9 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
+      "alerted_at": "2026-12-24T14:17:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48142_20261224_CLASSIC": {
       "movie": "Athimanoharam - Malayalam",
@@ -2901,7 +2901,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:02:16+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48287_20261224_CLASSIC": {
@@ -2914,6 +2914,61 @@
       "alerted_at": "2026-12-24T13:52:15+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18257_20261224_NORMAL": {
+      "movie": "Arivu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "03:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:17:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18291_20261224_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "03:25 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:17:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18297_20261224_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "04:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:17:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18264_20261224_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "05:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:17:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18294_20261224_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "06:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T14:17:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
