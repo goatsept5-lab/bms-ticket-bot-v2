@@ -1119,7 +1119,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-24T09:17:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94667_20261224_EXECUTIVE": {
@@ -2857,7 +2857,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T11:27:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
