@@ -502,9 +502,9 @@
       "time": "04:30 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-23T12:20:32+05:30",
+      "alerted_at": "2026-12-24T14:32:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18173_20261224_NORMAL": {
       "movie": "King - Hindi",
@@ -2901,7 +2901,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T14:27:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48287_20261224_CLASSIC": {
