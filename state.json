@@ -2450,7 +2450,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T00:10:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49478_20261225_PEARL": {
@@ -2593,6 +2593,17 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T00:40:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48234_20261226_CLASSIC": {
+      "movie": "Avira - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T02:52:48+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
