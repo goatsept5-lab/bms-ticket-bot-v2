@@ -535,8 +535,8 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-24T07:02:02+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T08:37:01+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48152_20261224_CLASSIC": {
@@ -580,7 +580,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:25:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48159_20261224_CLASSIC": {
@@ -2570,8 +2570,8 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T16:30:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T08:37:01+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18191_20261224_NORMAL": {
@@ -2703,7 +2703,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-23T18:57:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18182_20261226_NORMAL": {
@@ -2813,7 +2813,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T08:27:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18269_20261224_NORMAL": {
@@ -2837,6 +2837,17 @@
       "alerted_at": "2026-12-24T08:27:01+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18298_20261224_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "09:35 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T08:37:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
