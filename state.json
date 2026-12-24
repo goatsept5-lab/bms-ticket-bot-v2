@@ -62,9 +62,9 @@
       "time": "02:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-24T11:57:02+05:30",
+      "alerted_at": "2026-12-24T12:37:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94636_20261224_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -2537,8 +2537,8 @@
       "time": "11:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T23:37:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T12:37:02+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94803_20261224_EXECUTIVE": {
