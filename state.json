@@ -2868,7 +2868,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-24T12:27:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49551_20261224_PEARL": {
