@@ -1558,8 +1558,8 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T00:10:25+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94781_20261226_EXECUTIVE": {
@@ -2428,6 +2428,61 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-24T23:30:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49476_20261225_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261225",
+      "time": "10:20 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-25T00:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49477_20261225_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261225",
+      "time": "01:10 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-25T00:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49478_20261225_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261225",
+      "time": "04:05 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-25T00:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49479_20261225_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261225",
+      "time": "07:00 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-25T00:10:25+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49480_20261225_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261225",
+      "time": "10:00 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-25T00:10:25+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
