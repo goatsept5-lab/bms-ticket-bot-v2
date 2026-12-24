@@ -1371,8 +1371,8 @@
       "time": "11:15 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-24T19:10:26+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T19:50:25+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94722_20261225_EXECUTIVE": {
@@ -1845,7 +1845,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-24T19:40:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94714_20261225_EXECUTIVE": {
@@ -3110,7 +3110,7 @@
       "category": "SPECIAL",
       "price": 59.43,
       "alerted_at": "2026-12-24T17:42:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18290_20261224_NORMAL": {
@@ -3165,7 +3165,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T19:05:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17880_20261225_SPECIAL": {
@@ -3286,7 +3286,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-24T19:25:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48298_20261227_CLASSIC": {
