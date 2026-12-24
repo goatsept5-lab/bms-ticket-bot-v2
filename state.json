@@ -536,7 +536,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-24T07:02:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48152_20261224_CLASSIC": {
@@ -1360,8 +1360,8 @@
       "time": "04:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T15:50:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T08:27:01+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94691_20261224_EXECUTIVE": {
@@ -2803,6 +2803,39 @@
       "price": 54.35,
       "alerted_at": "2026-12-23T23:07:59+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "CBMC_18268_20261224_NORMAL": {
+      "movie": "King (Tamil) - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "09:10 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T08:27:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18269_20261224_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "09:20 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T08:27:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17861_20261224_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261224",
+      "time": "07:15 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T08:27:01+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
