@@ -646,7 +646,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-24T18:17:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48143_20261224_CLASSIC": {
@@ -657,7 +657,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T15:42:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48161_20261224_CLASSIC": {
@@ -2615,7 +2615,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T16:22:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48288_20261224_CLASSIC": {
@@ -3011,7 +3011,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-24T17:47:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49473_20261224_PEARL": {
@@ -3121,8 +3121,118 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T18:17:15+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "MCSK_17871_20261224_SPECIAL": {
+      "movie": "King - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261224",
+      "time": "06:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18261_20261224_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261224",
+      "time": "07:25 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MCSK_17887_20261225_SPECIAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261225",
+      "time": "01:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17881_20261225_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261225",
+      "time": "01:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17880_20261225_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261225",
+      "time": "03:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17882_20261225_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261225",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48294_20261226_CLASSIC": {
+      "movie": "Avira - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "08:45 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48295_20261226_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "11:45 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48296_20261226_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "06:10 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48297_20261226_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "09:35 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
