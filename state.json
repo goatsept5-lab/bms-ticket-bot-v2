@@ -18,8 +18,8 @@
       "time": "02:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-24T14:27:15+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T04:12:48+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94640_20261225_EXECUTIVE": {
@@ -1614,7 +1614,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94752_20261226_EXECUTIVE": {
@@ -2405,9 +2405,9 @@
       "time": "06:05 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-24T21:20:25+05:30",
+      "alerted_at": "2026-12-25T04:12:48+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18343_20261225_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
