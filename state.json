@@ -667,8 +667,8 @@
       "time": "10:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-24T20:00:25+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48156_20261224_CLASSIC": {
@@ -2010,7 +2010,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94780_20261226_EXECUTIVE": {
@@ -3176,7 +3176,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T19:05:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17882_20261225_SPECIAL": {
@@ -3319,7 +3319,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-24T19:35:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
