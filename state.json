@@ -546,9 +546,9 @@
       "time": "10:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
+      "alerted_at": "2026-12-24T08:02:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48140_20261224_CLASSIC": {
       "movie": "Athimanoharam - Malayalam",
@@ -2592,9 +2592,9 @@
       "time": "10:00 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-23T18:57:59+05:30",
+      "alerted_at": "2026-12-24T08:02:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48283_20261224_CLASSIC": {
       "movie": "King - Hindi",
