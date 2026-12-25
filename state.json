@@ -436,9 +436,9 @@
       "time": "11:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T18:18:19+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-25T22:16:20+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48199_20261225_CLASSIC": {
       "movie": "Moonwalk - Tamil",
@@ -2109,7 +2109,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-23T19:17:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18188_20261227_NORMAL": {
@@ -2978,7 +2978,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T21:11:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17890_20261225_SPECIAL": {
@@ -3550,7 +3550,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T22:06:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245218_20261225_SECOND CLASS": {
