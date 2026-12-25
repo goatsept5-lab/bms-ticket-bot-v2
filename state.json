@@ -1415,9 +1415,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-25T08:28:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94749_20261226_EXECUTIVE": {
       "movie": "Athimanoharam - Malayalam",
@@ -1603,7 +1603,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94732_20261226_EXECUTIVE": {
@@ -2736,7 +2736,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T08:08:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18316_20261225_NORMAL": {
