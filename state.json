@@ -348,8 +348,8 @@
       "time": "11:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48177_20261225_CLASSIC": {
@@ -877,7 +877,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T07:18:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94723_20261225_EXECUTIVE": {
@@ -1383,7 +1383,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:50:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94711_20261225_EXECUTIVE": {
@@ -2427,8 +2427,8 @@
       "time": "08:30 AM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-25T06:32:48+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "ACON_49476_20261225_PEARL": {
@@ -2659,7 +2659,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-25T07:58:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18341_20261225_NORMAL": {
@@ -2703,7 +2703,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T07:58:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18322_20261225_NORMAL": {
@@ -2725,6 +2725,61 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T07:58:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18308_20261225_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "09:30 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18316_20261225_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "10:05 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18327_20261225_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "12:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18323_20261225_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "04:50 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18333_20261225_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "08:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T08:08:02+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
