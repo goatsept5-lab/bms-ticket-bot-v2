@@ -2507,6 +2507,193 @@
       "alerted_at": "2026-12-26T02:15:06+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "PVHR_48406_20261228_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261228",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48407_20261228_CLASSIC": {
+      "movie": "Dada - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261228",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48408_20261228_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261228",
+      "time": "06:25 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48409_20261228_CLASSIC": {
+      "movie": "Dada - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261228",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48395_20261229_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "09:45 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48410_20261229_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "11:30 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48426_20261229_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "12:10 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48438_20261229_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "12:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48439_20261229_CLASSIC": {
+      "movie": "King (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48411_20261229_CLASSIC": {
+      "movie": "Dada - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48427_20261229_CLASSIC": {
+      "movie": "Avira - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "03:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48412_20261229_CLASSIC": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "06:25 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48428_20261229_CLASSIC": {
+      "movie": "Reality - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "06:35 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48440_20261229_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "07:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48429_20261229_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48413_20261229_CLASSIC": {
+      "movie": "Dada - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48441_20261229_CLASSIC": {
+      "movie": "King (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "10:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
