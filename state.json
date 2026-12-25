@@ -436,8 +436,8 @@
       "time": "11:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T18:18:19+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48199_20261225_CLASSIC": {
@@ -833,7 +833,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T18:13:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48264_20261226_CLASSIC": {
@@ -1636,7 +1636,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T14:58:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94733_20261226_EXECUTIVE": {
@@ -3099,7 +3099,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-25T17:38:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_244864_20261225_SECOND CLASS": {
@@ -3121,7 +3121,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-25T17:38:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245072_20261225_SECOND CLASS": {
@@ -3154,7 +3154,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-25T17:38:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245192_20261225_SECOND CLASS": {
