@@ -502,8 +502,8 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:35:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T13:53:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48202_20261225_CLASSIC": {
@@ -1349,8 +1349,8 @@
       "time": "04:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T13:28:17+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T13:53:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94720_20261225_EXECUTIVE": {
@@ -2769,7 +2769,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-25T13:38:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18333_20261225_NORMAL": {
@@ -2912,6 +2912,17 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-25T10:28:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94816_20261226_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261226",
+      "time": "06:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T13:53:18+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
