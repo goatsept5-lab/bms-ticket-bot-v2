@@ -591,7 +591,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:35:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48276_20261226_CLASSIC": {
@@ -832,8 +832,8 @@
       "time": "12:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T16:38:18+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T17:48:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48264_20261226_CLASSIC": {
@@ -3244,6 +3244,17 @@
       "alerted_at": "2026-12-25T17:38:18+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18312_20261225_NORMAL": {
+      "movie": "Dada - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "06:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T17:48:18+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
