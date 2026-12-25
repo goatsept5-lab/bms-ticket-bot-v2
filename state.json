@@ -866,7 +866,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:00:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94722_20261225_EXECUTIVE": {
@@ -1558,8 +1558,8 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T00:10:25+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T20:36:20+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94781_20261226_EXECUTIVE": {
@@ -3530,6 +3530,17 @@
       "alerted_at": "2026-12-25T19:21:19+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "ACON_49509_20261225_PEARL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261225",
+      "time": "08:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-25T20:36:20+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
