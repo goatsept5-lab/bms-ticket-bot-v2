@@ -1339,7 +1339,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T10:43:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94714_20261225_EXECUTIVE": {
@@ -2527,7 +2527,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T00:35:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49482_20261226_PEARL": {
@@ -2780,7 +2780,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T09:48:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18342_20261225_NORMAL": {
@@ -2856,8 +2856,8 @@
       "time": "10:50 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-25T10:23:02+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T10:53:02+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18278_20261226_NORMAL": {
