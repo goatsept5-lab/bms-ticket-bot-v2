@@ -2779,8 +2779,8 @@
       "time": "08:05 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-25T08:08:02+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T08:58:03+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18342_20261225_NORMAL": {
@@ -2793,6 +2793,17 @@
       "alerted_at": "2026-12-25T08:18:02+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18329_20261225_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "07:20 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T08:58:03+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
