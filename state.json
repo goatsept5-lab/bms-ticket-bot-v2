@@ -1867,7 +1867,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T19:36:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94747_20261227_EXECUTIVE": {
@@ -2285,7 +2285,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-25T19:36:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48298_20261227_CLASSIC": {
@@ -3825,6 +3825,28 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T22:11:20+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18274_20261225_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-25T22:21:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18320_20261225_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T22:21:21+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
