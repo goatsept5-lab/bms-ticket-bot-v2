@@ -393,7 +393,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T16:38:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48179_20261225_CLASSIC": {
@@ -844,7 +844,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:00:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48265_20261226_CLASSIC": {
@@ -2802,7 +2802,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-25T08:58:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49559_20261225_PEARL": {
@@ -2988,9 +2988,9 @@
       "time": "06:45 PM",
       "category": "SPECIAL",
       "price": 59.43,
-      "alerted_at": "2026-12-25T15:48:19+05:30",
+      "alerted_at": "2026-12-25T16:48:18+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49514_20261225_PEARL": {
       "movie": "Irandu Vaanam - Tamil",
