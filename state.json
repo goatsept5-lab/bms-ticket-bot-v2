@@ -767,7 +767,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T06:17:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48168_20261225_CLASSIC": {
@@ -2427,9 +2427,9 @@
       "time": "08:30 AM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-24T23:30:26+05:30",
+      "alerted_at": "2026-12-25T06:32:48+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49476_20261225_PEARL": {
       "movie": "Love Bite - Tamil",
@@ -2615,7 +2615,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-25T05:22:49+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18319_20261225_NORMAL": {
