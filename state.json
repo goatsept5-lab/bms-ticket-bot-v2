@@ -74,7 +74,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-25T16:33:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48114_20261225_CLASSIC": {
@@ -3418,6 +3418,116 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T19:06:20+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48346_20261229_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "10:05 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48347_20261229_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "01:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48348_20261229_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "04:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48349_20261229_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "07:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48350_20261229_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "10:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48351_20261230_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261230",
+      "time": "10:05 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48352_20261230_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261230",
+      "time": "01:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48353_20261230_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261230",
+      "time": "04:15 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48354_20261230_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261230",
+      "time": "07:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48355_20261230_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261230",
+      "time": "10:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T19:21:19+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
