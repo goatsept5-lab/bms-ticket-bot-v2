@@ -2496,6 +2496,17 @@
       "alerted_at": "2026-12-26T01:40:06+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18349_20261226_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "07:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T02:15:06+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
