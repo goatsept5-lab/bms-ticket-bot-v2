@@ -1537,7 +1537,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T10:18:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94731_20261226_EXECUTIVE": {
@@ -2879,6 +2879,39 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T10:23:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18181_20261226_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "10:15 AM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T10:28:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18375_20261226_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "12:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T10:28:02+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18279_20261226_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-25T10:28:02+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
