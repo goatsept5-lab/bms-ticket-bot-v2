@@ -3176,7 +3176,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-25T19:26:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245083_20261225_SECOND CLASS": {
@@ -3231,7 +3231,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-25T17:38:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18307_20261225_NORMAL": {
@@ -3297,7 +3297,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T18:56:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17901_20261226_SPECIAL": {
