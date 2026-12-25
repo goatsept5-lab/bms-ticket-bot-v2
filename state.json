@@ -3230,8 +3230,8 @@
       "time": "11:59 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-25T17:38:18+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T19:56:20+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18307_20261225_NORMAL": {
