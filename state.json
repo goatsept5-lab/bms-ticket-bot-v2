@@ -491,9 +491,9 @@
       "time": "02:50 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T11:28:02+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-25T13:28:17+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48196_20261225_CLASSIC": {
       "movie": "Thagappan - Tamil",
@@ -547,7 +547,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:35:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48272_20261226_CLASSIC": {
@@ -964,8 +964,8 @@
       "time": "03:50 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-25T12:53:17+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T13:28:17+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94705_20261225_EXECUTIVE": {
@@ -1349,8 +1349,8 @@
       "time": "04:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:50:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T13:28:17+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94720_20261225_EXECUTIVE": {
@@ -2076,7 +2076,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-25T12:58:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18184_20261226_NORMAL": {
@@ -2769,7 +2769,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-25T13:18:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18333_20261225_NORMAL": {
