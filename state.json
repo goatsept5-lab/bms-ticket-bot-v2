@@ -183,8 +183,8 @@
       "time": "10:20 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-20T00:16:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T16:38:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94647_20261227_EXECUTIVE": {
@@ -392,9 +392,9 @@
       "time": "05:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T13:43:18+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-25T16:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48179_20261225_CLASSIC": {
       "movie": "Athimanoharam - Malayalam",
@@ -832,8 +832,8 @@
       "time": "12:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:00:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T16:38:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48264_20261226_CLASSIC": {
@@ -1723,8 +1723,8 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T16:38:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94784_20261227_EXECUTIVE": {
@@ -2516,7 +2516,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T00:25:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49481_20261226_PEARL": {
@@ -3011,6 +3011,17 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T16:28:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17886_20261225_SPECIAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261225",
+      "time": "04:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T16:38:18+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
