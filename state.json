@@ -381,9 +381,9 @@
       "time": "03:10 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-23T13:25:32+05:30",
+      "alerted_at": "2026-12-25T13:13:17+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48164_20261225_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -1008,9 +1008,9 @@
       "time": "03:10 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:40:32+05:30",
+      "alerted_at": "2026-12-25T13:13:17+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48267_20261227_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
