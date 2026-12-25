@@ -3549,8 +3549,8 @@
       "time": "10:40 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-25T20:46:20+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T22:06:20+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245218_20261225_SECOND CLASS": {
@@ -3571,8 +3571,8 @@
       "time": "10:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-25T21:16:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T22:06:20+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48379_20261229_CLASSIC": {
