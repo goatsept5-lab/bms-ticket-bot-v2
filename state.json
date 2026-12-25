@@ -1866,8 +1866,8 @@
       "time": "06:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T17:13:18+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T19:36:20+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94747_20261227_EXECUTIVE": {
@@ -2284,9 +2284,9 @@
       "time": "09:35 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-24T19:10:26+05:30",
+      "alerted_at": "2026-12-25T19:36:20+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48298_20261227_CLASSIC": {
       "movie": "Avira - Tamil",
@@ -2318,7 +2318,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-24T20:10:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48301_20261227_CLASSIC": {
@@ -2977,8 +2977,8 @@
       "time": "06:15 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T15:28:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T19:36:20+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17890_20261225_SPECIAL": {
@@ -3319,7 +3319,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T18:56:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17902_20261226_SPECIAL": {
