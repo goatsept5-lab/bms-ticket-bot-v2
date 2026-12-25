@@ -492,7 +492,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T14:13:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48196_20261225_CLASSIC": {
@@ -502,9 +502,9 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T13:53:18+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-25T14:23:17+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48202_20261225_CLASSIC": {
       "movie": "Moonwalk - Tamil",
@@ -547,7 +547,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T13:43:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48272_20261226_CLASSIC": {
