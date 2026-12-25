@@ -3164,9 +3164,9 @@
       "time": "10:30 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "alerted_at": "2026-12-25T20:31:20+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_244865_20261225_SECOND CLASS": {
       "movie": "Love Bite - Tamil",
