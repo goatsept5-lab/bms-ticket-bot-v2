@@ -382,7 +382,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-25T13:13:17+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48164_20261225_CLASSIC": {
@@ -491,8 +491,8 @@
       "time": "02:50 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T13:43:18+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T14:13:17+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48196_20261225_CLASSIC": {
@@ -503,7 +503,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T13:53:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48202_20261225_CLASSIC": {
@@ -1338,9 +1338,9 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T10:43:03+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-25T14:13:17+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94714_20261225_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2505,7 +2505,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T00:25:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49490_20261227_PEARL": {
@@ -2924,6 +2924,17 @@
       "price": 54.35,
       "alerted_at": "2026-12-25T13:53:18+05:30",
       "sold_out": true,
+      "soon_alerted": false
+    },
+    "PVHR_48321_20261226_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "06:50 AM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T14:13:17+05:30",
+      "sold_out": false,
       "soon_alerted": false
     }
   },
