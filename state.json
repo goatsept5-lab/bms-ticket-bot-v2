@@ -2097,8 +2097,8 @@
       "time": "10:15 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-23T19:17:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-25T15:48:19+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18187_20261227_NORMAL": {
@@ -2593,7 +2593,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-25T00:40:26+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48234_20261226_CLASSIC": {
@@ -2978,6 +2978,17 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T15:28:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17890_20261225_SPECIAL": {
+      "movie": "King - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261225",
+      "time": "06:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-25T15:48:19+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
