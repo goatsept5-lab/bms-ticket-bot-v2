@@ -2320,6 +2320,39 @@
       "alerted_at": "2026-12-25T22:56:21+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "MCSK_17898_20261226_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261226",
+      "time": "10:30 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T01:20:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17904_20261226_SPECIAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261226",
+      "time": "01:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T01:20:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17907_20261226_SPECIAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261226",
+      "time": "10:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T01:20:05+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
