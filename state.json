@@ -1371,9 +1371,9 @@
       "time": "07:35 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T14:50:32+05:30",
+      "alerted_at": "2026-12-25T17:38:18+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94721_20261225_EXECUTIVE": {
       "movie": "Thagappan - Tamil",
@@ -3033,7 +3033,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T17:18:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94811_20261226_EXECUTIVE": {
@@ -3077,6 +3077,171 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-25T17:23:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244805_20261225_SECOND CLASS": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "06:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245154_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "07:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244864_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "08:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245082_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "08:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245072_20261225_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "08:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245193_20261225_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "08:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244806_20261225_SECOND CLASS": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "09:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245192_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "10:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244865_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "11:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245083_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245048_20261225_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245217_20261225_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "11:55 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245162_20261225_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245194_20261225_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261225",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18307_20261225_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261225",
+      "time": "11:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T17:38:18+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
