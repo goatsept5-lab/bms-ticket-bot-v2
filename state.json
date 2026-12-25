@@ -2947,6 +2947,39 @@
       "alerted_at": "2026-12-25T14:33:18+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "PVHR_48324_20261226_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "06:50 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T15:28:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48323_20261226_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "06:55 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T15:28:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94817_20261227_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261227",
+      "time": "06:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-25T15:28:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
