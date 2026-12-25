@@ -1712,9 +1712,9 @@
       "time": "06:50 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-25T14:13:17+05:30",
+      "alerted_at": "2026-12-26T04:50:05+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48322_20261226_CLASSIC": {
       "movie": "Love Bite - Tamil",
