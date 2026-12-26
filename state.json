@@ -524,8 +524,8 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T08:50:21+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T12:50:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48209_20261227_CLASSIC": {
@@ -3000,7 +3000,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:40:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18280_20261226_NORMAL": {
@@ -3440,7 +3440,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94886_20261228_EXECUTIVE": {
