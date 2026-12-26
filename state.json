@@ -29,9 +29,9 @@
       "time": "06:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-19T00:15:07+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T18:34:30+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94645_20261226_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -986,9 +986,9 @@
       "time": "07:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T04:42:48+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T18:34:30+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94752_20261226_EXECUTIVE": {
       "movie": "Athimanoharam - Malayalam",
@@ -1361,7 +1361,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T16:15:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18184_20261226_NORMAL": {
