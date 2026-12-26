@@ -3076,9 +3076,9 @@
       "time": "08:00 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-26T11:10:21+05:30",
+      "alerted_at": "2026-12-26T18:00:39+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18543_20261226_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3847,7 +3847,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T15:10:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48341_20261228_CLASSIC": {
@@ -4100,7 +4100,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T16:55:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18378_20261226_NORMAL": {
