@@ -2329,7 +2329,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T08:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17904_20261226_SPECIAL": {
@@ -2912,7 +2912,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T10:10:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49562_20261226_PEARL": {
