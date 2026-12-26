@@ -1845,7 +1845,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-25T20:16:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17906_20261226_SPECIAL": {
@@ -2747,7 +2747,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T09:10:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245223_20261226_SECOND CLASS": {
@@ -2779,9 +2779,9 @@
       "time": "12:20 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "alerted_at": "2026-12-26T10:20:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245073_20261226_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
