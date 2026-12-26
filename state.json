@@ -425,8 +425,8 @@
       "time": "07:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:45:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T14:35:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48247_20261226_CLASSIC": {
@@ -909,9 +909,9 @@
       "time": "03:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T06:35:06+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T14:35:38+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94731_20261226_EXECUTIVE": {
       "movie": "Eetha - Hindi",
@@ -1030,8 +1030,8 @@
       "time": "10:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T14:35:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94743_20261226_EXECUTIVE": {
@@ -1317,7 +1317,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94768_20261227_EXECUTIVE": {
@@ -2868,7 +2868,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245213_20261226_SECOND CLASS": {
