@@ -2791,7 +2791,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245207_20261226_SECOND CLASS": {
@@ -2901,7 +2901,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18369_20261226_NORMAL": {
@@ -3043,8 +3043,8 @@
       "time": "08:05 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-26T11:00:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18347_20261226_NORMAL": {
@@ -3187,6 +3187,160 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-26T11:20:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94853_20261228_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94841_20261228_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "12:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94854_20261228_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94842_20261228_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94855_20261228_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94856_20261228_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "09:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94844_20261228_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94859_20261229_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94847_20261229_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "12:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94860_20261229_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94848_20261229_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "03:50 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94861_20261229_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94862_20261229_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "09:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94850_20261229_EXECUTIVE": {
+      "movie": "Dada - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T11:35:21+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
