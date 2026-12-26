@@ -271,9 +271,9 @@
       "time": "02:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T10:10:21+05:30",
+      "alerted_at": "2026-12-26T12:00:22+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48274_20261226_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -2978,7 +2978,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:40:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18376_20261226_NORMAL": {
@@ -3088,7 +3088,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:10:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18361_20261226_NORMAL": {
@@ -3341,6 +3341,281 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-26T11:35:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94893_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "06:05 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94883_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "09:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94894_20261228_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "09:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94895_20261228_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94884_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94874_20261228_EXECUTIVE": {
+      "movie": "Reality - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "12:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94896_20261228_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "03:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94885_20261228_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94875_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "04:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94886_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94897_20261228_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "07:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94876_20261228_EXECUTIVE": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "07:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94898_20261228_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94887_20261228_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94877_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "11:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94888_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "09:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94889_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94879_20261229_EXECUTIVE": {
+      "movie": "Reality - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "12:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94890_20261229_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "03:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94880_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "04:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94891_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "07:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94881_20261229_EXECUTIVE": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "07:35 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94892_20261229_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94872_20261229_EXECUTIVE": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "11:00 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94882_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "11:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:00:22+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
