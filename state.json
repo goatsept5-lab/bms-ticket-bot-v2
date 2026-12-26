@@ -1063,9 +1063,9 @@
       "time": "11:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-24T15:57:15+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T22:39:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94754_20261227_EXECUTIVE": {
       "movie": "Athimanoharam - Malayalam",
@@ -1459,8 +1459,8 @@
       "time": "11:45 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-26T10:05:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T22:39:33+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48300_20261227_CLASSIC": {
@@ -4573,7 +4573,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T21:29:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18464_20261227_NORMAL": {
@@ -4628,7 +4628,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T21:34:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18384_20261227_NORMAL": {
@@ -4661,6 +4661,28 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-26T22:24:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245232_20261226_SECOND CLASS": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T22:39:33+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245224_20261226_SECOND CLASS": {
+      "movie": "Reality - Telugu",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 59.44,
+      "alerted_at": "2026-12-26T22:39:33+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
