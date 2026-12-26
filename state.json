@@ -3255,6 +3255,17 @@
       "alerted_at": "2026-12-27T03:14:48+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94941_20261228_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "09:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-27T03:39:48+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
