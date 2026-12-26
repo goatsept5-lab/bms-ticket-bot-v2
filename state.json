@@ -41,7 +41,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-19T00:15:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48115_20261226_CLASSIC": {
@@ -1217,8 +1217,8 @@
       "time": "03:50 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-26T15:00:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T16:55:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94756_20261227_EXECUTIVE": {
@@ -3032,9 +3032,9 @@
       "time": "06:55 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-26T11:00:22+05:30",
+      "alerted_at": "2026-12-26T16:55:38+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18372_20261226_NORMAL": {
       "movie": "Love Bite - Tamil",
@@ -3758,8 +3758,8 @@
       "time": "10:40 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-26T16:40:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T16:55:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17919_20261227_SPECIAL": {
@@ -4078,6 +4078,28 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T16:25:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18356_20261226_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "09:45 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T16:55:38+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18367_20261226_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T16:55:38+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
