@@ -271,8 +271,8 @@
       "time": "02:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:35:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T10:10:21+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48274_20261226_CLASSIC": {
@@ -1679,9 +1679,9 @@
       "time": "12:10 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-25T10:28:02+05:30",
+      "alerted_at": "2026-12-26T10:10:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18279_20261226_NORMAL": {
       "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
@@ -2758,7 +2758,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245203_20261226_SECOND CLASS": {
@@ -2813,7 +2813,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245074_20261226_SECOND CLASS": {
@@ -2903,6 +2903,17 @@
       "alerted_at": "2026-12-26T09:30:21+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18369_20261226_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "11:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T10:10:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
