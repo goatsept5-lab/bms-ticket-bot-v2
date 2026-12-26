@@ -1360,9 +1360,9 @@
       "time": "06:15 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-23T18:57:59+05:30",
+      "alerted_at": "2026-12-26T16:15:38+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18184_20261226_NORMAL": {
       "movie": "King - Hindi",
