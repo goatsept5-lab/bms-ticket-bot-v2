@@ -2846,7 +2846,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245075_20261226_SECOND CLASS": {
@@ -2890,7 +2890,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245221_20261226_SECOND CLASS": {
@@ -3792,7 +3792,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T13:40:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94905_20261228_EXECUTIVE": {
@@ -4045,6 +4045,17 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-26T16:00:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48390_20261228_CLASSIC": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261228",
+      "time": "09:45 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T16:20:39+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
