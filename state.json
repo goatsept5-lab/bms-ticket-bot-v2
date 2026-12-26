@@ -2934,7 +2934,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-26T23:49:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48457_20261227_CLASSIC": {
