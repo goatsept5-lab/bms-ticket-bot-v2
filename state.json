@@ -448,7 +448,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T13:45:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48218_20261226_CLASSIC": {
@@ -1020,7 +1020,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-26T19:24:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94783_20261226_EXECUTIVE": {
@@ -2889,8 +2889,8 @@
       "time": "11:50 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-26T16:25:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T19:44:32+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245221_20261226_SECOND CLASS": {
@@ -4430,7 +4430,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T18:59:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17910_20261226_SPECIAL": {
