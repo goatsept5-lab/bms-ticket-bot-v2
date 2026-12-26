@@ -2967,7 +2967,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18354_20261226_NORMAL": {
@@ -2999,8 +2999,8 @@
       "time": "04:15 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-26T12:15:21+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T12:40:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18280_20261226_NORMAL": {
@@ -3695,6 +3695,17 @@
       "alerted_at": "2026-12-26T12:30:39+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MAYJ_245235_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "02:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T12:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
