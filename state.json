@@ -1646,9 +1646,9 @@
       "time": "10:15 AM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-25T10:23:02+05:30",
+      "alerted_at": "2026-12-26T08:15:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18348_20261226_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1668,9 +1668,9 @@
       "time": "10:15 AM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-25T10:28:02+05:30",
+      "alerted_at": "2026-12-26T08:15:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18375_20261226_NORMAL": {
       "movie": "Athimanoharam - Malayalam",
