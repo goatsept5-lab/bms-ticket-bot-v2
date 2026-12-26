@@ -30,7 +30,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-19T00:15:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94645_20261226_EXECUTIVE": {
@@ -2845,8 +2845,8 @@
       "time": "08:15 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T16:40:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245075_20261226_SECOND CLASS": {
@@ -3758,8 +3758,8 @@
       "time": "10:40 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-26T15:45:38+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T16:40:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17919_20261227_SPECIAL": {
@@ -3825,7 +3825,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T14:25:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245400_20261226_SECOND CLASS": {
