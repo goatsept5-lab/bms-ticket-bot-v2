@@ -613,7 +613,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:40:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48211_20261227_CLASSIC": {
@@ -1053,7 +1053,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-26T22:24:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94753_20261226_EXECUTIVE": {
@@ -1383,7 +1383,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-25T22:41:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18188_20261227_NORMAL": {
@@ -4649,8 +4649,8 @@
       "time": "10:00 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-26T23:04:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T23:49:32+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18282_20261226_NORMAL": {
@@ -4694,7 +4694,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T22:49:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48458_20261227_CLASSIC": {
@@ -4826,7 +4826,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-26T23:44:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18186_20261227_NORMAL": {
@@ -4892,6 +4892,28 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T23:44:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18402_20261227_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "07:20 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T23:49:32+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18397_20261227_NORMAL": {
+      "movie": "Reality - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T23:49:32+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
