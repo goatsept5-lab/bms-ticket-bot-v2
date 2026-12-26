@@ -3726,7 +3726,7 @@
       "category": "SPECIAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T13:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49530_20261226_PEARL": {
@@ -3758,8 +3758,8 @@
       "time": "10:40 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-26T15:20:38+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T15:45:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17919_20261227_SPECIAL": {
@@ -3770,7 +3770,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T15:35:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48455_20261226_CLASSIC": {
@@ -3847,6 +3847,17 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T15:10:38+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48341_20261228_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261228",
+      "time": "10:05 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T15:45:38+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
