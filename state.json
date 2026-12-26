@@ -3704,7 +3704,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T13:20:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18383_20261227_NORMAL": {
@@ -3770,6 +3770,50 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T13:30:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48455_20261226_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261226",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T13:40:38+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17921_20261227_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261227",
+      "time": "10:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T13:40:38+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94905_20261228_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261228",
+      "time": "09:20 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T13:40:38+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94906_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "09:20 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T13:40:38+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
