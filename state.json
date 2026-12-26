@@ -1690,9 +1690,9 @@
       "time": "01:30 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-25T10:28:02+05:30",
+      "alerted_at": "2026-12-26T11:30:22+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94816_20261226_EXECUTIVE": {
       "movie": "Thagappan - Tamil",
