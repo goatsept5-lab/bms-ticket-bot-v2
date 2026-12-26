@@ -18,9 +18,9 @@
       "time": "02:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-19T00:15:07+05:30",
+      "alerted_at": "2026-12-26T12:30:39+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94644_20261226_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -877,7 +877,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:40:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94780_20261226_EXECUTIVE": {
@@ -2966,8 +2966,8 @@
       "time": "01:55 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-26T11:55:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T12:30:39+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_18354_20261226_NORMAL": {
@@ -3000,7 +3000,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:15:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18280_20261226_NORMAL": {
@@ -3044,7 +3044,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:35:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18347_20261226_NORMAL": {
@@ -3450,8 +3450,8 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T12:30:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94897_20261228_EXECUTIVE": {
@@ -3671,6 +3671,28 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245233_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "10:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T12:30:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48454_20261227_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261227",
+      "time": "07:40 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:30:39+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
