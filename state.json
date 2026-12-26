@@ -4683,7 +4683,7 @@
       "category": "SECOND CLASS",
       "price": 59.44,
       "alerted_at": "2026-12-26T22:39:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48457_20261227_CLASSIC": {
