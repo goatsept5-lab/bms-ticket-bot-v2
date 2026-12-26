@@ -459,7 +459,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T18:54:30+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48262_20261226_CLASSIC": {
@@ -1020,7 +1020,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-26T16:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94783_20261226_EXECUTIVE": {
@@ -3836,7 +3836,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T14:25:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245196_20261226_SECOND CLASS": {
@@ -4111,7 +4111,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T17:05:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94932_20261230_EXECUTIVE": {
@@ -4432,6 +4432,28 @@
       "alerted_at": "2026-12-26T18:59:31+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17910_20261226_SPECIAL": {
+      "movie": "King - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261226",
+      "time": "06:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T19:09:31+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49645_20261226_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261226",
+      "time": "08:40 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-26T19:09:31+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
