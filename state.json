@@ -1459,8 +1459,8 @@
       "time": "11:45 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-26T22:39:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T23:04:32+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48300_20261227_CLASSIC": {
@@ -4649,8 +4649,8 @@
       "time": "10:00 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-26T22:09:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T23:04:32+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18282_20261226_NORMAL": {
