@@ -887,9 +887,9 @@
       "time": "12:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T11:45:22+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94750_20261226_EXECUTIVE": {
       "movie": "Reality - Telugu",
@@ -2956,7 +2956,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:10:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18370_20261226_NORMAL": {
@@ -3055,7 +3055,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:10:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18366_20261226_NORMAL": {
@@ -3099,7 +3099,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T11:40:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94830_20261228_EXECUTIVE": {
