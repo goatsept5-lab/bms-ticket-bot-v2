@@ -2845,8 +2845,8 @@
       "time": "08:15 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-26T16:40:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T17:50:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245075_20261226_SECOND CLASS": {
@@ -3439,8 +3439,8 @@
       "time": "04:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T13:05:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T17:50:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94886_20261228_EXECUTIVE": {
@@ -4077,8 +4077,8 @@
       "time": "08:25 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T16:25:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T17:50:38+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18356_20261226_NORMAL": {
@@ -4122,7 +4122,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T17:05:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94907_20261230_EXECUTIVE": {
