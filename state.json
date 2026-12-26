@@ -1492,9 +1492,9 @@
       "time": "08:20 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-24T20:50:26+05:30",
+      "alerted_at": "2026-12-26T06:20:06+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48305_20261227_CLASSIC": {
       "movie": "Athimanoharam - Malayalam",
