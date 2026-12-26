@@ -1437,9 +1437,9 @@
       "time": "09:35 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-24T19:05:26+05:30",
+      "alerted_at": "2026-12-26T19:39:32+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48298_20261227_CLASSIC": {
       "movie": "Avira - Tamil",
@@ -3066,7 +3066,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T17:20:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18281_20261226_NORMAL": {
