@@ -338,7 +338,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48205_20261226_CLASSIC": {
@@ -855,7 +855,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:20:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94730_20261226_EXECUTIVE": {
@@ -931,8 +931,8 @@
       "time": "03:45 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T20:36:20+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94781_20261226_EXECUTIVE": {
@@ -1053,7 +1053,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94753_20261226_EXECUTIVE": {
@@ -1349,9 +1349,9 @@
       "time": "02:15 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-23T18:57:59+05:30",
+      "alerted_at": "2026-12-26T12:15:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18183_20261226_NORMAL": {
       "movie": "King - Hindi",
@@ -1845,7 +1845,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T10:35:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17906_20261226_SPECIAL": {
@@ -2967,7 +2967,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:55:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18354_20261226_NORMAL": {
@@ -2999,8 +2999,8 @@
       "time": "04:15 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-26T11:00:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18280_20261226_NORMAL": {
@@ -3352,7 +3352,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94883_20261228_EXECUTIVE": {
@@ -3363,7 +3363,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94894_20261228_EXECUTIVE": {
@@ -3418,7 +3418,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94885_20261228_EXECUTIVE": {
@@ -3484,7 +3484,7 @@
       "category": "EXECUTIVE",
       "price": 66.74,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94887_20261228_EXECUTIVE": {
@@ -3517,7 +3517,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94889_20261229_EXECUTIVE": {
@@ -3616,6 +3616,61 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94900_20261229_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "09:15 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94901_20261229_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94902_20261229_EXECUTIVE": {
+      "movie": "Eetha - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "03:30 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94903_20261229_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "07:10 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94904_20261229_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 66.74,
+      "alerted_at": "2026-12-26T12:15:21+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
