@@ -4550,8 +4550,8 @@
       "time": "04:15 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-26T21:24:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18562_20261227_NORMAL": {
@@ -4661,7 +4661,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-26T22:24:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245232_20261226_SECOND CLASS": {
@@ -4705,6 +4705,116 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T22:49:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18561_20261227_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "07:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18284_20261227_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "10:15 AM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18400_20261227_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "01:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18285_20261227_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "01:30 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18406_20261227_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "01:55 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18389_20261227_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "03:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18412_20261227_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "03:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18286_20261227_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "04:45 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18407_20261227_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "04:50 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18576_20261227_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "06:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T23:34:33+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
