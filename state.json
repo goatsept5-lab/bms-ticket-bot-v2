@@ -62,9 +62,9 @@
       "time": "02:20 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-20T00:16:29+05:30",
+      "alerted_at": "2026-12-26T12:20:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48117_20261226_CLASSIC": {
       "movie": "King - Hindi",
@@ -888,7 +888,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-26T11:45:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94750_20261226_EXECUTIVE": {
@@ -943,7 +943,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94751_20261226_EXECUTIVE": {
@@ -2824,7 +2824,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245212_20261226_SECOND CLASS": {
