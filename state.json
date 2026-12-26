@@ -2769,7 +2769,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245210_20261226_SECOND CLASS": {
@@ -2835,7 +2835,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245220_20261226_SECOND CLASS": {
@@ -2879,7 +2879,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T09:30:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245051_20261226_SECOND CLASS": {
@@ -2914,6 +2914,17 @@
       "alerted_at": "2026-12-26T10:10:21+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "ACON_49562_20261226_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261226",
+      "time": "04:55 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-26T10:40:22+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
