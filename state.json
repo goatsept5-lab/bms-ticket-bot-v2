@@ -2738,6 +2738,17 @@
       "alerted_at": "2026-12-26T08:20:21+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18363_20261226_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "10:05 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-26T09:10:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
