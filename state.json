@@ -1052,9 +1052,9 @@
       "time": "11:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-26T19:54:32+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T22:24:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94753_20261226_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1438,7 +1438,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-26T19:39:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48298_20261227_CLASSIC": {
@@ -4419,7 +4419,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T22:09:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17925_20261227_SPECIAL": {
@@ -4551,7 +4551,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T21:24:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18562_20261227_NORMAL": {
@@ -4652,6 +4652,17 @@
       "alerted_at": "2026-12-26T22:09:33+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18282_20261226_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261226",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-26T22:24:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
