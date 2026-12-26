@@ -337,9 +337,9 @@
       "time": "11:30 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-23T13:45:33+05:30",
+      "alerted_at": "2026-12-26T09:30:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48205_20261226_CLASSIC": {
       "movie": "Moonwalk - Tamil",
@@ -1372,7 +1372,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-23T19:07:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18187_20261227_NORMAL": {
@@ -2736,7 +2736,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T08:20:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18363_20261226_NORMAL": {
@@ -2749,6 +2749,160 @@
       "alerted_at": "2026-12-26T09:10:21+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MAYJ_245223_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "10:00 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245203_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "10:30 AM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245210_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "12:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245073_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "01:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245207_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "02:10 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245211_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "03:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245074_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "05:10 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245212_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "07:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245220_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "08:15 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245075_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "08:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245195_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "08:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245213_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "11:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245051_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245221_20261226_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261226",
+      "time": "11:55 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-26T09:30:21+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
