@@ -1008,9 +1008,9 @@
       "time": "09:40 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-25T18:56:19+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T21:04:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94733_20261226_EXECUTIVE": {
       "movie": "Dune: Part Three - English",
@@ -1019,9 +1019,9 @@
       "time": "10:10 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-26T19:24:32+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T21:04:32+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94783_20261226_EXECUTIVE": {
       "movie": "Dada - Telugu",
@@ -4540,7 +4540,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T20:54:33+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
