@@ -315,9 +315,9 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T13:45:33+05:30",
+      "alerted_at": "2026-12-26T07:00:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48214_20261226_CLASSIC": {
       "movie": "Thagappan - Tamil",
@@ -469,9 +469,9 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T06:30:06+05:30",
+      "alerted_at": "2026-12-26T07:00:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48263_20261226_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -799,9 +799,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
+      "alerted_at": "2026-12-26T07:00:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94739_20261226_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
