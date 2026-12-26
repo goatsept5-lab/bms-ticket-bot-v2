@@ -51,9 +51,9 @@
       "time": "10:10 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-20T00:16:29+05:30",
+      "alerted_at": "2026-12-26T08:10:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48116_20261226_CLASSIC": {
       "movie": "King - Hindi",
@@ -821,9 +821,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-24T16:57:15+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-26T08:10:21+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94779_20261226_EXECUTIVE": {
       "movie": "Dada - Telugu",
@@ -2714,7 +2714,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T07:40:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18542_20261226_NORMAL": {
