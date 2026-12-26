@@ -2890,7 +2890,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-26T19:44:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245221_20261226_SECOND CLASS": {
@@ -4088,9 +4088,9 @@
       "time": "09:45 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2026-12-26T16:55:38+05:30",
+      "alerted_at": "2026-12-26T19:49:31+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18367_20261226_NORMAL": {
       "movie": "Love Bite - Tamil",
@@ -4111,7 +4111,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-26T19:19:31+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94932_20261230_EXECUTIVE": {
