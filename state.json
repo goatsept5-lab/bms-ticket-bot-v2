@@ -62,9 +62,9 @@
       "time": "02:20 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-21T00:22:42+05:30",
+      "alerted_at": "2026-12-27T12:20:19+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48121_20261227_CLASSIC": {
       "movie": "King - Hindi",
@@ -1954,8 +1954,8 @@
       "time": "12:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T12:20:19+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94896_20261228_EXECUTIVE": {
@@ -2428,7 +2428,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48345_20261228_CLASSIC": {
