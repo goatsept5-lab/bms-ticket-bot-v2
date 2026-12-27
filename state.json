@@ -183,9 +183,9 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:40:32+05:30",
+      "alerted_at": "2026-12-27T07:00:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48219_20261227_CLASSIC": {
       "movie": "Thagappan - Tamil",
