@@ -458,9 +458,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-27T08:35:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94774_20261227_EXECUTIVE": {
       "movie": "Love Bite - Tamil",
@@ -469,9 +469,9 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T11:10:21+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-27T08:35:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94784_20261227_EXECUTIVE": {
       "movie": "Dada - Telugu",
@@ -491,8 +491,8 @@
       "time": "09:15 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-27T07:15:03+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T08:35:03+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94775_20261227_EXECUTIVE": {
