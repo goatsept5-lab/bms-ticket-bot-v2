@@ -2395,7 +2395,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48344_20261228_CLASSIC": {
@@ -2549,7 +2549,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-27T08:50:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94937_20261230_EXECUTIVE": {
@@ -3781,7 +3781,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T18:20:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245237_20261227_SECOND CLASS": {
