@@ -349,7 +349,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-23T14:40:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48270_20261227_CLASSIC": {
@@ -2043,7 +2043,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94877_20261228_EXECUTIVE": {
@@ -2813,7 +2813,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T17:05:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17925_20261227_SPECIAL": {
@@ -3000,7 +3000,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-27T11:30:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18406_20261227_NORMAL": {
@@ -3054,8 +3054,8 @@
       "time": "04:50 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-26T23:34:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T13:45:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18576_20261227_NORMAL": {
