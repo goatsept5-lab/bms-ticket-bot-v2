@@ -194,8 +194,8 @@
       "time": "10:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T16:25:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T07:50:02+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48277_20261227_CLASSIC": {
@@ -800,7 +800,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-27T06:25:02+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49486_20261227_PEARL": {
@@ -2087,7 +2087,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94890_20261229_EXECUTIVE": {
