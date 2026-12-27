@@ -117,9 +117,9 @@
       "time": "04:10 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-23T00:45:02+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-27T15:50:18+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MCSK_17929_20261227_SPECIAL": {
       "movie": "King - Hindi",
@@ -601,8 +601,8 @@
       "time": "04:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-27T14:20:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T15:50:18+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94777_20261227_EXECUTIVE": {
@@ -2042,8 +2042,8 @@
       "time": "10:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-27T14:10:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T15:50:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94877_20261228_EXECUTIVE": {
@@ -3583,7 +3583,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T15:10:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49643_20261227_PEARL": {
