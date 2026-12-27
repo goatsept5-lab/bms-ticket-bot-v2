@@ -2999,9 +2999,9 @@
       "time": "01:30 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-26T23:34:33+05:30",
+      "alerted_at": "2026-12-27T11:30:19+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18406_20261227_NORMAL": {
       "movie": "Moonwalk - Tamil",
