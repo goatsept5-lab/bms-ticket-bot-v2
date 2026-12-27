@@ -3945,9 +3945,9 @@
       "time": "10:45 PM",
       "category": "BUDGET",
       "price": 59.94,
-      "alerted_at": "2026-12-27T20:40:34+05:30",
+      "alerted_at": "2026-12-27T20:45:35+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "TVHP_27794_20261227_BUDGET": {
       "movie": "Irandu Vaanam - Tamil",
