@@ -425,8 +425,8 @@
       "time": "10:45 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-27T17:20:34+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T17:50:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48281_20261227_CLASSIC": {
@@ -2317,8 +2317,8 @@
       "time": "10:10 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T17:50:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48330_20261228_CLASSIC": {
@@ -3517,7 +3517,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T13:25:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245417_20261227_SECOND CLASS": {
@@ -3560,8 +3560,8 @@
       "time": "11:30 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-27T13:25:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T17:50:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245415_20261227_SECOND CLASS": {
@@ -3659,8 +3659,8 @@
       "time": "10:30 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-27T16:00:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T17:50:35+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245238_20261227_SECOND CLASS": {
@@ -3726,7 +3726,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T17:40:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18423_20261228_NORMAL": {
