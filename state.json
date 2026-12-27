@@ -2155,6 +2155,28 @@
       "alerted_at": "2026-12-28T01:00:52+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18455_20261228_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "04:05 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-28T01:10:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18551_20261228_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "07:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T01:10:51+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
