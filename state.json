@@ -18,9 +18,9 @@
       "time": "02:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-20T00:16:29+05:30",
+      "alerted_at": "2026-12-27T12:30:18+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94648_20261227_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -327,7 +327,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-27T11:40:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48250_20261227_CLASSIC": {
@@ -513,8 +513,8 @@
       "time": "12:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-27T11:35:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T12:30:18+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94745_20261227_EXECUTIVE": {
@@ -601,8 +601,8 @@
       "time": "04:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T12:30:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94777_20261227_EXECUTIVE": {
@@ -623,8 +623,8 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T12:30:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94737_20261227_EXECUTIVE": {
@@ -711,8 +711,8 @@
       "time": "11:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T08:45:22+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T12:30:18+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18187_20261227_NORMAL": {
