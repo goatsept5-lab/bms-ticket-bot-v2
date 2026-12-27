@@ -7,9 +7,9 @@
       "time": "10:20 AM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-25T16:38:18+05:30",
+      "alerted_at": "2026-12-27T08:20:03+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94647_20261227_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -172,9 +172,9 @@
       "time": "09:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T12:50:38+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-27T08:20:03+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48209_20261227_CLASSIC": {
       "movie": "Moonwalk - Tamil",
@@ -3077,7 +3077,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T23:44:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18413_20261227_NORMAL": {
@@ -3154,7 +3154,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-26T23:49:32+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48422_20261228_CLASSIC": {
@@ -3297,7 +3297,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-27T07:40:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
