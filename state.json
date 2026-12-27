@@ -3682,7 +3682,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-27T21:15:35+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49544_20261227_PEARL": {
@@ -4001,7 +4001,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-27T22:00:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18589_20261227_NORMAL": {
