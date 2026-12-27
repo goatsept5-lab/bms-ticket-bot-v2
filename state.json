@@ -403,8 +403,8 @@
       "time": "10:05 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-27T20:15:35+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T20:30:34+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48271_20261227_CLASSIC": {
@@ -678,9 +678,9 @@
       "time": "10:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
+      "alerted_at": "2026-12-27T20:30:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94748_20261227_EXECUTIVE": {
       "movie": "Thagappan - Tamil",
@@ -2394,8 +2394,8 @@
       "time": "06:50 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-27T19:10:34+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T20:30:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48344_20261228_CLASSIC": {
@@ -2548,8 +2548,8 @@
       "time": "09:20 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-27T08:50:03+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T20:30:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94937_20261230_EXECUTIVE": {
@@ -3802,8 +3802,8 @@
       "time": "11:50 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-27T18:20:34+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T20:30:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245227_20261227_SECOND CLASS": {
