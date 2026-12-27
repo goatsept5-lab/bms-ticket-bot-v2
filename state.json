@@ -634,9 +634,9 @@
       "time": "07:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
+      "alerted_at": "2026-12-27T17:15:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94757_20261227_EXECUTIVE": {
       "movie": "Athimanoharam - Malayalam",
@@ -2328,8 +2328,8 @@
       "time": "12:10 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T17:15:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48342_20261228_CLASSIC": {
@@ -2362,7 +2362,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48343_20261228_CLASSIC": {
@@ -3737,7 +3737,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T16:30:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18287_20261227_NORMAL": {
@@ -3748,6 +3748,28 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-27T16:40:18+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48460_20261229_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-27T17:15:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48461_20261229_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-27T17:15:34+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
