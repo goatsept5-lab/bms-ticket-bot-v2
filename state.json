@@ -3572,7 +3572,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T13:25:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18591_20261228_NORMAL": {
@@ -3904,6 +3904,17 @@
       "alerted_at": "2026-12-27T19:25:34+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "MAYJ_245225_20261227_SECOND CLASS": {
+      "movie": "Reality - Telugu",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "08:40 PM",
+      "category": "SECOND CLASS",
+      "price": 59.44,
+      "alerted_at": "2026-12-27T20:00:34+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
