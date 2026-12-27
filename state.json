@@ -436,9 +436,9 @@
       "time": "11:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:40:32+05:30",
+      "alerted_at": "2026-12-27T21:00:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94754_20261227_EXECUTIVE": {
       "movie": "Athimanoharam - Malayalam",
@@ -700,9 +700,9 @@
       "time": "11:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
+      "alerted_at": "2026-12-27T21:00:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94758_20261227_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2394,8 +2394,8 @@
       "time": "06:50 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-27T20:30:34+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T21:00:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48344_20261228_CLASSIC": {
@@ -3803,7 +3803,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T20:30:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245227_20261227_SECOND CLASS": {
@@ -3956,9 +3956,9 @@
       "time": "11:00 PM",
       "category": "BUDGET",
       "price": 59.94,
-      "alerted_at": "2026-12-27T20:40:34+05:30",
+      "alerted_at": "2026-12-27T21:00:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "TVHP_27815_20261227_BUDGET": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3968,6 +3968,17 @@
       "category": "BUDGET",
       "price": 59.94,
       "alerted_at": "2026-12-27T20:40:34+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49652_20261227_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261227",
+      "time": "11:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-27T21:00:34+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
