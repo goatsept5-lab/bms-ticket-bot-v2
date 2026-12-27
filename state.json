@@ -1977,7 +1977,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94875_20261228_EXECUTIVE": {
@@ -4034,6 +4034,17 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T22:45:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18593_20261228_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "09:15 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-27T23:55:51+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
