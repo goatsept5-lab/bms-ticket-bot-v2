@@ -3550,7 +3550,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T13:25:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245226_20261227_SECOND CLASS": {
@@ -3561,7 +3561,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T13:25:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245415_20261227_SECOND CLASS": {
@@ -3660,7 +3660,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T16:00:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245238_20261227_SECOND CLASS": {
@@ -3704,7 +3704,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-27T16:20:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18592_20261228_NORMAL": {
@@ -3715,7 +3715,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T16:30:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18472_20261228_NORMAL": {
@@ -3725,8 +3725,8 @@
       "time": "04:30 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-27T16:30:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T17:40:34+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18423_20261228_NORMAL": {
