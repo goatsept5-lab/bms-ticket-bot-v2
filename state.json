@@ -51,9 +51,9 @@
       "time": "10:10 AM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-21T00:22:42+05:30",
+      "alerted_at": "2026-12-27T08:10:02+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48120_20261227_CLASSIC": {
       "movie": "King - Hindi",
@@ -195,7 +195,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-27T08:00:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48277_20261227_CLASSIC": {
@@ -789,7 +789,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-27T06:20:03+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48304_20261227_CLASSIC": {
@@ -3065,8 +3065,8 @@
       "time": "06:30 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-26T23:34:33+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T08:10:02+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18186_20261227_NORMAL": {
