@@ -29,9 +29,9 @@
       "time": "06:40 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-20T00:16:29+05:30",
+      "alerted_at": "2026-12-27T16:40:18+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94649_20261227_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -3528,7 +3528,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T13:25:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245229_20261227_SECOND CLASS": {
@@ -3616,7 +3616,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-27T16:00:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245091_20261227_SECOND CLASS": {
@@ -3737,6 +3737,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T16:30:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18287_20261227_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "08:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-27T16:40:18+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
