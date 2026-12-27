@@ -3681,9 +3681,9 @@
       "time": "11:15 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-27T21:10:34+05:30",
+      "alerted_at": "2026-12-27T21:15:35+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49544_20261227_PEARL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3869,7 +3869,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-27T18:30:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17952_20261229_SPECIAL": {
