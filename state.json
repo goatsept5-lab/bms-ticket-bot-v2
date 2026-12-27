@@ -734,7 +734,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-23T19:17:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48298_20261227_CLASSIC": {
@@ -3582,8 +3582,8 @@
       "time": "09:30 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-27T15:10:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49643_20261227_PEARL": {
@@ -3596,6 +3596,83 @@
       "alerted_at": "2026-12-27T15:30:19+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "MAYJ_245157_20261227_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "04:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_244873_20261227_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "04:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245091_20261227_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "05:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_244874_20261227_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "08:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245431_20261227_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "10:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245432_20261227_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "10:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245238_20261227_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261227",
+      "time": "11:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-27T16:00:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
