@@ -667,9 +667,9 @@
       "time": "10:10 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-23T15:00:32+05:30",
+      "alerted_at": "2026-12-27T20:10:34+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94788_20261227_EXECUTIVE": {
       "movie": "Dada - Telugu",
