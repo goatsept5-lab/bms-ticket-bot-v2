@@ -282,9 +282,9 @@
       "time": "03:10 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-23T14:40:32+05:30",
+      "alerted_at": "2026-12-27T13:10:18+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48249_20261227_CLASSIC": {
       "movie": "Dada - Telugu",
@@ -557,9 +557,9 @@
       "time": "03:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-27T12:35:19+05:30",
+      "alerted_at": "2026-12-27T13:10:18+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94736_20261227_EXECUTIVE": {
       "movie": "Eetha - Hindi",
@@ -602,7 +602,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-27T12:30:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94777_20261227_EXECUTIVE": {
@@ -712,7 +712,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-27T12:30:18+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18187_20261227_NORMAL": {
@@ -3396,6 +3396,17 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-27T12:50:19+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18590_20261227_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261227",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-27T13:10:18+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
