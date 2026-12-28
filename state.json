@@ -1459,8 +1459,8 @@
       "time": "10:25 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-28T20:26:43+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T20:56:42+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48360_20261228_CLASSIC": {
@@ -1471,7 +1471,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T20:31:42+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48375_20261228_CLASSIC": {
@@ -3011,7 +3011,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T20:46:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49572_20261228_PEARL": {
@@ -3022,7 +3022,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-28T20:46:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18429_20261228_NORMAL": {
@@ -3033,6 +3033,17 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-28T20:36:42+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18461_20261228_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "09:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-28T20:56:42+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
