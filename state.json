@@ -568,9 +568,9 @@
       "time": "06:25 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-26T02:25:06+05:30",
+      "alerted_at": "2026-12-28T16:26:42+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48409_20261228_CLASSIC": {
       "movie": "Dada - Telugu",
@@ -2417,7 +2417,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T11:41:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17954_20261229_SPECIAL": {
@@ -2901,6 +2901,17 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T16:16:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49662_20261228_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261228",
+      "time": "07:00 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-28T16:26:42+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
