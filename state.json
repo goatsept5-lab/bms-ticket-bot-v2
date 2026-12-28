@@ -2285,7 +2285,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-28T10:36:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94944_20261228_EXECUTIVE": {
