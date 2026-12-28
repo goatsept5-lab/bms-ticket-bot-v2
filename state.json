@@ -2526,8 +2526,8 @@
       "time": "10:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-28T12:41:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T18:06:43+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48471_20261230_CLASSIC": {
@@ -2945,7 +2945,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T17:46:42+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
