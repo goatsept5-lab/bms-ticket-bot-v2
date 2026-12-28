@@ -547,7 +547,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-28T09:31:11+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48407_20261228_CLASSIC": {
@@ -2362,7 +2362,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:06:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48470_20261229_CLASSIC": {
@@ -2384,7 +2384,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-28T11:41:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18432_20261228_NORMAL": {
