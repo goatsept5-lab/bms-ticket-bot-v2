@@ -887,9 +887,9 @@
       "time": "10:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-28T09:51:12+05:30",
+      "alerted_at": "2026-12-28T20:31:42+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94859_20261229_EXECUTIVE": {
       "movie": "Love Bite - Tamil",
@@ -1470,9 +1470,9 @@
       "time": "10:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-28T19:36:43+05:30",
+      "alerted_at": "2026-12-28T20:31:42+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48375_20261228_CLASSIC": {
       "movie": "King - Hindi",
