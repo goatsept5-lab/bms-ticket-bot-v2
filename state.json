@@ -2956,7 +2956,7 @@
       "category": "SPECIAL",
       "price": 59.43,
       "alerted_at": "2026-12-28T18:56:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18448_20261228_NORMAL": {
