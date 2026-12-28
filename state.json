@@ -1119,7 +1119,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T15:06:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94877_20261228_EXECUTIVE": {
@@ -2351,7 +2351,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T10:36:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17984_20261228_SPECIAL": {
@@ -2516,7 +2516,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:41:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17970_20261230_SPECIAL": {
@@ -2659,7 +2659,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-28T14:56:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18427_20261228_NORMAL": {
@@ -2758,6 +2758,17 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T15:21:29+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "PVHR_48479_20261229_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261229",
+      "time": "08:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T15:46:43+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
