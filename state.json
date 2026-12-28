@@ -855,7 +855,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-28T13:51:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94855_20261228_EXECUTIVE": {
@@ -1866,9 +1866,9 @@
       "time": "06:35 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-27T00:39:48+05:30",
+      "alerted_at": "2026-12-28T16:36:42+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48436_20261228_CLASSIC": {
       "movie": "Moonwalk - Tamil",
@@ -2912,6 +2912,28 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-28T16:26:42+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49571_20261228_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261228",
+      "time": "07:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-28T16:36:42+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49655_20261228_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261228",
+      "time": "07:55 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-28T16:36:42+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
