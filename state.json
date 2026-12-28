@@ -195,7 +195,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-25T21:56:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48363_20261229_CLASSIC": {
@@ -668,7 +668,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-26T02:25:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48428_20261229_CLASSIC": {
@@ -1515,7 +1515,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-26T16:00:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48390_20261228_CLASSIC": {
@@ -1976,8 +1976,8 @@
       "time": "10:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-27T12:45:19+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T18:56:43+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48462_20261228_CLASSIC": {
@@ -2637,7 +2637,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T18:01:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48480_20261229_CLASSIC": {
@@ -2769,7 +2769,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T15:46:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18434_20261228_NORMAL": {
@@ -2947,6 +2947,39 @@
       "alerted_at": "2026-12-28T17:46:42+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "MCSK_17945_20261228_SPECIAL": {
+      "movie": "King - Hindi",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261228",
+      "time": "06:45 PM",
+      "category": "SPECIAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-28T18:56:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18448_20261228_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "07:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T18:56:43+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49656_20261228_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261228",
+      "time": "10:00 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-28T18:56:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
