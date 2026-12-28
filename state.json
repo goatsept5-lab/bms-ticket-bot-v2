@@ -822,7 +822,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T08:31:11+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94841_20261228_EXECUTIVE": {
@@ -997,9 +997,9 @@
       "time": "09:15 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T12:00:22+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-28T08:56:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94895_20261228_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
