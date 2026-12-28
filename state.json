@@ -1460,7 +1460,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48360_20261228_CLASSIC": {
@@ -2317,8 +2317,8 @@
       "time": "12:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-28T10:36:28+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T12:41:29+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48467_20261229_CLASSIC": {
@@ -2439,7 +2439,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:31:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17988_20261230_SPECIAL": {
@@ -2450,7 +2450,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:31:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17987_20261230_SPECIAL": {
@@ -2461,7 +2461,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:31:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18471_20261228_NORMAL": {
@@ -2474,6 +2474,61 @@
       "alerted_at": "2026-12-28T12:36:28+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18456_20261228_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "01:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:41:29+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MCSK_17980_20261229_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261229",
+      "time": "10:00 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:41:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17968_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "03:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:41:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17973_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "07:15 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:41:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17970_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "10:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:41:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
