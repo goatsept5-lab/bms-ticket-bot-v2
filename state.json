@@ -734,7 +734,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-28T08:21:11+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94831_20261228_EXECUTIVE": {
@@ -2098,7 +2098,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T10:46:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17957_20261229_SPECIAL": {
@@ -2263,7 +2263,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-28T11:01:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18557_20261228_NORMAL": {
@@ -2296,7 +2296,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T10:36:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94947_20261229_EXECUTIVE": {
