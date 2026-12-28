@@ -8,7 +8,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T18:56:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48334_20261229_CLASSIC": {
@@ -1460,7 +1460,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T20:26:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48360_20261228_CLASSIC": {
@@ -2559,8 +2559,8 @@
       "time": "07:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-28T13:01:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T20:36:42+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48474_20261230_CLASSIC": {
@@ -3024,6 +3024,17 @@
       "alerted_at": "2026-12-28T20:06:42+05:30",
       "sold_out": true,
       "soon_alerted": false
+    },
+    "CBMC_18429_20261228_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "09:35 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-28T20:36:42+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
