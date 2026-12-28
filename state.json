@@ -173,7 +173,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:26:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48362_20261229_CLASSIC": {
@@ -2318,7 +2318,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:41:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48467_20261229_CLASSIC": {
@@ -2395,7 +2395,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-28T11:41:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48468_20261229_CLASSIC": {
@@ -2483,7 +2483,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:41:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17980_20261229_SPECIAL": {
