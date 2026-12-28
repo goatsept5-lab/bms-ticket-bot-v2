@@ -1372,7 +1372,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T13:26:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48331_20261228_CLASSIC": {
@@ -1855,9 +1855,9 @@
       "time": "03:35 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-27T00:39:48+05:30",
+      "alerted_at": "2026-12-28T13:36:29+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48424_20261228_CLASSIC": {
       "movie": "Reality - Telugu",
