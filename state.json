@@ -744,9 +744,9 @@
       "time": "02:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-26T11:20:21+05:30",
+      "alerted_at": "2026-12-28T12:31:29+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94832_20261228_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -2417,6 +2417,50 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T11:41:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17954_20261229_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261229",
+      "time": "10:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:31:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17986_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "07:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:31:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17988_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "10:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:31:29+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17987_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "11:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T12:31:29+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
