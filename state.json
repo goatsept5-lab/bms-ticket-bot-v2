@@ -85,7 +85,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T19:21:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48350_20261229_CLASSIC": {
@@ -470,7 +470,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T01:40:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48416_20261230_CLASSIC": {
@@ -2945,7 +2945,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T19:06:42+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17945_20261228_SPECIAL": {
@@ -2978,7 +2978,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-28T18:56:43+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18579_20261228_NORMAL": {
@@ -2989,7 +2989,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T19:46:42+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17993_20261229_SPECIAL": {
@@ -3000,7 +3000,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T19:46:42+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18548_20261229_NORMAL": {
