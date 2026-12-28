@@ -844,7 +844,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T11:35:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94842_20261228_EXECUTIVE": {
@@ -2219,7 +2219,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T10:16:27+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17982_20261228_SPECIAL": {
@@ -2265,6 +2265,17 @@
       "alerted_at": "2026-12-28T10:06:27+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18557_20261228_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "11:20 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T10:26:29+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
