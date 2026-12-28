@@ -1393,9 +1393,9 @@
       "time": "04:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T15:55:38+05:30",
+      "alerted_at": "2026-12-28T14:16:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48358_20261228_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -1427,7 +1427,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T15:55:38+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48359_20261228_CLASSIC": {
@@ -2163,9 +2163,9 @@
       "time": "04:05 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-28T12:36:28+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_18551_20261228_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2428,7 +2428,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-28T12:31:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17986_20261230_SPECIAL": {
@@ -2625,8 +2625,8 @@
       "time": "02:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-28T13:26:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48478_20261229_CLASSIC": {
@@ -2658,9 +2658,64 @@
       "time": "03:45 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2026-12-28T13:46:28+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18427_20261228_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "03:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18449_20261228_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "03:55 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18467_20261228_NORMAL": {
+      "movie": "Makkal Kaavalan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "04:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18469_20261228_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "05:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18444_20261228_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "05:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-28T14:16:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
