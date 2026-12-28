@@ -1305,9 +1305,9 @@
       "time": "09:20 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T14:25:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-28T08:46:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94906_20261229_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1823,7 +1823,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-27T00:39:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48434_20261228_CLASSIC": {
@@ -2221,6 +2221,17 @@
       "alerted_at": "2026-12-28T08:21:11+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17982_20261228_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261228",
+      "time": "09:50 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T08:46:12+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
