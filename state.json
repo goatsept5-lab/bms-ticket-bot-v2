@@ -2241,7 +2241,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-28T09:21:12+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_17983_20261228_SPECIAL": {
@@ -2262,9 +2262,9 @@
       "time": "01:00 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-28T10:06:27+05:30",
+      "alerted_at": "2026-12-28T11:01:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18557_20261228_NORMAL": {
       "movie": "Thagappan - Tamil",
