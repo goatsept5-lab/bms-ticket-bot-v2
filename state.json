@@ -2637,7 +2637,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T13:26:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48480_20261229_CLASSIC": {
@@ -2936,6 +2936,17 @@
       "alerted_at": "2026-12-28T16:36:42+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_17937_20261228_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261228",
+      "time": "07:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T17:46:42+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
