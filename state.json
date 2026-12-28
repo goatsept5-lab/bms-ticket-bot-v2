@@ -1240,7 +1240,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-28T15:16:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94900_20261229_EXECUTIVE": {
@@ -1394,7 +1394,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T14:16:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48358_20261228_CLASSIC": {
@@ -2054,7 +2054,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-27T17:15:34+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17936_20261228_SPECIAL": {
@@ -2680,8 +2680,8 @@
       "time": "03:55 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-28T14:41:28+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-28T16:06:43+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_18467_20261228_NORMAL": {
@@ -2691,9 +2691,9 @@
       "time": "04:40 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-28T14:16:28+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-28T16:06:43+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_18469_20261228_NORMAL": {
       "movie": "Moonwalk - Tamil",
@@ -2702,9 +2702,9 @@
       "time": "05:10 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-28T14:36:29+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-28T16:06:43+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_18444_20261228_NORMAL": {
       "movie": "King - Hindi",
@@ -2769,6 +2769,39 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T15:46:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18434_20261228_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261228",
+      "time": "07:00 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-28T16:06:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94950_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "08:30 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T16:06:43+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_94949_20261229_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261229",
+      "time": "09:05 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-28T16:06:43+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
