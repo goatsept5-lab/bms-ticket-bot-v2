@@ -2207,9 +2207,9 @@
       "time": "07:45 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-29T16:10:29+05:30",
+      "alerted_at": "2026-12-29T17:45:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245290_20261229_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2461,7 +2461,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T17:20:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18505_20261229_NORMAL": {
@@ -2471,9 +2471,9 @@
       "time": "07:45 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T17:20:28+05:30",
+      "alerted_at": "2026-12-29T17:45:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MCSK_18016_20261230_SPECIAL": {
       "movie": "Irandu Vaanam - Tamil",
