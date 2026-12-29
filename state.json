@@ -1526,7 +1526,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:30:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48474_20261230_CLASSIC": {
@@ -2054,7 +2054,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:20:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18491_20261229_NORMAL": {
@@ -2815,6 +2815,28 @@
       "alerted_at": "2026-12-29T21:10:29+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18485_20261229_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261229",
+      "time": "10:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2026-12-29T21:20:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49672_20261229_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261229",
+      "time": "11:05 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-29T21:20:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
