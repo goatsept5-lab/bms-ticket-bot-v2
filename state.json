@@ -645,8 +645,8 @@
       "time": "07:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-29T18:20:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T18:55:29+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48429_20261229_CLASSIC": {
@@ -2043,7 +2043,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:20:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48487_20261230_CLASSIC": {
@@ -2098,7 +2098,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T18:15:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245289_20261229_SECOND CLASS": {
@@ -2351,7 +2351,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:40:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18603_20261230_NORMAL": {
@@ -2417,7 +2417,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T16:10:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18500_20261229_NORMAL": {
@@ -2516,7 +2516,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T18:25:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18489_20261229_NORMAL": {
