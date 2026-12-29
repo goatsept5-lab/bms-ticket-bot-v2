@@ -975,9 +975,9 @@
       "time": "09:20 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-29T00:19:25+05:30",
+      "alerted_at": "2026-12-29T07:45:49+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94932_20261230_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
@@ -1746,7 +1746,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T00:19:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18598_20261229_NORMAL": {
@@ -1756,9 +1756,9 @@
       "time": "09:10 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T00:19:25+05:30",
+      "alerted_at": "2026-12-29T07:45:49+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18600_20261229_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1767,9 +1767,9 @@
       "time": "09:15 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T00:19:25+05:30",
+      "alerted_at": "2026-12-29T07:45:49+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18594_20261229_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1778,9 +1778,9 @@
       "time": "09:30 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T00:19:25+05:30",
+      "alerted_at": "2026-12-29T07:45:49+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18473_20261229_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1845,7 +1845,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T00:19:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18475_20261229_NORMAL": {
