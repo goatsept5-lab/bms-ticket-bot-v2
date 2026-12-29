@@ -909,8 +909,8 @@
       "time": "11:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-29T20:10:28+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T20:25:28+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94900_20261229_EXECUTIVE": {
@@ -1108,7 +1108,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-26T17:05:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94913_20261230_EXECUTIVE": {
@@ -2329,7 +2329,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-29T16:10:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245291_20261229_SECOND CLASS": {
