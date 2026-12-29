@@ -1957,6 +1957,17 @@
       "alerted_at": "2026-12-29T10:00:48+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18558_20261229_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261229",
+      "time": "11:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T10:10:48+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
