@@ -1526,7 +1526,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-28T20:36:42+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48474_20261230_CLASSIC": {
@@ -2054,7 +2054,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-29T13:00:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18491_20261229_NORMAL": {
@@ -2097,9 +2097,9 @@
       "time": "07:30 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-29T16:10:29+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-29T18:15:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MAYJ_245289_20261229_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2395,7 +2395,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T16:10:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18595_20261230_NORMAL": {
