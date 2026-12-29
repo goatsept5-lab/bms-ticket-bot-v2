@@ -1701,8 +1701,8 @@
       "time": "08:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-28T16:16:43+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T12:45:49+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94955_20261230_EXECUTIVE": {
@@ -1922,7 +1922,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T09:05:49+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17990_20261229_SPECIAL": {
@@ -1987,8 +1987,8 @@
       "time": "01:00 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-29T11:10:48+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T12:45:49+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "ACON_49658_20261229_PEARL": {
@@ -1999,7 +1999,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T11:20:49+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18482_20261229_NORMAL": {
@@ -2010,7 +2010,7 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-29T12:00:49+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18474_20261229_NORMAL": {
