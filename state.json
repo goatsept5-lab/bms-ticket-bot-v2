@@ -1932,8 +1932,8 @@
       "time": "11:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T12:20:48+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T12:35:49+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17981_20261230_SPECIAL": {
@@ -1988,7 +1988,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T11:10:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49658_20261229_PEARL": {
@@ -2010,6 +2010,17 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-29T12:00:49+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18474_20261229_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261229",
+      "time": "01:35 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T12:35:49+05:30",
       "sold_out": false,
       "soon_alerted": true
     }
