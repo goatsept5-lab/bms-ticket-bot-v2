@@ -2815,6 +2815,39 @@
       "alerted_at": "2026-12-30T04:45:39+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_95102_20270103_EXECUTIVE": {
+      "movie": "Arjunan Per Paththu - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "12:05 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T04:55:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95103_20270103_EXECUTIVE": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "03:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T04:55:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95105_20270103_EXECUTIVE": {
+      "movie": "Navoria - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T04:55:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
