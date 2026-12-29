@@ -755,9 +755,9 @@
       "time": "03:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T11:35:21+05:30",
+      "alerted_at": "2026-12-29T13:10:48+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94848_20261229_EXECUTIVE": {
       "movie": "Dada - Telugu",
@@ -1933,7 +1933,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T12:35:49+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17981_20261230_SPECIAL": {
@@ -1977,7 +1977,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T10:20:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49584_20261229_PEARL": {
@@ -1999,7 +1999,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T13:00:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18482_20261229_NORMAL": {
@@ -2056,6 +2056,17 @@
       "alerted_at": "2026-12-29T13:00:48+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18491_20261229_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261229",
+      "time": "02:00 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-29T13:10:48+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
