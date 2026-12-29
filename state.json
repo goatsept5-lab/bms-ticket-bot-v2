@@ -228,7 +228,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-29T19:05:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48382_20261229_CLASSIC": {
@@ -492,7 +492,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-26T01:40:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48444_20261230_CLASSIC": {
@@ -2208,7 +2208,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-29T17:45:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245290_20261229_SECOND CLASS": {
@@ -2296,7 +2296,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-29T16:10:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245537_20261229_SECOND CLASS": {
@@ -2516,7 +2516,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T19:05:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18489_20261229_NORMAL": {
@@ -2540,6 +2540,39 @@
       "alerted_at": "2026-12-29T18:40:28+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18566_20261229_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261229",
+      "time": "08:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T19:20:28+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49587_20261229_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261229",
+      "time": "10:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-29T19:20:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49661_20261229_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261229",
+      "time": "11:15 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-29T19:20:28+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
