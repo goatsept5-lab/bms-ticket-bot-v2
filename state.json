@@ -546,9 +546,9 @@
       "time": "09:45 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T02:25:06+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-29T09:05:49+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48410_20261229_CLASSIC": {
       "movie": "Athimanoharam - Malayalam",
@@ -1723,9 +1723,9 @@
       "time": "09:50 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-28T19:46:42+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-29T09:05:49+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_18548_20261229_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1779,7 +1779,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T08:50:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18473_20261229_NORMAL": {
@@ -1900,6 +1900,50 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-29T08:50:48+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "MCSK_17989_20261229_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261229",
+      "time": "07:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T09:05:49+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17991_20261229_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261229",
+      "time": "10:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T09:05:49+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17990_20261229_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261229",
+      "time": "11:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T09:05:49+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17981_20261230_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "10:00 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T09:05:49+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
