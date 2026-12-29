@@ -1757,7 +1757,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T07:45:49+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18600_20261229_NORMAL": {
@@ -1800,9 +1800,9 @@
       "time": "10:20 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T00:19:25+05:30",
+      "alerted_at": "2026-12-29T08:20:49+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18567_20261229_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1812,7 +1812,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T00:19:25+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18597_20261229_NORMAL": {
