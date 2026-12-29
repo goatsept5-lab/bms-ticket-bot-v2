@@ -2339,9 +2339,9 @@
       "time": "11:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-29T16:10:29+05:30",
+      "alerted_at": "2026-12-29T21:40:28+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18604_20261230_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
