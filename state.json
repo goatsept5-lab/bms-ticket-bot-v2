@@ -1946,6 +1946,17 @@
       "alerted_at": "2026-12-29T09:05:49+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "INTO_94959_20261230_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20261230",
+      "time": "11:10 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-29T10:00:48+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
