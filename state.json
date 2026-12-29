@@ -227,8 +227,8 @@
       "time": "12:10 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-30T01:30:40+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48442_20261230_CLASSIC": {
@@ -733,8 +733,8 @@
       "time": "04:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48473_20261230_CLASSIC": {
@@ -1911,6 +1911,94 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:20:40+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95053_20270103_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "09:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95083_20270103_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "09:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95074_20270103_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95055_20270103_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95065_20270103_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95076_20270103_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95067_20270103_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95057_20270103_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270103",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-30T03:40:39+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
