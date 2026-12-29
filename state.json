@@ -227,9 +227,9 @@
       "time": "07:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-29T09:30:49+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-29T19:05:29+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48382_20261229_CLASSIC": {
       "movie": "King - Hindi",
@@ -2395,7 +2395,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:25:29+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18595_20261230_NORMAL": {
@@ -2406,7 +2406,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:50:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18569_20261230_NORMAL": {
@@ -2416,8 +2416,8 @@
       "time": "10:40 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-29T16:10:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T19:05:29+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18500_20261229_NORMAL": {
@@ -2472,7 +2472,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T18:40:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_18016_20261230_SPECIAL": {
@@ -2515,8 +2515,8 @@
       "time": "08:00 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-29T18:25:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-29T19:05:29+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "CBMC_18489_20261229_NORMAL": {
