@@ -2736,7 +2736,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48553_20270101_CLASSIC": {
@@ -3099,7 +3099,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48602_20270102_CLASSIC": {
@@ -3396,7 +3396,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48606_20270103_CLASSIC": {
@@ -3726,7 +3726,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T10:10:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18634_20261231_NORMAL": {
