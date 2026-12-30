@@ -8,7 +8,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:50:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48352_20261230_CLASSIC": {
@@ -723,7 +723,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T10:40:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48472_20261230_CLASSIC": {
@@ -1097,7 +1097,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-30T10:20:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49605_20261230_PEARL": {
@@ -3594,7 +3594,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:50:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18553_20261230_NORMAL": {
