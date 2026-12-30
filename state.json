@@ -2636,8 +2636,8 @@
       "time": "04:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T13:15:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T03:13:10+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17999_20261231_SPECIAL": {
