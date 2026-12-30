@@ -458,9 +458,9 @@
       "time": "03:30 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-26T17:05:39+05:30",
+      "alerted_at": "2026-12-30T13:30:51+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94929_20261230_EXECUTIVE": {
       "movie": "Thagappan - Tamil",
@@ -954,7 +954,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T19:50:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49603_20261230_PEARL": {
@@ -1636,7 +1636,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94999_20261231_EXECUTIVE": {
@@ -3704,7 +3704,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T10:10:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18646_20261231_NORMAL": {
