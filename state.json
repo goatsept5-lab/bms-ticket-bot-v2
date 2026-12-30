@@ -139,9 +139,9 @@
       "time": "06:20 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-25T21:56:20+05:30",
+      "alerted_at": "2026-12-30T16:20:52+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48339_20261230_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3924,7 +3924,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18017_20270101_SPECIAL": {
@@ -3935,7 +3935,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18022_20270101_SPECIAL": {
@@ -3946,7 +3946,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18032_20270101_SPECIAL": {
@@ -3968,7 +3968,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18023_20270101_SPECIAL": {
@@ -3979,7 +3979,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18033_20270101_SPECIAL": {
@@ -3990,7 +3990,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18024_20270101_SPECIAL": {
@@ -4001,7 +4001,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18019_20270101_SPECIAL": {
@@ -4012,7 +4012,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18034_20270101_SPECIAL": {
@@ -4069,6 +4069,17 @@
       "alerted_at": "2026-12-30T16:15:53+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18534_20261230_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261230",
+      "time": "05:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:20:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
