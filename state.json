@@ -1096,9 +1096,9 @@
       "time": "01:15 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-30T11:01:00+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-30T11:16:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "ACON_49605_20261230_PEARL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3484,7 +3484,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T10:30:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18601_20261230_NORMAL": {
