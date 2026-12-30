@@ -128,9 +128,9 @@
       "time": "04:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-25T21:56:20+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-30T16:00:51+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48385_20261230_CLASSIC": {
       "movie": "King - Hindi",
@@ -3780,8 +3780,8 @@
       "time": "10:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2026-12-30T11:26:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T16:00:51+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49671_20261230_PEARL": {
@@ -3901,8 +3901,8 @@
       "time": "04:40 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T15:45:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T16:00:51+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
