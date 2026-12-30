@@ -238,9 +238,9 @@
       "time": "12:15 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-26T01:40:06+05:30",
+      "alerted_at": "2026-12-30T10:15:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48443_20261230_CLASSIC": {
       "movie": "King (Tamil) - Tamil",
@@ -392,9 +392,9 @@
       "time": "12:15 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T17:05:39+05:30",
+      "alerted_at": "2026-12-30T10:15:59+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94928_20261230_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
