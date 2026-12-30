@@ -965,7 +965,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-29T20:35:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49604_20261230_PEARL": {
@@ -3495,7 +3495,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:35:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18508_20261230_NORMAL": {
@@ -3660,6 +3660,17 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T09:15:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48475_20261230_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20261230",
+      "time": "03:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T09:30:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
