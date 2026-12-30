@@ -381,9 +381,9 @@
       "time": "12:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-26T17:05:39+05:30",
+      "alerted_at": "2026-12-30T10:00:58+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94933_20261230_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
@@ -404,7 +404,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:45:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94912_20261230_EXECUTIVE": {
@@ -3550,7 +3550,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:35:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18528_20261230_NORMAL": {
@@ -3572,7 +3572,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:45:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18530_20261230_NORMAL": {
@@ -3671,7 +3671,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T09:45:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
