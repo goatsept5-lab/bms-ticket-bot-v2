@@ -954,7 +954,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T21:43:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49603_20261230_PEARL": {
@@ -1427,7 +1427,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94992_20261231_EXECUTIVE": {
@@ -1504,7 +1504,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94998_20261231_EXECUTIVE": {
@@ -4848,7 +4848,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-30T21:43:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245562_20261230_SECOND CLASS": {
@@ -4870,7 +4870,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-30T21:43:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245557_20261230_SECOND CLASS": {
@@ -4925,7 +4925,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-30T21:43:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245782_20261230_SECOND CLASS": {
@@ -5080,6 +5080,17 @@
       "price": 59.43,
       "alerted_at": "2026-12-30T21:43:10+05:30",
       "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18531_20261230_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261230",
+      "time": "11:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T22:13:10+05:30",
+      "sold_out": false,
       "soon_alerted": true
     }
   },
