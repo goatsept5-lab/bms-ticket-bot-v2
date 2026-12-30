@@ -668,7 +668,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-29T19:50:28+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_17987_20261230_SPECIAL": {
@@ -799,9 +799,9 @@
       "time": "08:50 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-29T12:45:49+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-30T08:20:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94955_20261230_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
