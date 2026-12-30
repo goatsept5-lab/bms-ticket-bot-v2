@@ -1801,7 +1801,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T22:03:11+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95038_20270102_EXECUTIVE": {
@@ -5090,7 +5090,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T22:13:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     }
   },
