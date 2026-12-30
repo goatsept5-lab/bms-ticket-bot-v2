@@ -568,9 +568,9 @@
       "time": "10:10 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-26T17:05:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-30T21:53:10+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94915_20261230_EXECUTIVE": {
       "movie": "Dada - Telugu",
@@ -1438,7 +1438,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94986_20261231_EXECUTIVE": {
@@ -1801,7 +1801,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:20:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95038_20270102_EXECUTIVE": {
