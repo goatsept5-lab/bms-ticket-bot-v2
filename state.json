@@ -459,7 +459,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-30T13:30:51+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94929_20261230_EXECUTIVE": {
@@ -536,7 +536,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T15:45:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94926_20261230_EXECUTIVE": {
@@ -3904,6 +3904,171 @@
       "alerted_at": "2026-12-30T16:00:51+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "MCSK_17972_20261230_SPECIAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261230",
+      "time": "03:40 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18036_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "09:00 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18017_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "10:00 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18022_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "10:10 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18032_20270101_SPECIAL": {
+      "movie": "Kabali - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "12:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18018_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "01:15 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18023_20270101_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "01:25 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18033_20270101_SPECIAL": {
+      "movie": "Navoria - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "03:35 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18024_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "04:10 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18019_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "04:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18034_20270101_SPECIAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "06:50 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18025_20270101_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "07:30 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18020_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "07:45 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18026_20270101_SPECIAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "10:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18021_20270101_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270101",
+      "time": "11:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T16:15:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
