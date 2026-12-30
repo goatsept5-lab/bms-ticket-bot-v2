@@ -525,7 +525,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T18:25:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_94935_20261230_EXECUTIVE": {
@@ -5023,9 +5023,9 @@
       "time": "08:30 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-30T18:20:52+05:30",
+      "alerted_at": "2026-12-30T18:30:53+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48568_20270101_CLASSIC": {
       "movie": "Jumanji: Open World - English",
