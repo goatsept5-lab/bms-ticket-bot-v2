@@ -30,7 +30,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T19:21:19+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48354_20261230_CLASSIC": {
@@ -206,7 +206,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:50:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48414_20261230_CLASSIC": {
@@ -525,7 +525,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T08:50:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94935_20261230_EXECUTIVE": {
@@ -722,8 +722,8 @@
       "time": "12:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-28T13:01:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T10:30:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48472_20261230_CLASSIC": {
@@ -3483,9 +3483,9 @@
       "time": "11:00 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T08:35:58+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-30T10:30:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "CBMC_18601_20261230_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
