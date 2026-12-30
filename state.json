@@ -162,7 +162,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-25T21:56:20+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48340_20261230_CLASSIC": {
@@ -524,8 +524,8 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94935_20261230_EXECUTIVE": {
@@ -1624,8 +1624,8 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_94983_20261231_EXECUTIVE": {
@@ -4408,7 +4408,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18081_20270104_SPECIAL": {
@@ -4419,7 +4419,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18090_20270104_SPECIAL": {
@@ -4430,7 +4430,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18082_20270104_SPECIAL": {
@@ -4441,7 +4441,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18091_20270104_SPECIAL": {
@@ -4452,7 +4452,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18083_20270104_SPECIAL": {
@@ -4463,7 +4463,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18079_20270104_SPECIAL": {
@@ -4474,7 +4474,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18092_20270104_SPECIAL": {
@@ -4485,7 +4485,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18084_20270104_SPECIAL": {
@@ -4496,7 +4496,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18080_20270104_SPECIAL": {
@@ -4507,7 +4507,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18105_20270105_SPECIAL": {
@@ -4518,7 +4518,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18097_20270105_SPECIAL": {
@@ -4529,7 +4529,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18093_20270105_SPECIAL": {
@@ -4540,7 +4540,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18106_20270105_SPECIAL": {
@@ -4551,7 +4551,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18098_20270105_SPECIAL": {
@@ -4562,7 +4562,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18094_20270105_SPECIAL": {
@@ -4573,7 +4573,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18107_20270105_SPECIAL": {
@@ -4584,7 +4584,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18099_20270105_SPECIAL": {
@@ -4595,7 +4595,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18095_20270105_SPECIAL": {
@@ -4606,7 +4606,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18108_20270105_SPECIAL": {
@@ -4617,7 +4617,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18100_20270105_SPECIAL": {
@@ -4628,7 +4628,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18096_20270105_SPECIAL": {
@@ -4639,6 +4639,369 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T17:00:52+05:30",
+      "sold_out": true,
+      "soon_alerted": false
+    },
+    "MAYJ_245330_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "05:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245503_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "05:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245776_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "06:10 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245491_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "06:10 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245556_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "06:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245511_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "06:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245559_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "06:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245561_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "06:45 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245640_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "07:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245861_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "07:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245564_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "07:45 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245572_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "08:15 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245781_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "08:15 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245550_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "08:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245295_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "08:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245331_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "08:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245504_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "09:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245633_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "10:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245492_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "10:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245562_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "10:05 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245512_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "10:15 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245557_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "10:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245560_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "10:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245574_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:00 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245641_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:05 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245565_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:15 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245782_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:35 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245573_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:35 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245296_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245551_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245862_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245332_20261230_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20261230",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_17996_20261231_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20261231",
+      "time": "10:00 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-30T17:10:52+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
