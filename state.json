@@ -403,9 +403,9 @@
       "time": "12:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T08:45:58+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2026-12-30T11:26:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_94912_20261230_EXECUTIVE": {
       "movie": "Dada - Telugu",
@@ -1097,7 +1097,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-30T11:16:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49605_20261230_PEARL": {
@@ -3759,6 +3759,39 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T10:10:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49669_20261230_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261230",
+      "time": "04:25 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-30T11:26:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49606_20261230_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261230",
+      "time": "10:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-30T11:26:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49671_20261230_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261230",
+      "time": "11:15 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-30T11:26:00+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
