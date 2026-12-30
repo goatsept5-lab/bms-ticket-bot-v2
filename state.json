@@ -338,7 +338,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-26T01:40:06+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94932_20261230_EXECUTIVE": {
@@ -3792,7 +3792,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2026-12-30T11:26:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18001_20261231_SPECIAL": {
