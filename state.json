@@ -4243,7 +4243,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-31T18:48:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245788_20261231_SECOND CLASS": {
@@ -4616,8 +4616,8 @@
       "time": "09:30 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T17:48:01+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T19:18:01+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18812_20270101_NORMAL": {
