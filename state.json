@@ -117,8 +117,8 @@
       "time": "09:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-29T21:10:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T14:01:44+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48519_20261231_CLASSIC": {
@@ -370,8 +370,8 @@
       "time": "10:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-31T12:46:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T14:01:44+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48491_20261231_CLASSIC": {
@@ -679,7 +679,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-31T13:26:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94984_20261231_EXECUTIVE": {
@@ -3616,7 +3616,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T11:56:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18690_20270101_NORMAL": {
@@ -3649,7 +3649,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T13:31:48+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18701_20261231_NORMAL": {
@@ -3803,6 +3803,39 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T13:46:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18614_20261231_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261231",
+      "time": "02:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T14:01:44+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "INTO_95115_20270102_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270102",
+      "time": "07:35 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T14:01:44+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48688_20270103_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270103",
+      "time": "09:15 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T14:01:44+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
