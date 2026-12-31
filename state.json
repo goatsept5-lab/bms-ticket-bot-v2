@@ -294,7 +294,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2026-12-31T16:23:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48522_20261231_CLASSIC": {
@@ -4826,8 +4826,74 @@
       "category": "NORMAL",
       "price": 61.74,
       "alerted_at": "2026-12-31T17:53:00+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "ACON_49623_20261231_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261231",
+      "time": "07:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-31T19:08:01+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "ACON_49675_20261231_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20261231",
+      "time": "08:25 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2026-12-31T19:08:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "PVHR_48716_20270101_CLASSIC": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270101",
+      "time": "10:55 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T19:08:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18037_20270102_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270102",
+      "time": "10:00 AM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T19:08:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48717_20270102_CLASSIC": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270102",
+      "time": "10:55 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T19:08:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48718_20270103_CLASSIC": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270103",
+      "time": "10:55 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T19:08:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
