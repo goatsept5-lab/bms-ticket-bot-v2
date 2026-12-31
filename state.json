@@ -51,8 +51,8 @@
       "time": "06:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-29T20:50:29+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T08:26:21+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48513_20261231_CLASSIC": {
@@ -2625,8 +2625,8 @@
       "time": "04:15 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T13:15:51+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T08:26:21+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_17998_20261231_SPECIAL": {
@@ -3462,7 +3462,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T22:48:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18662_20261231_NORMAL": {
