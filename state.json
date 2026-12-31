@@ -73,9 +73,9 @@
       "time": "09:10 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-29T21:10:29+05:30",
+      "alerted_at": "2026-12-31T07:11:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48534_20261231_CLASSIC": {
       "movie": "Kabali - Tamil",
@@ -161,9 +161,9 @@
       "time": "09:10 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T14:30:51+05:30",
+      "alerted_at": "2026-12-31T07:11:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48527_20261231_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3439,9 +3439,9 @@
       "time": "09:10 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T22:48:10+05:30",
+      "alerted_at": "2026-12-31T07:11:21+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18654_20261231_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
