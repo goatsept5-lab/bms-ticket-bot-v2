@@ -623,8 +623,8 @@
       "time": "07:00 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-31T17:13:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T18:48:00+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_94983_20261231_EXECUTIVE": {
@@ -1548,7 +1548,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48541_20270101_CLASSIC": {
@@ -2680,8 +2680,8 @@
       "time": "09:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T18:48:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18017_20270101_SPECIAL": {
@@ -2691,8 +2691,8 @@
       "time": "10:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T18:48:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18022_20270101_SPECIAL": {
@@ -3803,7 +3803,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T13:46:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18614_20261231_NORMAL": {
@@ -4012,7 +4012,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T18:38:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245576_20261231_SECOND CLASS": {
@@ -4100,7 +4100,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-31T16:13:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245787_20261231_SECOND CLASS": {
@@ -4111,7 +4111,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-31T16:33:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245636_20261231_SECOND CLASS": {
@@ -4232,7 +4232,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245598_20261231_SECOND CLASS": {
@@ -4242,9 +4242,9 @@
       "time": "08:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
+      "alerted_at": "2026-12-31T18:48:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245788_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4419,7 +4419,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95125_20270102_EXECUTIVE": {
@@ -4529,7 +4529,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95121_20270103_EXECUTIVE": {
@@ -4617,7 +4617,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T17:48:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18812_20270101_NORMAL": {
@@ -4815,7 +4815,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-31T17:38:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18621_20261231_NORMAL": {
@@ -4830,5 +4830,5 @@
       "soon_alerted": true
     }
   },
-  "fail_streak": 1
+  "fail_streak": 0
 }
