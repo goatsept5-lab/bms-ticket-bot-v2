@@ -337,8 +337,8 @@
       "time": "07:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T16:28:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48523_20261231_CLASSIC": {
@@ -590,9 +590,9 @@
       "time": "06:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T16:28:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94978_20261231_EXECUTIVE": {
       "movie": "Thagappan - Tamil",
@@ -4707,6 +4707,17 @@
       "alerted_at": "2026-12-31T16:18:00+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18633_20261231_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261231",
+      "time": "05:25 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T16:28:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
