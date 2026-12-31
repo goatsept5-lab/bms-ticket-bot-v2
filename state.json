@@ -4187,9 +4187,9 @@
       "time": "08:00 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
+      "alerted_at": "2026-12-31T18:03:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245797_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4198,9 +4198,9 @@
       "time": "08:00 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
+      "alerted_at": "2026-12-31T18:03:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245792_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4209,9 +4209,9 @@
       "time": "08:00 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
+      "alerted_at": "2026-12-31T18:03:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245516_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4220,9 +4220,9 @@
       "time": "08:00 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
+      "alerted_at": "2026-12-31T18:03:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245802_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4760,7 +4760,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2026-12-31T16:58:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48713_20270102_CLASSIC": {
