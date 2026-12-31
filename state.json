@@ -371,7 +371,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T14:01:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48491_20261231_CLASSIC": {
@@ -3571,8 +3571,8 @@
       "time": "08:45 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T11:56:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T14:16:44+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18688_20270101_NORMAL": {
@@ -3814,7 +3814,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T14:01:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95115_20270102_EXECUTIVE": {
@@ -3902,6 +3902,28 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-31T14:06:44+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95117_20270101_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270101",
+      "time": "08:40 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T14:16:44+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95118_20270101_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270101",
+      "time": "10:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T14:16:44+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
