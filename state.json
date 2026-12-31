@@ -52,7 +52,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T08:26:21+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48513_20261231_CLASSIC": {
@@ -249,8 +249,8 @@
       "time": "03:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T12:46:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48516_20261231_CLASSIC": {
@@ -370,8 +370,8 @@
       "time": "10:20 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T12:46:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48491_20261231_CLASSIC": {
@@ -3582,8 +3582,8 @@
       "time": "09:50 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T11:56:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T12:46:45+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18794_20270101_NORMAL": {
@@ -3662,6 +3662,39 @@
       "alerted_at": "2026-12-31T12:11:44+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "PVHR_48672_20270101_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270101",
+      "time": "06:15 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T12:46:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48671_20270101_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270101",
+      "time": "06:25 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T12:46:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48668_20270102_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270102",
+      "time": "06:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T12:46:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
