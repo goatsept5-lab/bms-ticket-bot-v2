@@ -172,9 +172,9 @@
       "time": "10:00 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T08:01:22+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48488_20261231_CLASSIC": {
       "movie": "King - Hindi",
@@ -3373,9 +3373,9 @@
       "time": "10:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T17:10:52+05:30",
+      "alerted_at": "2026-12-31T08:01:22+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48568_20270101_CLASSIC": {
       "movie": "Jumanji: Open World - English",
