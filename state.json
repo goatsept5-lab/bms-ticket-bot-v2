@@ -4617,7 +4617,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T16:18:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18812_20270101_NORMAL": {
@@ -4806,6 +4806,17 @@
       "alerted_at": "2026-12-31T17:28:00+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18630_20261231_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261231",
+      "time": "06:25 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2026-12-31T17:38:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
