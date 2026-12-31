@@ -3429,7 +3429,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T06:36:22+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18651_20261231_NORMAL": {
@@ -3451,7 +3451,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T22:48:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18650_20261231_NORMAL": {
@@ -3484,7 +3484,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-30T22:48:10+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
