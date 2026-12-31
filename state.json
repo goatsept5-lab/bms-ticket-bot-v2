@@ -40,9 +40,9 @@
       "time": "03:10 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-31T12:36:44+05:30",
+      "alerted_at": "2026-12-31T13:11:44+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48512_20261231_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -535,9 +535,9 @@
       "time": "03:10 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T13:11:44+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94979_20261231_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
@@ -679,7 +679,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-31T12:36:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_94984_20261231_EXECUTIVE": {
@@ -1569,8 +1569,8 @@
       "time": "12:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T13:11:44+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48552_20270101_CLASSIC": {
@@ -3583,7 +3583,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T12:46:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18794_20270101_NORMAL": {
@@ -3726,6 +3726,17 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T13:01:45+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48673_20270101_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270101",
+      "time": "08:30 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T13:11:44+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
