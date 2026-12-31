@@ -667,9 +667,9 @@
       "time": "10:00 PM",
       "category": "EXECUTIVE",
       "price": 66.74,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T20:08:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94991_20261231_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2823,8 +2823,8 @@
       "time": "11:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T10:06:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T20:08:01+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18052_20270102_SPECIAL": {
@@ -4286,8 +4286,8 @@
       "time": "10:30 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T20:08:01+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245578_20261231_SECOND CLASS": {
@@ -4969,6 +4969,28 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T19:48:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95002_20270101_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270101",
+      "time": "09:05 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-31T20:08:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95058_20270102_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270102",
+      "time": "09:05 AM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2026-12-31T20:08:01+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
