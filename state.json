@@ -4253,9 +4253,9 @@
       "time": "10:00 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T15:58:00+05:30",
+      "alerted_at": "2026-12-31T20:03:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245890_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4265,7 +4265,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245484_20261231_SECOND CLASS": {
@@ -4287,7 +4287,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245578_20261231_SECOND CLASS": {
