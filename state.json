@@ -106,9 +106,9 @@
       "time": "06:45 PM",
       "category": "CLASSIC",
       "price": 54.12,
-      "alerted_at": "2026-12-29T21:10:29+05:30",
+      "alerted_at": "2026-12-31T16:48:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48507_20261231_CLASSIC": {
       "movie": "Thagappan - Tamil",
@@ -315,9 +315,9 @@
       "time": "06:45 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T16:48:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48517_20261231_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4650,7 +4650,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T16:18:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18724_20270102_NORMAL": {
@@ -4718,6 +4718,39 @@
       "alerted_at": "2026-12-31T16:28:00+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "PVHR_48709_20270103_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270103",
+      "time": "09:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T16:48:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48710_20270103_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270103",
+      "time": "12:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T16:48:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48715_20270103_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270103",
+      "time": "12:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T16:48:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
