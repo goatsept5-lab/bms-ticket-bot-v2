@@ -700,9 +700,9 @@
       "time": "10:50 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T21:18:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_94966_20261231_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -711,9 +711,9 @@
       "time": "11:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-30T00:10:39+05:30",
+      "alerted_at": "2026-12-31T21:18:00+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95021_20270101_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1273,7 +1273,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95020_20270101_EXECUTIVE": {
@@ -2702,8 +2702,8 @@
       "time": "10:10 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T16:18:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T21:18:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18032_20270101_SPECIAL": {
@@ -2768,8 +2768,8 @@
       "time": "04:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T21:18:00+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18034_20270101_SPECIAL": {
@@ -4253,8 +4253,8 @@
       "time": "10:00 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2026-12-31T20:03:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2026-12-31T21:18:00+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MAYJ_245890_20261231_SECOND CLASS": {
@@ -4993,6 +4993,17 @@
       "alerted_at": "2026-12-31T20:08:01+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18639_20261231_NORMAL": {
+      "movie": "Mr Bhaarath - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20261231",
+      "time": "10:10 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2026-12-31T21:18:00+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
