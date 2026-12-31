@@ -4011,9 +4011,9 @@
       "time": "08:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T17:48:01+05:30",
+      "alerted_at": "2026-12-31T18:38:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245576_20261231_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
