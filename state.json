@@ -2670,7 +2670,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-01T06:48:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48674_20270101_CLASSIC": {
@@ -3230,8 +3230,8 @@
       "time": "09:50 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T05:53:07+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T09:33:07+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18797_20270102_NORMAL": {
@@ -3527,8 +3527,8 @@
       "time": "01:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T04:27:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T09:33:07+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245613_20270101_SECOND CLASS": {
