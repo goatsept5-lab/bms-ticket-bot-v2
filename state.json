@@ -4628,7 +4628,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T23:20:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49693_20270102_PEARL": {
