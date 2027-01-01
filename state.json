@@ -887,9 +887,9 @@
       "time": "12:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T04:45:39+05:30",
+      "alerted_at": "2027-01-01T10:58:07+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48543_20270101_CLASSIC": {
       "movie": "King - Hindi",
@@ -3627,7 +3627,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:48:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245910_20270101_SECOND CLASS": {
@@ -3638,7 +3638,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:48:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245905_20270101_SECOND CLASS": {
@@ -4001,6 +4001,50 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T10:28:08+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245918_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "01:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T10:58:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245919_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "05:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T10:58:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245914_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "08:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T10:58:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245915_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "08:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T10:58:07+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
