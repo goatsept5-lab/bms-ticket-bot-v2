@@ -85,7 +85,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:38:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95038_20270102_EXECUTIVE": {
@@ -976,7 +976,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2027-01-01T15:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48542_20270101_CLASSIC": {
@@ -2164,7 +2164,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T10:16:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18059_20270103_SPECIAL": {
@@ -2691,8 +2691,8 @@
       "time": "10:25 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2027-01-01T14:48:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T16:08:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48673_20270101_CLASSIC": {
@@ -4144,7 +4144,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T15:38:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18770_20270101_NORMAL": {
@@ -4529,6 +4529,39 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49691_20270101_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270101",
+      "time": "07:55 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T16:08:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49716_20270101_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270101",
+      "time": "08:20 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T16:08:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18816_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "07:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T16:08:52+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
