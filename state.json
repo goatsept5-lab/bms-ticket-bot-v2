@@ -41,7 +41,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-01T14:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95023_20270101_EXECUTIVE": {
@@ -1273,7 +1273,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48582_20270102_CLASSIC": {
@@ -2692,7 +2692,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-01T14:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48673_20270101_CLASSIC": {
@@ -4221,6 +4221,314 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18700_20270101_NORMAL": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "05:05 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18687_20270101_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "06:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245683_20270101_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "05:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245759_20270101_SECOND CLASS": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "05:20 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245655_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:30 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245856_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245670_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:50 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245921_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:55 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245846_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:57 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245839_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:58 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245836_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245842_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245882_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245889_20270101_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270101",
+      "time": "11:59 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18814_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "12:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18815_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "04:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18726_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "04:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18727_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18817_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18728_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18761_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "08:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18850_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "08:25 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18751_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "08:45 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18803_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "09:10 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18818_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "09:30 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18756_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "09:50 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18804_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "10:20 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18762_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "11:15 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:58:52+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
