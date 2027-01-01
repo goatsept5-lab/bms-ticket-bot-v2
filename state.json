@@ -4067,7 +4067,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T14:43:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18848_20270101_NORMAL": {
@@ -4133,7 +4133,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T14:28:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49706_20270101_PEARL": {
