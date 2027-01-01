@@ -3231,7 +3231,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T09:33:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18797_20270102_NORMAL": {
@@ -4045,6 +4045,28 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T10:58:07+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18684_20270101_NORMAL": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "12:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T11:03:08+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49690_20270101_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270101",
+      "time": "04:40 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T11:03:08+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
