@@ -788,8 +788,8 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2027-01-01T15:18:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "INTO_95035_20270101_EXECUTIVE": {
@@ -975,8 +975,8 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48542_20270101_CLASSIC": {
@@ -1086,7 +1086,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48566_20270101_CLASSIC": {
@@ -3418,7 +3418,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T19:48:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18127_20270103_SPECIAL": {
@@ -3946,7 +3946,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245617_20270101_SECOND CLASS": {
@@ -3957,7 +3957,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245810_20270101_SECOND CLASS": {
@@ -4157,6 +4157,72 @@
       "alerted_at": "2027-01-01T14:43:53+05:30",
       "sold_out": true,
       "soon_alerted": true
+    },
+    "CBMC_18681_20270101_NORMAL": {
+      "movie": "Reality - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18729_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "08:00 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18849_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "08:25 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18719_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "08:45 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18796_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "09:10 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18813_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "09:30 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T15:48:52+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
