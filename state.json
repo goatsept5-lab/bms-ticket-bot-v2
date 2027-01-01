@@ -62,9 +62,9 @@
       "time": "07:20 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T03:20:40+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-01T18:58:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_95007_20270101_EXECUTIVE": {
       "movie": "King - Hindi",
@@ -96,7 +96,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:20:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95039_20270102_EXECUTIVE": {
@@ -1910,8 +1910,8 @@
       "time": "07:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T18:28:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T18:58:53+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_18020_20270101_SPECIAL": {
@@ -4188,7 +4188,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18719_20270102_NORMAL": {
@@ -4243,7 +4243,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2027-01-01T16:43:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245683_20270101_SECOND CLASS": {
@@ -4319,8 +4319,8 @@
       "time": "11:57 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T18:58:53+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245839_20270101_SECOND CLASS": {
@@ -4386,7 +4386,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18815_20270102_NORMAL": {
@@ -4418,8 +4418,8 @@
       "time": "07:35 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T18:58:53+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18817_20270102_NORMAL": {
@@ -4430,7 +4430,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18728_20270102_NORMAL": {
