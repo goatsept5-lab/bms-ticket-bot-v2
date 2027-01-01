@@ -4066,8 +4066,8 @@
       "time": "04:40 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T11:03:08+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T14:38:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18848_20270101_NORMAL": {
@@ -4133,6 +4133,17 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T14:28:53+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49706_20270101_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270101",
+      "time": "05:00 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T14:38:52+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
