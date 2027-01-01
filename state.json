@@ -788,9 +788,9 @@
       "time": "03:25 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T04:40:40+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-01T13:43:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_95035_20270101_EXECUTIVE": {
       "movie": "Navoria - Tamil",
@@ -888,7 +888,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-01T10:58:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48543_20270101_CLASSIC": {
@@ -3781,7 +3781,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245893_20270101_SECOND CLASS": {
@@ -3847,7 +3847,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245654_20270101_SECOND CLASS": {
@@ -3891,7 +3891,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245894_20270101_SECOND CLASS": {
