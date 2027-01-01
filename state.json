@@ -2692,7 +2692,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-01T14:08:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48673_20270101_CLASSIC": {
@@ -3362,8 +3362,8 @@
       "time": "10:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-31T19:08:01+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T14:33:53+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18037_20270102_SPECIAL": {
