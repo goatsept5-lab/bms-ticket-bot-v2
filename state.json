@@ -909,9 +909,9 @@
       "time": "03:50 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-01T14:43:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "PVHR_48559_20270101_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1955,7 +1955,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T14:03:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18042_20270102_SPECIAL": {
@@ -3275,7 +3275,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T16:18:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48709_20270103_CLASSIC": {
@@ -3968,7 +3968,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245825_20270101_SECOND CLASS": {
@@ -4034,7 +4034,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T10:58:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245915_20270101_SECOND CLASS": {
@@ -4045,7 +4045,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T10:58:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18684_20270101_NORMAL": {
@@ -4066,9 +4066,9 @@
       "time": "04:40 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T14:38:52+05:30",
+      "alerted_at": "2027-01-01T14:43:53+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18848_20270101_NORMAL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4146,6 +4146,17 @@
       "alerted_at": "2027-01-01T14:38:52+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18770_20270101_NORMAL": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "03:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T14:43:53+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
