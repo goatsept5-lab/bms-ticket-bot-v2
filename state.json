@@ -3825,7 +3825,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245616_20270101_SECOND CLASS": {
@@ -3979,7 +3979,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245916_20270101_SECOND CLASS": {
@@ -4133,7 +4133,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T15:03:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49706_20270101_PEARL": {
