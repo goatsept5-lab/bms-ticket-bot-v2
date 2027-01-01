@@ -1911,7 +1911,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:28:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_18020_20270101_SPECIAL": {
@@ -4220,8 +4220,8 @@
       "time": "09:30 AM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T15:48:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T18:48:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18700_20270101_NORMAL": {
@@ -4320,7 +4320,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245839_20270101_SECOND CLASS": {
@@ -4419,7 +4419,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18817_20270102_NORMAL": {
