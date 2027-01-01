@@ -4407,8 +4407,8 @@
       "time": "04:20 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T17:58:53+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18727_20270102_NORMAL": {
@@ -4584,7 +4584,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T17:08:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     }
   },
