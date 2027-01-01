@@ -1954,8 +1954,8 @@
       "time": "09:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T01:17:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T14:03:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18042_20270102_SPECIAL": {
@@ -3924,7 +3924,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245845_20270101_SECOND CLASS": {
