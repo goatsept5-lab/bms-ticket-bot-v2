@@ -2174,8 +2174,8 @@
       "time": "04:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T10:16:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T15:23:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18075_20270103_SPECIAL": {
@@ -4132,8 +4132,8 @@
       "time": "05:25 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T15:03:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T15:23:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49706_20270101_PEARL": {
