@@ -3428,8 +3428,8 @@
       "time": "03:35 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T19:48:00+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T11:18:08+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18128_20270104_SPECIAL": {
@@ -4012,7 +4012,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T10:58:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245919_20270101_SECOND CLASS": {
@@ -4067,6 +4067,28 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T11:03:08+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18848_20270101_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "01:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T11:18:08+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18785_20270101_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T11:18:08+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
