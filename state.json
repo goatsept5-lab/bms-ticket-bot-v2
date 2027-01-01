@@ -8,7 +8,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-01T08:38:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95026_20270101_EXECUTIVE": {
@@ -3473,7 +3473,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-01T07:08:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95058_20270102_EXECUTIVE": {
@@ -3615,9 +3615,9 @@
       "time": "10:40 AM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-01T08:28:07+05:30",
+      "alerted_at": "2027-01-01T08:43:07+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245880_20270101_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
