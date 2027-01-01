@@ -74,7 +74,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-01T22:00:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95025_20270101_EXECUTIVE": {
@@ -668,7 +668,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95106_20270102_EXECUTIVE": {
@@ -4331,7 +4331,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T22:00:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245836_20270101_SECOND CLASS": {
@@ -4628,7 +4628,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T22:45:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49693_20270102_PEARL": {
@@ -4727,6 +4727,39 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T22:45:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18878_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "09:50 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T23:00:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18731_20270102_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "02:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T23:00:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18760_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T23:00:00+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
