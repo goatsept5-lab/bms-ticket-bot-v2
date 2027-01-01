@@ -789,7 +789,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-01T13:43:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95035_20270101_EXECUTIVE": {
@@ -4100,7 +4100,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2027-01-01T13:28:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245920_20270101_SECOND CLASS": {
