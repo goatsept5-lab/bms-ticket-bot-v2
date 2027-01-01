@@ -63,7 +63,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:58:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95007_20270101_EXECUTIVE": {
@@ -73,9 +73,9 @@
       "time": "10:10 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-30T03:20:40+05:30",
+      "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95025_20270101_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -349,7 +349,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:55:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95078_20270102_EXECUTIVE": {
@@ -393,7 +393,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:55:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95071_20270102_EXECUTIVE": {
@@ -613,7 +613,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-01T16:28:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95004_20270101_EXECUTIVE": {
@@ -657,7 +657,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2026-12-30T04:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95088_20270102_EXECUTIVE": {
@@ -701,7 +701,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-01T16:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95090_20270102_EXECUTIVE": {
@@ -965,7 +965,7 @@
       "category": "CLASSIC",
       "price": 54.12,
       "alerted_at": "2027-01-01T16:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48545_20270101_CLASSIC": {
@@ -1031,7 +1031,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-01T17:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48575_20270101_CLASSIC": {
@@ -1042,7 +1042,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:45:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48573_20270101_CLASSIC": {
@@ -1074,9 +1074,9 @@
       "time": "10:40 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-30T04:45:39+05:30",
+      "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48555_20270101_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -1306,7 +1306,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48623_20270102_CLASSIC": {
@@ -1900,7 +1900,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:23:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_18025_20270101_SPECIAL": {
@@ -1911,7 +1911,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:58:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MCSK_18020_20270101_SPECIAL": {
@@ -1955,7 +1955,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T14:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18042_20270102_SPECIAL": {
@@ -2691,9 +2691,9 @@
       "time": "10:25 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2027-01-01T16:08:52+05:30",
+      "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48673_20270101_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2923,7 +2923,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48698_20270102_CLASSIC": {
@@ -3022,7 +3022,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48695_20270103_CLASSIC": {
@@ -3066,7 +3066,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48704_20270103_CLASSIC": {
@@ -3077,7 +3077,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48694_20270103_CLASSIC": {
@@ -3902,7 +3902,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T18:43:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245881_20270101_SECOND CLASS": {
@@ -4199,7 +4199,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18796_20270102_NORMAL": {
@@ -4210,7 +4210,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18813_20270102_NORMAL": {
@@ -4221,7 +4221,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:48:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18700_20270101_NORMAL": {
@@ -4276,7 +4276,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245856_20270101_SECOND CLASS": {
@@ -4286,9 +4286,9 @@
       "time": "11:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245670_20270101_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4309,7 +4309,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245846_20270101_SECOND CLASS": {
@@ -4320,7 +4320,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T18:58:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245839_20270101_SECOND CLASS": {
@@ -4330,9 +4330,9 @@
       "time": "11:58 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-01T15:58:52+05:30",
+      "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245836_20270101_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4342,7 +4342,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245842_20270101_SECOND CLASS": {
@@ -4353,7 +4353,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245882_20270101_SECOND CLASS": {
@@ -4364,7 +4364,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245889_20270101_SECOND CLASS": {
@@ -4375,7 +4375,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18814_20270102_NORMAL": {
@@ -4408,7 +4408,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T17:58:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18727_20270102_NORMAL": {
@@ -4419,7 +4419,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:58:53+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18817_20270102_NORMAL": {
@@ -4441,7 +4441,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T18:23:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18761_20270103_NORMAL": {
@@ -4496,7 +4496,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18756_20270103_NORMAL": {
@@ -4507,7 +4507,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18804_20270103_NORMAL": {
@@ -4529,7 +4529,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49691_20270101_PEARL": {
@@ -4594,7 +4594,95 @@
       "time": "10:25 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2027-01-01T18:33:52+05:30",
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18673_20270101_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "09:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18676_20270101_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270101",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49707_20270101_PEARL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270101",
+      "time": "11:30 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "ACON_49693_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "10:15 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49728_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "10:30 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49694_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "01:25 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49729_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "01:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18822_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "10:30 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
