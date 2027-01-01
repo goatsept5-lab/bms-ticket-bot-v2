@@ -1801,7 +1801,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2026-12-31T18:48:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18017_20270101_SPECIAL": {
