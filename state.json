@@ -964,9 +964,9 @@
       "time": "06:55 PM",
       "category": "CLASSIC",
       "price": 54.12,
-      "alerted_at": "2026-12-30T04:45:39+05:30",
+      "alerted_at": "2027-01-01T16:58:52+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48545_20270101_CLASSIC": {
       "movie": "King - Hindi",
