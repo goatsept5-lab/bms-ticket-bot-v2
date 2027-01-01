@@ -976,7 +976,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2027-01-01T17:08:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48542_20270101_CLASSIC": {
@@ -4298,7 +4298,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245921_20270101_SECOND CLASS": {
@@ -4573,7 +4573,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T17:08:52+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18698_20270101_NORMAL": {
