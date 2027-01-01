@@ -612,9 +612,9 @@
       "time": "06:20 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-30T04:30:39+05:30",
+      "alerted_at": "2027-01-01T16:28:53+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95004_20270101_EXECUTIVE": {
       "movie": "Mysaa - Telugu",
@@ -701,7 +701,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:30:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95090_20270102_EXECUTIVE": {
@@ -975,8 +975,8 @@
       "time": "07:00 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2027-01-01T15:48:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T16:28:53+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48542_20270101_CLASSIC": {
@@ -3836,7 +3836,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-01T08:28:07+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245809_20270101_SECOND CLASS": {
