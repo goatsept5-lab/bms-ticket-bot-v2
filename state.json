@@ -700,8 +700,8 @@
       "time": "12:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T04:30:39+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T16:48:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_95090_20270102_EXECUTIVE": {
@@ -1965,8 +1965,8 @@
       "time": "10:10 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-31T10:06:44+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T16:48:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18053_20270102_SPECIAL": {
