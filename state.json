@@ -1899,9 +1899,9 @@
       "time": "06:50 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:15:53+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-01T18:23:52+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MCSK_18025_20270101_SPECIAL": {
       "movie": "Love Bite - Tamil",
@@ -4440,8 +4440,8 @@
       "time": "10:50 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-01T15:58:52+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-01T18:23:52+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18761_20270103_NORMAL": {
