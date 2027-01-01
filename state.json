@@ -4685,6 +4685,28 @@
       "alerted_at": "2027-01-01T22:00:01+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "ACON_49779_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "08:30 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49780_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "08:50 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-01T22:30:00+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
