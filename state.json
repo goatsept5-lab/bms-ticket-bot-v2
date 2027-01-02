@@ -63,7 +63,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T17:44:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95044_20270103_EXECUTIVE": {
@@ -1383,7 +1383,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T21:04:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18063_20270103_SPECIAL": {
@@ -5199,9 +5199,9 @@
       "time": "11:15 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2027-01-02T18:59:14+05:30",
+      "alerted_at": "2027-01-02T21:19:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18713_20270102_NORMAL": {
       "movie": "Mysaa - Telugu",
