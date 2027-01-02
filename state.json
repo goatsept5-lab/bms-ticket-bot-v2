@@ -2626,7 +2626,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T22:45:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18878_20270102_NORMAL": {
@@ -2780,7 +2780,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:42:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245925_20270102_SECOND CLASS": {
@@ -2823,9 +2823,9 @@
       "time": "12:50 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-02T10:52:56+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MAYJ_245657_20270102_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4144,6 +4144,28 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2027-01-02T10:42:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18709_20270102_NORMAL": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "06:55 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:52:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18718_20270102_NORMAL": {
+      "movie": "Reality - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "10:50 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T10:52:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
