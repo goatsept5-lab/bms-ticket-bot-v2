@@ -789,7 +789,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-01T23:40:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48624_20270102_CLASSIC": {
@@ -2593,7 +2593,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-02T06:32:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49780_20270102_PEARL": {
@@ -2659,7 +2659,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-01T23:00:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245922_20270102_SECOND CLASS": {
@@ -2790,9 +2790,9 @@
       "time": "10:45 AM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
+      "alerted_at": "2027-01-02T08:47:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245933_20270102_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
