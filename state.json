@@ -128,8 +128,8 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2027-01-02T17:09:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T18:34:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_95074_20270103_EXECUTIVE": {
@@ -4584,7 +4584,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T16:49:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18757_20270103_NORMAL": {
@@ -5068,6 +5068,39 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48778_20270105_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "12:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:34:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48780_20270105_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "07:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:34:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48774_20270106_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "12:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:34:14+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
