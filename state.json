@@ -18,9 +18,9 @@
       "time": "12:30 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2027-01-02T08:37:45+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "INTO_95040_20270102_EXECUTIVE": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2174,8 +2174,8 @@
       "time": "12:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2027-01-02T11:37:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48714_20270103_CLASSIC": {
@@ -2560,7 +2560,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-02T11:27:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49729_20270102_PEARL": {
@@ -4154,8 +4154,8 @@
       "time": "06:55 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T10:52:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18718_20270102_NORMAL": {
@@ -4165,8 +4165,8 @@
       "time": "10:50 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2027-01-02T10:52:56+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18131_20270102_SPECIAL": {
@@ -4198,8 +4198,8 @@
       "time": "07:35 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T11:07:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18732_20270102_NORMAL": {
@@ -4221,6 +4221,39 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T11:47:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18773_20270102_NORMAL": {
+      "movie": "Arjunan Per Paththu - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "12:50 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "MAYJ_245960_20270102_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270102",
+      "time": "10:45 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245961_20270102_SECOND CLASS": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270102",
+      "time": "11:55 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-02T11:57:58+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
