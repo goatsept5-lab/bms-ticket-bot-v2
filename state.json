@@ -2945,7 +2945,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T14:12:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245658_20270102_SECOND CLASS": {
@@ -2967,7 +2967,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T14:42:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245673_20270102_SECOND CLASS": {
@@ -2978,7 +2978,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T15:12:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245874_20270102_SECOND CLASS": {
@@ -2989,7 +2989,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T15:22:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245929_20270102_SECOND CLASS": {
@@ -3000,7 +3000,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T15:22:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245939_20270102_SECOND CLASS": {
@@ -3022,7 +3022,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T15:22:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245878_20270102_SECOND CLASS": {
@@ -3032,9 +3032,9 @@
       "time": "05:25 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
+      "alerted_at": "2027-01-02T16:44:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245897_20270102_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3143,7 +3143,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245957_20270102_SECOND CLASS": {
@@ -3165,7 +3165,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245898_20270102_SECOND CLASS": {
@@ -3176,7 +3176,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245958_20270102_SECOND CLASS": {
@@ -4243,7 +4243,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T11:57:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245961_20270102_SECOND CLASS": {
@@ -4507,7 +4507,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-02T14:27:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48736_20270104_CLASSIC": {
