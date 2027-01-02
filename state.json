@@ -1273,7 +1273,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T12:22:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18045_20270102_SPECIAL": {
@@ -3275,7 +3275,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245840_20270102_SECOND CLASS": {
@@ -4452,6 +4452,50 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T13:57:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48727_20270104_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "12:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T14:07:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48728_20270104_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "03:40 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T14:07:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48729_20270104_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "07:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T14:07:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48730_20270104_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "10:35 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T14:07:58+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
