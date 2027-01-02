@@ -987,7 +987,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T11:27:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48587_20270103_CLASSIC": {
@@ -1349,8 +1349,8 @@
       "time": "10:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T13:02:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T18:39:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18062_20270103_SPECIAL": {
@@ -2658,8 +2658,8 @@
       "time": "10:50 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T16:49:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T18:39:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245922_20270102_SECOND CLASS": {
@@ -3308,7 +3308,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245884_20270102_SECOND CLASS": {
@@ -5101,6 +5101,50 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:34:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18733_20270102_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "08:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:39:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
+    },
+    "CBMC_18734_20270102_NORMAL": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:39:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18930_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "09:50 AM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:39:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48782_20270106_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "12:35 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:39:15+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
