@@ -4869,8 +4869,8 @@
       "time": "08:15 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-02T18:19:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T19:54:15+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "PVHR_48770_20270105_CLASSIC": {
@@ -4913,8 +4913,8 @@
       "time": "11:15 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-02T18:24:15+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T19:54:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49781_20270103_PEARL": {
@@ -5213,6 +5213,17 @@
       "alerted_at": "2027-01-02T19:14:14+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "PVHR_48839_20270104_CLASSIC": {
+      "movie": "Arjunan Per Paththu - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "01:05 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T19:54:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
