@@ -1349,8 +1349,8 @@
       "time": "10:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T18:39:15+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T19:29:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18062_20270103_SPECIAL": {
@@ -3153,8 +3153,8 @@
       "time": "08:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T18:44:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T19:29:15+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MAYJ_245847_20270102_SECOND CLASS": {
@@ -3186,8 +3186,8 @@
       "time": "08:45 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T18:49:15+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T19:29:15+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MAYJ_245852_20270102_SECOND CLASS": {
@@ -3330,7 +3330,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95160_20270104_EXECUTIVE": {
