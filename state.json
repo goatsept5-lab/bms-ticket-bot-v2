@@ -700,8 +700,8 @@
       "time": "04:00 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2027-01-02T04:12:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48634_20270102_CLASSIC": {
@@ -1185,7 +1185,7 @@
       "category": "CLASSIC",
       "price": 54.12,
       "alerted_at": "2027-01-02T12:32:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48626_20270103_CLASSIC": {
@@ -1239,8 +1239,8 @@
       "time": "01:25 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T12:22:59+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": true
     },
     "MCSK_18054_20270102_SPECIAL": {
@@ -1338,8 +1338,8 @@
       "time": "09:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18057_20270103_SPECIAL": {
@@ -1349,8 +1349,8 @@
       "time": "10:00 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18062_20270103_SPECIAL": {
@@ -1360,8 +1360,8 @@
       "time": "10:10 AM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18073_20270103_SPECIAL": {
@@ -1371,8 +1371,8 @@
       "time": "12:20 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18058_20270103_SPECIAL": {
@@ -1382,8 +1382,8 @@
       "time": "01:15 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18063_20270103_SPECIAL": {
@@ -1459,8 +1459,8 @@
       "time": "07:45 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:02:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18076_20270103_SPECIAL": {
@@ -1878,7 +1878,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T15:58:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48691_20270102_CLASSIC": {
@@ -2824,7 +2824,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T10:52:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245657_20270102_SECOND CLASS": {
@@ -2934,7 +2934,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245813_20270102_SECOND CLASS": {
@@ -2956,7 +2956,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245828_20270102_SECOND CLASS": {
