@@ -1350,7 +1350,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T13:02:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18062_20270103_SPECIAL": {
@@ -2659,7 +2659,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T16:49:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245922_20270102_SECOND CLASS": {
@@ -3220,7 +3220,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245830_20270102_SECOND CLASS": {
@@ -4628,7 +4628,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T16:49:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48749_20270104_CLASSIC": {
@@ -4892,6 +4892,182 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:19:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MAYJ_245689_20270102_SECOND CLASS": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "MAYAJAAL Multiplex: ECR",
+      "date": "20270102",
+      "time": "08:40 PM",
+      "category": "SECOND CLASS",
+      "price": 57.98,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49784_20270102_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270102",
+      "time": "11:15 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49781_20270103_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270103",
+      "time": "08:30 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49782_20270103_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270103",
+      "time": "08:50 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49698_20270103_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270103",
+      "time": "10:15 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49743_20270103_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270103",
+      "time": "10:30 AM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49699_20270103_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270103",
+      "time": "01:25 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "ACON_49744_20270103_PEARL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+      "date": "20270103",
+      "time": "01:45 PM",
+      "category": "PEARL",
+      "price": 54.0,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48771_20270105_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "03:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48779_20270105_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "03:40 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48772_20270105_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "06:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48773_20270105_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48781_20270105_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270105",
+      "time": "10:35 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48775_20270106_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "03:20 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48776_20270106_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "06:40 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48777_20270106_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "10:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:24:15+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
