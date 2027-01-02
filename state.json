@@ -304,8 +304,8 @@
       "time": "09:10 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T04:10:40+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T10:57:57+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_95110_20270103_EXECUTIVE": {
@@ -667,9 +667,9 @@
       "time": "12:55 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T05:15:40+05:30",
+      "alerted_at": "2027-01-02T10:57:57+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48601_20270102_CLASSIC": {
       "movie": "King - Hindi",
@@ -2571,7 +2571,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T22:00:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18822_20270103_NORMAL": {
@@ -2791,7 +2791,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:47:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245933_20270102_SECOND CLASS": {
@@ -3385,7 +3385,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T09:57:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95162_20270104_EXECUTIVE": {
@@ -3407,7 +3407,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T09:57:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95163_20270104_EXECUTIVE": {
@@ -4168,6 +4168,17 @@
       "alerted_at": "2027-01-02T10:52:56+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "MCSK_18131_20270102_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270102",
+      "time": "12:20 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
