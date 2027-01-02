@@ -414,9 +414,9 @@
       "time": "09:10 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2027-01-02T04:52:46+05:30",
+      "alerted_at": "2027-01-02T07:12:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95106_20270102_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
@@ -2196,9 +2196,9 @@
       "time": "09:10 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-31T17:28:00+05:30",
+      "alerted_at": "2027-01-02T07:12:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48711_20270103_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
