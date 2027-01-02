@@ -3044,7 +3044,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245954_20270102_SECOND CLASS": {
@@ -3132,7 +3132,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245883_20270102_SECOND CLASS": {
@@ -4507,6 +4507,50 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-02T14:27:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48736_20270104_CLASSIC": {
+      "movie": "Mysaa (Tamil) - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "12:45 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T14:37:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48737_20270104_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "03:55 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T14:37:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48738_20270104_CLASSIC": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "07:15 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T14:37:59+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48739_20270104_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "10:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T14:37:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
