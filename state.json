@@ -437,7 +437,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-02T10:22:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95089_20270102_EXECUTIVE": {
@@ -2570,8 +2570,8 @@
       "time": "01:45 PM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T22:00:01+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T11:07:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18822_20270103_NORMAL": {
@@ -3583,7 +3583,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:07:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95177_20270104_EXECUTIVE": {
@@ -3594,7 +3594,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:07:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95194_20270105_EXECUTIVE": {
@@ -3616,7 +3616,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:07:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95165_20270105_EXECUTIVE": {
@@ -3649,7 +3649,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:07:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95167_20270105_EXECUTIVE": {
@@ -3682,7 +3682,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:07:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95170_20270106_EXECUTIVE": {
@@ -3715,7 +3715,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:07:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95172_20270106_EXECUTIVE": {
@@ -4099,9 +4099,9 @@
       "time": "01:05 PM",
       "category": "NORMAL",
       "price": 61.74,
-      "alerted_at": "2027-01-02T10:42:56+05:30",
+      "alerted_at": "2027-01-02T11:07:58+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95245_20270106_EXECUTIVE": {
       "movie": "Moonwalk - Tamil",
@@ -4179,6 +4179,28 @@
       "alerted_at": "2027-01-02T10:57:57+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18929_20270102_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "01:35 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T11:07:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18759_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "07:35 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T11:07:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
