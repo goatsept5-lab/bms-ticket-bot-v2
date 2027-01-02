@@ -3186,9 +3186,9 @@
       "time": "08:45 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
+      "alerted_at": "2027-01-02T18:49:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245852_20270102_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -3307,8 +3307,8 @@
       "time": "11:59 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T18:49:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245884_20270102_SECOND CLASS": {
@@ -4342,7 +4342,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T13:07:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18134_20270103_SPECIAL": {
@@ -5145,6 +5145,39 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:39:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48785_20270106_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "03:40 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T18:49:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48786_20270106_CLASSIC": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "07:30 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T18:49:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48787_20270106_CLASSIC": {
+      "movie": "King - Hindi",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270106",
+      "time": "10:35 PM",
+      "category": "CLASSIC",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T18:49:15+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
