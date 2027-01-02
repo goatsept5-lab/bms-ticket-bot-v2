@@ -470,7 +470,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-02T16:54:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95061_20270102_EXECUTIVE": {
@@ -1350,7 +1350,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:39:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18062_20270103_SPECIAL": {
@@ -2659,7 +2659,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:39:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245922_20270102_SECOND CLASS": {
@@ -3154,7 +3154,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T18:44:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245847_20270102_SECOND CLASS": {
@@ -3187,7 +3187,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T18:49:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245852_20270102_SECOND CLASS": {
@@ -3286,7 +3286,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245837_20270102_SECOND CLASS": {
@@ -3781,7 +3781,7 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-02T10:22:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95220_20270104_EXECUTIVE": {
@@ -3792,7 +3792,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T10:32:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95235_20270104_EXECUTIVE": {
@@ -3858,7 +3858,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2027-01-02T10:32:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95223_20270104_EXECUTIVE": {
@@ -5112,7 +5112,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:39:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "CBMC_18734_20270102_NORMAL": {
@@ -5123,7 +5123,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:39:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18930_20270103_NORMAL": {
@@ -5202,6 +5202,17 @@
       "alerted_at": "2027-01-02T18:59:14+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18713_20270102_NORMAL": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "08:10 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T19:14:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
