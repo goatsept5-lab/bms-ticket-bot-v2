@@ -3153,9 +3153,9 @@
       "time": "08:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
+      "alerted_at": "2027-01-02T18:44:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245847_20270102_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
@@ -4902,9 +4902,9 @@
       "time": "08:40 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T18:24:15+05:30",
+      "alerted_at": "2027-01-02T18:44:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49784_20270102_PEARL": {
       "movie": "Irandu Vaanam - Tamil",
