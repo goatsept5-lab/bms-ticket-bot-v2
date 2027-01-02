@@ -62,8 +62,8 @@
       "time": "09:00 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2027-01-02T17:09:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T17:44:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "INTO_95044_20270103_EXECUTIVE": {
@@ -140,7 +140,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:40:39+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95055_20270103_EXECUTIVE": {
@@ -789,7 +789,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T17:34:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48624_20270102_CLASSIC": {
@@ -3110,7 +3110,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245857_20270102_SECOND CLASS": {
@@ -4773,6 +4773,17 @@
       "alerted_at": "2027-01-02T17:19:14+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18722_20270102_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "06:40 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T17:44:15+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
