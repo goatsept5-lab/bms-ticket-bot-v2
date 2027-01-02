@@ -8,7 +8,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T07:57:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95039_20270102_EXECUTIVE": {
@@ -778,7 +778,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48593_20270102_CLASSIC": {
@@ -1801,7 +1801,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-31T14:06:44+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95119_20270102_EXECUTIVE": {
@@ -2537,9 +2537,9 @@
       "time": "10:15 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T22:00:01+05:30",
+      "alerted_at": "2027-01-02T08:17:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49728_20270102_PEARL": {
       "movie": "Irandu Vaanam - Tamil",
@@ -2735,9 +2735,9 @@
       "time": "10:15 AM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
+      "alerted_at": "2027-01-02T08:17:46+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "MAYJ_245927_20270102_SECOND CLASS": {
       "movie": "Irandu Vaanam - Tamil",
