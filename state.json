@@ -712,7 +712,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T14:02:59+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48592_20270102_CLASSIC": {
@@ -866,7 +866,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48594_20270102_CLASSIC": {
@@ -3011,7 +3011,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245955_20270102_SECOND CLASS": {
@@ -3088,7 +3088,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245829_20270102_SECOND CLASS": {
@@ -3131,8 +3131,8 @@
       "time": "08:30 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T14:47:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245883_20270102_SECOND CLASS": {
@@ -4553,6 +4553,17 @@
       "alerted_at": "2027-01-02T14:37:59+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18774_20270102_NORMAL": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "03:40 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T14:47:58+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
