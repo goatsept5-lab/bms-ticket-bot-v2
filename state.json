@@ -2603,9 +2603,9 @@
       "time": "08:50 AM",
       "category": "PEARL",
       "price": 54.0,
-      "alerted_at": "2027-01-01T22:30:00+05:30",
+      "alerted_at": "2027-01-02T06:52:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "ACON_49695_20270102_PEARL": {
       "movie": "Irandu Vaanam - Tamil",
