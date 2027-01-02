@@ -2944,8 +2944,8 @@
       "time": "04:10 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T13:37:58+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245658_20270102_SECOND CLASS": {
