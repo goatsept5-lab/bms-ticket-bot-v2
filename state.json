@@ -513,9 +513,9 @@
       "time": "11:00 PM",
       "category": "EXECUTIVE",
       "price": 59.43,
-      "alerted_at": "2026-12-30T04:30:39+05:30",
+      "alerted_at": "2027-01-02T21:04:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95102_20270103_EXECUTIVE": {
       "movie": "Arjunan Per Paththu - Tamil",
@@ -898,8 +898,8 @@
       "time": "09:30 AM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T21:04:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48645_20270103_CLASSIC": {
@@ -1382,8 +1382,8 @@
       "time": "01:15 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T13:02:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T21:04:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18063_20270103_SPECIAL": {
@@ -4352,8 +4352,8 @@
       "time": "10:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T20:04:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T21:04:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18721_20270102_NORMAL": {
