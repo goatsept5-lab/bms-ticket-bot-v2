@@ -3187,7 +3187,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T19:29:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245852_20270102_SECOND CLASS": {
@@ -4914,7 +4914,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-02T19:54:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49781_20270103_PEARL": {
@@ -5224,6 +5224,17 @@
       "alerted_at": "2027-01-02T19:54:15+05:30",
       "sold_out": false,
       "soon_alerted": false
+    },
+    "CBMC_18710_20270102_NORMAL": {
+      "movie": "King - Hindi",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "09:55 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T20:59:14+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     }
   },
   "fail_streak": 0
