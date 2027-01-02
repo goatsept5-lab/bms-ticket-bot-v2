@@ -305,7 +305,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:10:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95110_20270103_EXECUTIVE": {
@@ -634,9 +634,9 @@
       "time": "12:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "alerted_at": "2027-01-02T10:42:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48600_20270102_CLASSIC": {
       "movie": "Love Bite - Tamil",
@@ -2758,7 +2758,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:32:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245923_20270102_SECOND CLASS": {
@@ -2769,7 +2769,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:32:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245940_20270102_SECOND CLASS": {
@@ -2824,7 +2824,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245657_20270102_SECOND CLASS": {
@@ -4089,6 +4089,61 @@
       "category": "EXECUTIVE",
       "price": 59.43,
       "alerted_at": "2027-01-02T10:32:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18715_20270102_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "01:05 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2027-01-02T10:42:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95245_20270106_EXECUTIVE": {
+      "movie": "Moonwalk - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "12:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:42:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95246_20270106_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "03:15 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:42:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95247_20270106_EXECUTIVE": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "06:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:42:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95248_20270106_EXECUTIVE": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "10:00 PM",
+      "category": "EXECUTIVE",
+      "price": 61.74,
+      "alerted_at": "2027-01-02T10:42:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
