@@ -4220,9 +4220,9 @@
       "time": "10:20 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T11:47:58+05:30",
+      "alerted_at": "2027-01-02T20:24:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "CBMC_18773_20270102_NORMAL": {
       "movie": "Arjunan Per Paththu - Tamil",
