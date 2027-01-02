@@ -1811,9 +1811,9 @@
       "time": "08:40 AM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-31T14:26:44+05:30",
+      "alerted_at": "2027-01-02T06:42:45+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48687_20270102_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
