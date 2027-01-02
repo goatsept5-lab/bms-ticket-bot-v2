@@ -679,7 +679,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2027-01-02T13:47:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48642_20270102_CLASSIC": {
@@ -811,7 +811,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48644_20270102_CLASSIC": {
@@ -1283,8 +1283,8 @@
       "time": "07:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18040_20270102_SPECIAL": {
@@ -2241,7 +2241,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-31T19:08:01+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18126_20270102_SPECIAL": {
@@ -2581,8 +2581,8 @@
       "time": "10:30 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T05:37:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "ACON_49779_20270102_PEARL": {
@@ -2658,8 +2658,8 @@
       "time": "10:50 PM",
       "category": "NORMAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T09:07:45+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MAYJ_245922_20270102_SECOND CLASS": {
@@ -4562,8 +4562,140 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T14:47:58+05:30",
+      "sold_out": true,
+      "soon_alerted": true
+    },
+    "CBMC_18712_20270102_NORMAL": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "05:05 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "CBMC_18819_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "12:45 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18757_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "01:05 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18747_20270103_NORMAL": {
+      "movie": "Dune: Part Three - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "01:05 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18820_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "04:00 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18758_20270103_NORMAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270103",
+      "time": "04:20 PM",
+      "category": "NORMAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48749_20270104_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "12:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48745_20270104_CLASSIC": {
+      "movie": "Citizen - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "12:25 PM",
+      "category": "CLASSIC",
+      "price": 54.12,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48746_20270104_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "04:05 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48751_20270104_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "07:10 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48747_20270104_CLASSIC": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "07:25 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48748_20270104_CLASSIC": {
+      "movie": "Manikanda - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "10:45 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T16:49:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
