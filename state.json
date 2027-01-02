@@ -645,9 +645,9 @@
       "time": "12:45 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T05:15:40+05:30",
+      "alerted_at": "2027-01-02T10:47:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48591_20270102_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1184,9 +1184,9 @@
       "time": "12:45 PM",
       "category": "CLASSIC",
       "price": 54.12,
-      "alerted_at": "2026-12-30T09:10:58+05:30",
+      "alerted_at": "2027-01-02T10:47:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48626_20270103_CLASSIC": {
       "movie": "Citizen - Tamil",
@@ -3352,7 +3352,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T09:57:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95146_20270104_EXECUTIVE": {
