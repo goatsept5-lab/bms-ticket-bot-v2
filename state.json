@@ -63,7 +63,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T17:09:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95044_20270103_EXECUTIVE": {
@@ -272,7 +272,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T03:55:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95052_20270102_EXECUTIVE": {
@@ -767,7 +767,7 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2027-01-02T17:19:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48583_20270102_CLASSIC": {
@@ -788,9 +788,9 @@
       "time": "07:30 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2027-01-02T15:17:58+05:30",
+      "alerted_at": "2027-01-02T17:34:15+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48624_20270102_CLASSIC": {
       "movie": "Marriage Story - Tamil",
@@ -4253,8 +4253,8 @@
       "time": "11:55 PM",
       "category": "SECOND CLASS",
       "price": 57.98,
-      "alerted_at": "2027-01-02T11:57:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T17:34:15+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18132_20270102_SPECIAL": {
