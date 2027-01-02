@@ -1185,7 +1185,7 @@
       "category": "CLASSIC",
       "price": 54.12,
       "alerted_at": "2027-01-02T10:47:56+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48626_20270103_CLASSIC": {
@@ -1239,9 +1239,9 @@
       "time": "01:25 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
-      "soon_alerted": false
+      "alerted_at": "2027-01-02T12:22:59+05:30",
+      "sold_out": false,
+      "soon_alerted": true
     },
     "MCSK_18054_20270102_SPECIAL": {
       "movie": "Navoria - Tamil",
@@ -1272,8 +1272,8 @@
       "time": "06:50 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2026-12-30T16:30:54+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T12:22:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18045_20270102_SPECIAL": {
@@ -2912,7 +2912,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T12:07:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245928_20270102_SECOND CLASS": {
@@ -3055,7 +3055,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245621_20270102_SECOND CLASS": {
@@ -4155,7 +4155,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T11:57:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18718_20270102_NORMAL": {
@@ -4165,8 +4165,8 @@
       "time": "10:50 PM",
       "category": "NORMAL",
       "price": 59.43,
-      "alerted_at": "2027-01-02T11:57:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T12:22:59+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18131_20270102_SPECIAL": {
@@ -4199,7 +4199,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T11:57:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18732_20270102_NORMAL": {
@@ -4210,7 +4210,7 @@
       "category": "NORMAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T11:17:57+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245959_20270102_SECOND CLASS": {
@@ -4254,6 +4254,17 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T11:57:58+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "MCSK_18132_20270102_SPECIAL": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "Miraj Cinemas: Sekaran Mall",
+      "date": "20270102",
+      "time": "10:00 PM",
+      "category": "SPECIAL",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T12:22:59+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
