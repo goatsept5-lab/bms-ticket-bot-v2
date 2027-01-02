@@ -96,7 +96,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T00:50:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95047_20270103_EXECUTIVE": {
@@ -415,7 +415,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T08:37:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95106_20270102_EXECUTIVE": {
@@ -634,8 +634,8 @@
       "time": "12:40 PM",
       "category": "CLASSIC",
       "price": 54.35,
-      "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "PVHR_48600_20270102_CLASSIC": {
@@ -2538,7 +2538,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-02T08:17:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "ACON_49728_20270102_PEARL": {
@@ -2615,7 +2615,7 @@
       "category": "PEARL",
       "price": 54.0,
       "alerted_at": "2027-01-01T22:45:00+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "ACON_49696_20270102_PEARL": {
@@ -2703,7 +2703,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "MAYJ_245656_20270102_SECOND CLASS": {
@@ -3330,6 +3330,248 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95160_20270104_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95130_20270104_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "12:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95146_20270104_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95161_20270104_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95131_20270104_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "03:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95162_20270104_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "06:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95132_20270104_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "07:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95163_20270104_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95148_20270104_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95133_20270104_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "10:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95135_20270105_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "12:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95151_20270105_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95136_20270105_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "03:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95137_20270105_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "07:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95153_20270105_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95138_20270105_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "10:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95140_20270106_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "12:30 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95156_20270106_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "03:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95141_20270106_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "03:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95142_20270106_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "07:20 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95158_20270106_EXECUTIVE": {
+      "movie": "King - Hindi",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "10:10 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95143_20270106_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "10:45 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T09:57:57+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
