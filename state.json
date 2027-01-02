@@ -536,7 +536,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2026-12-30T04:55:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95105_20270103_EXECUTIVE": {
@@ -3209,7 +3209,7 @@
       "category": "SECOND CLASS",
       "price": 57.98,
       "alerted_at": "2027-01-02T08:07:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MAYJ_245815_20270102_SECOND CLASS": {
@@ -4352,8 +4352,8 @@
       "time": "10:00 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T13:07:58+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T20:04:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "CBMC_18721_20270102_NORMAL": {
