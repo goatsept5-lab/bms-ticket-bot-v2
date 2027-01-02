@@ -557,9 +557,9 @@
       "time": "12:05 PM",
       "category": "EXECUTIVE",
       "price": 54.35,
-      "alerted_at": "2026-12-30T05:05:39+05:30",
+      "alerted_at": "2027-01-02T10:07:56+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "INTO_95099_20270102_EXECUTIVE": {
       "movie": "Manikanda - Tamil",
@@ -591,7 +591,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T07:22:45+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48590_20270102_CLASSIC": {
@@ -657,7 +657,7 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2026-12-30T05:15:40+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "PVHR_48641_20270102_CLASSIC": {
@@ -3572,6 +3572,171 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T09:57:57+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95175_20270104_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95177_20270104_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270104",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95194_20270105_EXECUTIVE": {
+      "movie": "Irandu Vaanam - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "09:00 AM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95180_20270105_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95165_20270105_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95166_20270105_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95182_20270105_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95167_20270105_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "06:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95168_20270105_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270105",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95185_20270106_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "12:00 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95170_20270106_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "12:20 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95171_20270106_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "03:40 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95187_20270106_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "06:25 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95172_20270106_EXECUTIVE": {
+      "movie": "Mysaa - Telugu",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "06:40 PM",
+      "category": "EXECUTIVE",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "INTO_95173_20270106_EXECUTIVE": {
+      "movie": "Love Bite - Tamil",
+      "theatre": "INOX: The Marina Mall, OMR",
+      "date": "20270106",
+      "time": "09:55 PM",
+      "category": "EXECUTIVE",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T10:07:56+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
