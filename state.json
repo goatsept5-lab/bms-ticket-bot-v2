@@ -41,7 +41,7 @@
       "category": "EXECUTIVE",
       "price": 54.35,
       "alerted_at": "2027-01-02T18:19:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "INTO_95042_20270102_EXECUTIVE": {
@@ -503,7 +503,7 @@
       "category": "EXECUTIVE",
       "price": 61.74,
       "alerted_at": "2027-01-02T09:37:46+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "INTO_95092_20270102_EXECUTIVE": {
@@ -1339,7 +1339,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T13:02:58+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "MCSK_18057_20270103_SPECIAL": {
@@ -4782,7 +4782,7 @@
       "category": "NORMAL",
       "price": 59.43,
       "alerted_at": "2027-01-02T17:44:15+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": true
     },
     "PVHR_48762_20270105_CLASSIC": {
@@ -5178,6 +5178,28 @@
       "category": "CLASSIC",
       "price": 59.43,
       "alerted_at": "2027-01-02T18:49:15+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18723_20270102_NORMAL": {
+      "movie": "Athimanoharam - Malayalam",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "10:25 PM",
+      "category": "NORMAL",
+      "price": 59.43,
+      "alerted_at": "2027-01-02T18:59:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "CBMC_18714_20270102_NORMAL": {
+      "movie": "Avengers: Doomsday (MS - Infinity Vision 2D) - English",
+      "theatre": "Cinepolis: BSR Mall, OMR",
+      "date": "20270102",
+      "time": "11:15 PM",
+      "category": "NORMAL",
+      "price": 61.74,
+      "alerted_at": "2027-01-02T18:59:14+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
