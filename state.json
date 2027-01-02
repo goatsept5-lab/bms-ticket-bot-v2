@@ -766,9 +766,9 @@
       "time": "07:15 PM",
       "category": "CLASSIC",
       "price": 59.43,
-      "alerted_at": "2026-12-30T05:15:40+05:30",
+      "alerted_at": "2027-01-02T17:19:14+05:30",
       "sold_out": false,
-      "soon_alerted": false
+      "soon_alerted": true
     },
     "PVHR_48583_20270102_CLASSIC": {
       "movie": "Irandu Vaanam - Tamil",
@@ -1283,8 +1283,8 @@
       "time": "07:30 PM",
       "category": "SPECIAL",
       "price": 54.35,
-      "alerted_at": "2027-01-02T16:49:14+05:30",
-      "sold_out": true,
+      "alerted_at": "2027-01-02T17:19:14+05:30",
+      "sold_out": false,
       "soon_alerted": false
     },
     "MCSK_18040_20270102_SPECIAL": {
@@ -4760,6 +4760,17 @@
       "category": "CLASSIC",
       "price": 54.35,
       "alerted_at": "2027-01-02T17:09:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48760_20270104_CLASSIC": {
+      "movie": "Vidiyum Kaathiru - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "10:00 AM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T17:19:14+05:30",
       "sold_out": false,
       "soon_alerted": false
     }
