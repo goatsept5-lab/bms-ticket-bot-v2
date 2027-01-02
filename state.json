@@ -4353,7 +4353,7 @@
       "category": "SPECIAL",
       "price": 54.35,
       "alerted_at": "2027-01-02T21:04:14+05:30",
-      "sold_out": false,
+      "sold_out": true,
       "soon_alerted": false
     },
     "CBMC_18721_20270102_NORMAL": {
@@ -5235,6 +5235,28 @@
       "alerted_at": "2027-01-02T20:59:14+05:30",
       "sold_out": false,
       "soon_alerted": true
+    },
+    "PVHR_48840_20270104_CLASSIC": {
+      "movie": "Thagappan - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "04:00 PM",
+      "category": "CLASSIC",
+      "price": 54.35,
+      "alerted_at": "2027-01-02T21:44:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
+    },
+    "PVHR_48841_20270104_CLASSIC": {
+      "movie": "Kabali - Tamil",
+      "theatre": "PVR: Heritage RSL ECR",
+      "date": "20270104",
+      "time": "07:05 PM",
+      "category": "CLASSIC",
+      "price": 54.12,
+      "alerted_at": "2027-01-02T21:44:14+05:30",
+      "sold_out": false,
+      "soon_alerted": false
     }
   },
   "fail_streak": 0
